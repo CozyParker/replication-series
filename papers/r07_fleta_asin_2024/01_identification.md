@@ -8,7 +8,7 @@ Do renewable energy projects attract more private investment when the contract p
 
 ## Estimand
 The average difference in log private investment linked to one step up the 1 to 10 contract-risk scale (TypePPP10). It compares projects with the same period, region, technology and size, and allows each country its own starting level.
-It is a conditional association, not a causal effect. The paper's wording is stronger than its design supports.
+It is a conditional association, not a causal effect. We read it as an association.
 
 ## Source of variation
 Contract type differs across 2,215 projects in 73 countries. It is chosen by governments and companies, not assigned by a rule or a shock.
@@ -51,3 +51,4 @@ A match shows the published number can be rebuilt from free data. It does not sh
 Note added after the results, 2026-12-27 (Claude; not part of the ratified text):
 - "Source of variation" says most of the variation is between BOT and BOO. By count that is true, but the coefficient does not come from there. It comes from BROT (Build-Rehabilitate-Operate-Transfer, step 5), and within it from 130 rows in Brazil.
 - 128 of those rows are nine Brazilian utilities entered once for most years between 1997 and 2015. They are repeated rows of the same company, not separate projects.
+- Line 11 was reworded on 2026-12-27 with Varun's approval, after the audit.

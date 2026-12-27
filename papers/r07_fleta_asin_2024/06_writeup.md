@@ -1,6 +1,6 @@
 # Write-up: r07_fleta_asin_2024
 
-Status: revised after the audit, awaiting approval by Varun. Drafted by Claude. Not published yet.
+Drafted by Claude, approved by Varun Singoor, 2026-12-27.
 
 ## Does more risk for the company bring more private money? A replication
 
