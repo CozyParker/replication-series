@@ -1,5 +1,5 @@
 """Charts and drawings for the pages. Every number comes from the paper's result tables."""
-import csv, html, itertools, json, re
+import csv, html, itertools, json, math, re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -27,7 +27,7 @@ def dots(p):
     res = {r["check"]: r for r in table(p, "robustness.csv") if r["variable"] == p["chart"]["variable"]}
     a, b = res[p["chart"]["headline_check"]], res[v["check"]]
     total, marked = int(float(a["N"])), int(float(a["N"])) - int(float(b["N"]))
-    cols = 60
+    cols = 83
     rows = -(-total // cols)
     pos = [(i % cols, i // cols) for i in range(total)]
     side = 16                                     # the marked records stand together in the lower left corner
@@ -35,10 +35,13 @@ def dots(p):
     green = [q for q in pos if q in corner][:marked]
     rest = set(green)
     d = lambda ps: "".join(f"M{x + .5:g} {y + .5:g}h0" for x, y in ps)
+    more = lambda b: f"about {(math.exp(b) - 1) * 100:.0f}% more private investment"
     ea, eb, pb = float(a["coef"]), float(b["coef"]), float(b["p"])
+    on = f"With all {total:,} records, one step up the contract-risk scale goes with {more(ea)}."
+    off = f"Without the {marked}, it goes with {more(eb)}. Not significant at the 5% level (p = {pb:.2f})."
     return f'''<figure class="dots" data-a="{ea:.3f}" data-b="{eb:.3f}"><figcaption><h2>{e(v["title"])}</h2><p>{e(v["text"])}</p></figcaption>
 <svg viewBox="0 0 {cols} {rows}" role="img" aria-label="{total:,} dots, one for each project record. {marked} are green."><path class="rest" d="{d(q for q in pos if q not in rest)}"/><path class="mark" d="{d(green)}"/></svg>
-<div class="swing"><p aria-live="polite"><b>{ea:.3f}</b><span data-on="Main estimate with all {total:,} records" data-off="Main estimate without the {marked} records. Not significant at the 5% level (p = {pb:.2f})">Main estimate with all {total:,} records</span></p><button type="button" aria-pressed="false" data-on="Put the {marked} records back" data-off="Take out the {marked} green records">Take out the {marked} green records</button></div></figure>'''
+<div class="swing"><p aria-live="polite"><b>{ea:.3f}</b><span data-on="{on}" data-off="{off}">{on}</span></p><button type="button" aria-pressed="false" data-on="Put the {marked} records back" data-off="Take out the {marked} green records">Take out the {marked} green records</button></div></figure>'''
 
 
 def world(p):
@@ -55,9 +58,9 @@ def world(p):
     high = max(n for _, n in years)
     peak = next(i for i, (_, n) in enumerate(years) if n == high)
     bars = "".join(f'<li><i style="height:{n / high * 100:.1f}%" title="{y}: {n} records"></i></li>' for y, n in years)
-    return f'''<section class="band deep"><figure class="world"><figcaption><h2>{e(v["title"])}</h2><p>{e(v["text"])}</p></figcaption>
+    return f'''<figure class="world deep"><figcaption><h2>{e(v["title"])}</h2><p>{e(v["text"])}</p></figcaption>
 <div class="globe"><svg viewBox="{x0} -6 {wide} {w["height"] + 12}" role="img" aria-label="World map with a circle for each country, sized by its number of project records. {e(data[0][0])} has the most, {data[0][1]}."><path class="land" d="{w["land"]}"/>{spots}</svg>{names}</div>
-<div class="years"><h3>{e(v["years"])}</h3><ul role="img" aria-label="Records per year, from {years[0][1]} in {years[0][0]} to a high of {high} in {years[peak][0]}.">{bars}</ul><p><span>{years[0][0]}</span><span style="left:{(peak + .5) / len(years) * 100:.1f}%">{years[peak][0]}: {high}</span><span>{years[-1][0]}</span></p></div></figure></section>'''
+<div class="years"><h3>{e(v["years"])}</h3><ul role="img" aria-label="Records per year, from {years[0][1]} in {years[0][0]} to a high of {high} in {years[peak][0]}.">{bars}</ul><p><span>{years[0][0]}</span><span style="left:{(peak + .5) / len(years) * 100:.1f}%">{years[peak][0]}: {high}</span><span>{years[-1][0]}</span></p></div></figure>'''
 
 
 def leaveout(p):

@@ -58,6 +58,31 @@ def rows_of(path):
         return list(csv.DictReader(f))
 
 
+KEEP_OPEN = {"paper": ("Result against the paper", "Limits"), "method": ("The steps", "The grades"), "about": ("Who we are", "Contact")}
+
+
+def fold(body, keep):
+    """Put each ## section in a block that opens on a click. The sections in keep come first and start open."""
+    first, *parts = re.split(r"(?=<h2 )", body)
+    opened, closed = "", ""
+    for part in parts:
+        head, rest = re.match(r"(<h2 .*?</h2>)(.*)", part, re.S).groups()
+        is_open = re.sub(r"<.*?>", "", head) in keep
+        block = f'<details class="fold"{" open" if is_open else ""}><summary>{head}</summary>{rest}</details>'
+        if is_open:
+            opened += block
+        else:
+            closed += block
+    return first + opened + closed
+
+
+def facts(k, limit=""):
+    """The two estimates, how well they match, and on a paper's page the main limit."""
+    limit = f'<div class="wide"><dt>Main limit</dt><dd>{e(limit)}</dd></div>' if limit else ""
+    return (f'<dl class="facts"><div><dt>Paper\'s estimate</dt><dd>{float(k["paper_coef"]):.3f}</dd></div><div><dt>Our estimate</dt><dd>{float(k["my_coef"]):.3f}</dd></div>'
+            f'<div><dt>Match</dt><dd><strong class="grade {k["grade"].lower()}">{e(k["grade"])}</strong></dd></div>{limit}</dl>')
+
+
 def load_papers():
     papers = []
     for f in sorted((ROOT / "papers").glob("*/site.json"), reverse=True):
@@ -149,11 +174,11 @@ def tiles(latest, base):
 
 def macro(posts, order):
     latest = [next(m for m in posts if m["info"] is i) for i in order if any(m["info"] is i for m in posts)]
-    body = "".join(f'<section class="band reading" id="macro-{m["info"]["slug"]}"><div>{v.art(m["info"]["slug"])}<h2>{e(m["info"]["name"])}</h2><p class="big">{e(m["value"])}</p><p class="when">{e(m["when"])}</p>{post_body(m, 1)}</div>{macro_chart(m)}</section>' for m in latest)
+    body = "".join(f'<section class="reading panel" id="macro-{m["info"]["slug"]}"><div><h2>{e(m["info"]["name"])}</h2><p class="big">{e(m["value"])}</p><p class="when">{e(m["when"])}</p>{post_body(m, 1)}</div>{macro_chart(m)}</section>' for m in latest)
     old = "".join(f'<details class="old" id="macro-{m["key"]}"><summary><span>{day(m["published_date"])}</span><span>{e(m["info"]["name"])}</span><b>{e(m["value"])}</b><span>{e(m["when"])}</span></summary><div class="reading"><div>{post_body(m)}</div>{macro_chart(m)}</div></details>'
                   for m in posts if m not in latest)
-    past = f'<section class="band"><h2>Earlier posts</h2><p class="note">Kept as published. Later releases have replaced these figures.</p>{old}</section>' if old else ""
-    return f'<header class="top plain"><h1>Indian macro tracker</h1><p class="lead">The latest release of five indicators, each with its source. {e(posts[0]["disclaimer"])}</p></header><nav class="band sky" aria-label="Indicators">{tiles(latest, lambda s: "#")}</nav>{body}{past}'
+    past = f'<section class="band last"><details class="fold"><summary><h2>Earlier posts ({len(posts) - len(latest)})</h2></summary><p class="note">Kept as published. Later releases have replaced these figures.</p>{old}</details></section>' if old else ""
+    return f'<header class="top plain"><h1>Indian macro tracker</h1><p class="lead">The latest release of five indicators, each with its source. {e(posts[0]["disclaimer"])}</p></header><section class="band tabs"><nav aria-label="Indicators">{tiles(latest, lambda s: "#")}</nav>{body}</section>{past}'
 
 
 def chart(p, short=False):
@@ -175,16 +200,16 @@ def chart(p, short=False):
 
 
 def key(url):
-    return f'<p class="note">Published and Ours are the main estimate in the paper and in our rebuild. <a href="{url("method")}">What the grades mean</a></p>'
+    return f'<p class="note">Match says how close our number is to the paper&rsquo;s, not whether the finding holds elsewhere. <a href="{url("method")}">What the grades mean</a></p>'
 
 
 def listing(papers, url):
     rows = "".join(
         f'<tr data-theme-name="{e(q["theme"])}"><td class="name"><a href="{url(q["slug"])}">{e(q["question"])}</a><small>{e(q["short_cite"])}, {e(q["journal"])}</small></td>'
         f'<td data-l="Theme">{e(q["theme"])}</td><td data-l="Date" class="num">{day(q["published_date"], True)}</td>'
-        f'<td data-l="Published" class="num">{float(q["cmp"]["paper_coef"]):.3f}</td><td data-l="Ours" class="num">{float(q["cmp"]["my_coef"]):.3f}</td>'
-        f'<td data-l="Grade"><strong class="grade {q["cmp"]["grade"].lower()}">{e(q["cmp"]["grade"])}</strong></td><td data-l="Main limit">{e(q["main_limit"])}</td></tr>' for q in papers)
-    return f'''<table class="all"><thead><tr><th>Question and paper</th><th>Theme</th><th>Date</th><th>Published</th><th>Ours</th><th>Grade</th><th>Main limit</th></tr></thead><tbody>{rows}</tbody></table>
+        f'<td data-l="Paper&rsquo;s estimate" class="num">{float(q["cmp"]["paper_coef"]):.3f}</td><td data-l="Our estimate" class="num">{float(q["cmp"]["my_coef"]):.3f}</td>'
+        f'<td data-l="Match"><strong class="grade {q["cmp"]["grade"].lower()}">{e(q["cmp"]["grade"])}</strong></td><td data-l="Main limit">{e(q["main_limit"])}</td></tr>' for q in papers)
+    return f'''<table class="all"><thead><tr><th>Question and paper</th><th>Theme</th><th>Date</th><th>Paper's estimate</th><th>Our estimate</th><th>Match</th><th>Main limit</th></tr></thead><tbody>{rows}</tbody></table>
 {key(url)}'''
 
 
@@ -194,7 +219,7 @@ def cards(papers, url):
         k = q["cmp"]
         pic = v.art(q["visuals"]["art"]) if "visuals" in q else chart(q, True)
         out += f'''<article class="card"><div class="pic">{pic}</div><div class="txt"><p class="note">{e(q["theme"])}. {day(q["published_date"])}</p><h3><a href="{url(q["slug"])}">{e(q["question"])}</a></h3><p>{e(q["short_cite"])}, {e(q["journal"])}</p>
-<dl class="facts"><div><dt>Published</dt><dd>{float(k["paper_coef"]):.3f}</dd></div><div><dt>Ours</dt><dd>{float(k["my_coef"]):.3f}</dd></div><div><dt>Grade</dt><dd><strong class="grade {k["grade"].lower()}">{e(k["grade"])}</strong></dd></div></dl><p><strong>Main limit.</strong> {e(q["main_limit"])}</p></div></article>'''
+{facts(k)}<p><strong>Main limit.</strong> {e(q["main_limit"])}</p></div></article>'''
     return out
 
 
@@ -206,14 +231,14 @@ def replications(papers, url):
 <section class="band{"" if pick else " sky"}">{pick + listing(papers, url) if pick else cards(papers, url) + key(url)}</section>'''
 
 
-def people(short=False):
-    return '<div class="people">' + "".join(f'<div><h3>{e(q["name"])}</h3><p>{e(q["role"])}</p>{"" if short else "<p>" + e(q["text"]) + "</p>"}<p><a href="{e(q["linkedin"])}">{e(q["name"].split()[0])} on LinkedIn</a></p></div>'
+def people():
+    return '<div class="people">' + "".join(f'<div><h3>{e(q["name"])}</h3><p>{e(q["role"])}</p><p>{e(q["text"])}</p><p><a href="{e(q["linkedin"])}">{e(q["name"].split()[0])} on LinkedIn</a></p></div>'
         for q in json.loads((HERE / "people.json").read_text("utf-8"))) + "</div>"
 
 
 CHECKS = [
     ("code", "Run the code", "Each replication has its own public code, which rebuilds the result from the source files."),
-    ("limits", "Read the limits first", "The main limit stands beside every grade, on this page and at the top of each paper's page."),
+    ("limits", "Read the limits first", "The main limit stands beside every result, on this page and at the top of each paper's page."),
     ("trace", "Trace each figure", "Every number names its source, its licence or its release date, and links to the original paper or post."),
     ("people", "Know what AI did", "Claude, an AI (artificial intelligence) model, writes the code and the drafts. We ratify the methods and approve what is published."),
 ]
@@ -226,15 +251,16 @@ def home(papers, posts, order, url):
     latest = [m for i in order for m in [next((m for m in posts if m["info"] is i), None)] if m]
     base = lambda s: "#" if url(s)[0] == "#" else url(s)
     checks = "".join(f"<div>{v.art(a)}<h3>{e(t)}</h3><p>{e(d)}</p></div>" for a, t, d in CHECKS)
+    who = " and ".join(f'<a href="{e(q["linkedin"])}">{e(q["name"])}</a>' for q in json.loads((HERE / "people.json").read_text("utf-8")))
     feature = v.dots(p) if "visuals" in p else f'''<figure class="show"><figcaption><h2>{e(p["chart"]["title"])}</h2><p>{e(p["short_cite"])}. {e(p["chart"]["subtitle"])}</p></figcaption>{chart(p, True)}
 <p class="note">Lines are 95% confidence intervals, clustered by country. One that crosses zero is not significant at the 5% level.</p></figure>'''
     return f'''<section class="hero"><div class="say"><h1>{e(SITE["headline"])}</h1><p>{e(SITE["intro"])}</p>
 <p class="acts"><a class="btn" href="{url(p["slug"])}">Read the latest replication</a><a href="{url("macro")}">See the macro tracker</a></p></div>
 {feature}</section>
-<section class="band sky"><div class="head"><h2>Latest Indian data</h2><a href="{url("macro")}">Charts, sources and earlier posts</a></div>{tiles(latest, base)}</section>
-<section class="band"><div class="head"><h2>Latest replications</h2><a href="{url("replications")}">All replications</a></div>{cards(papers[:3], url)}{key(url)}</section>
-<section class="band mint"><h2>How to check our work</h2><div class="checks">{checks}</div></section>
-<section class="band"><div class="head"><h2>Who we are</h2><a href="{url("about")}">About and contact</a></div>{people(True)}</section>'''
+<section class="band"><div class="head"><h2>Latest Indian data</h2><a href="{url("macro")}">Charts, sources and earlier posts</a></div>{tiles(latest, base)}</section>
+<section class="band last"><div class="head"><h2>Latest replications</h2><a href="{url("replications")}">All replications</a></div>{cards(papers[:3], url)}{key(url)}</section>
+<section class="band mint"><div class="head"><h2>How to check our work</h2><a href="{url("method")}">Our method</a></div><div class="checks">{checks}</div>
+<p class="by">Run by {who}, third-year economics students at PES University (PESU). <a href="{url("about")}">About and contact</a></p></section>'''
 
 
 def paper(p, url):
@@ -245,7 +271,6 @@ def paper(p, url):
     byline, title, body = m.groups()
     body = re.sub(r"^### ", "## ", body, flags=re.M)
     body = md(body, p["slug"])
-    toc = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall(r'<h2 id="(.*?)">(.*?)</h2>', body) + [(p["slug"] + "-cite", "Cite this replication"), (p["slug"] + "-corrections", "Corrections")])
     k, c = p["cmp"], p["chart"]
     live = SITE["base_url"] + p["slug"] + "/"
     cite = f'India Evidence Desk ({p["published_date"][:4]}). "{title}". Published {day(p["published_date"])}. {live}'
@@ -253,16 +278,19 @@ def paper(p, url):
     fixes = f"<ul>{fixes}</ul>" if fixes else "<p>No corrections so far.</p>"
     code = f'{SITE["repo_url"]}/tree/main/papers/{p["dir"].name}'
     has = "visuals" in p
-    more = f'{v.world(p)}<section class="band duo">{v.leaveout(p)}{v.ladder(p)}</section>' if has else ""
-    return f'''{f'<div class="pic wide">{v.art(p["visuals"]["art"])}</div>' if has else ""}<header class="top"><h1>{e(title)}</h1><p class="note">{e(p["theme"])}. Published {day(p["published_date"])}. Last changed {day(p["updated_date"])}.</p>
+    views = [("estimate", "Main estimate", f'<figure class="full"><figcaption><h2>{e(c["title"])}</h2><p>{e(c["subtitle"])}</p></figcaption>{chart(p)}<p class="note">{e(c["note"])}</p><p class="note">{e(c["source"])}</p></figure>')]
+    if has:
+        views += [("countries", "Leave one country out", v.leaveout(p)), ("map", "Where and when", v.world(p)), ("types", "Contract types", v.ladder(p))]
+    tabs = "".join(f'<a href="#{p["slug"]}-{i}">{t}</a>' for i, t, _ in views)
+    panels = "".join(f'<div class="panel view" id="{p["slug"]}-{i}">{h}</div>' for i, _, h in views)
+    body += (f'<h2 id="{p["slug"]}-cite">Cite this replication</h2><p class="cite">{e(cite)}</p><button class="copy" type="button" data-copy="{e(cite)}">Copy citation</button><p>Please also cite the original paper.</p>'
+             f'<h2 id="{p["slug"]}-corrections">Corrections</h2>{fixes}')
+    return f'''<header class="top{" pictured" if has else ""}"><div><h1>{e(title)}</h1><p class="note">{e(p["theme"])}. Published {day(p["published_date"])}. Last changed {day(p["updated_date"])}.</p>
 <p class="lead">{e(" ".join(p["summary"]))}</p>
-<dl class="facts"><div><dt>Grade</dt><dd><strong class="grade {k["grade"].lower()}">{e(k["grade"])}</strong></dd></div><div><dt>Published</dt><dd>{float(k["paper_coef"]):.3f}</dd></div><div><dt>Ours</dt><dd>{float(k["my_coef"]):.3f}</dd></div>
-<div class="wide"><dt>Main limit</dt><dd>{e(p["main_limit"])}</dd></div></dl>
-<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a><a href="{e(p["linkedin_url"])}">LinkedIn post</a></p></header>
-<section class="band"><figure class="full"><figcaption><h2>{e(c["title"])}</h2><p>{e(c["subtitle"])}</p></figcaption>{chart(p)}<p class="note">{e(c["note"])}</p><p class="note">{e(c["source"])}</p></figure></section>{more}
-<section class="band split"><nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>{toc}</ul></nav><article class="prose">{body}<p class="note">{e(byline)}</p>
-<h2 id="{p["slug"]}-cite">Cite this replication</h2><p class="cite">{e(cite)}</p><button class="copy" type="button" data-copy="{e(cite)}">Copy citation</button><p>Please also cite the original paper.</p>
-<h2 id="{p["slug"]}-corrections">Corrections</h2>{fixes}</article></section>'''
+<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a><a href="{e(p["linkedin_url"])}">LinkedIn post</a></p></div>{f'<div class="pic">{v.art(p["visuals"]["art"])}</div>' if has else ""}
+{facts(k, p["main_limit"])}</header>
+<section class="band sky tabs"><nav class="pills" aria-label="Charts">{tabs}</nav>{panels}</section>
+<section class="band last"><article class="prose wide">{fold(body, KEEP_OPEN["paper"])}<p class="note">{e(byline)}</p></article></section>'''
 
 
 def simple(name, url):
@@ -274,8 +302,7 @@ def simple(name, url):
              '<p><span>0%</span><span>5%</span><span>25%</span><span>and more</span></p><figcaption>Gap between our estimate and the paper\'s, when the sign and significance match</figcaption></figure>')
     grades = ruler + '<dl class="grades">' + "".join(f"<div><dt>{g}</dt><dd>{d}</dd></div>" for g, d in GRADES) + "</dl>"
     body = body.replace("<p>{{grades}}</p>", grades).replace("<p>{{people}}</p>", people())
-    toc = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall(r'<h2 id="(.*?)">(.*?)</h2>', body))
-    return f'<header class="top plain"><h1>{e(title)}</h1></header><section class="band split page-{name}"><nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>{toc}</ul></nav><article class="prose">{body}</article></section>'
+    return f'<header class="top plain"><h1>{e(title)}</h1></header><section class="band last page-{name}"><article class="prose wide">{fold(body, KEEP_OPEN[name])}</article></section>'
 
 
 def gaps(body):
@@ -322,6 +349,7 @@ def main():
 
     def write(f, here, up, title, desc, body):
         url = lambda s: up + (s + "/" if s else "")
+        body = body.replace("p = 0.", "p\u00a0=\u00a00.")     # keeps a p-value on one line
         card = f"card-{here or 'home'}.png"
         card = card if (HERE / "assets" / card).exists() else "card-home.png"
         name = title if title == SITE["name"] else f'{title} | {SITE["name"]}'

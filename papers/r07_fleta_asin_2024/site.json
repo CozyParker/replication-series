@@ -60,7 +60,7 @@
     "dots": {
       "check": "8 Exploratory: without the repeated Brazilian utilities",
       "title": "128 of 2,215 records carry the result",
-      "text": "Each dot is one renewable energy project record. The green ones are nine Brazilian utilities, recorded again for most years."
+      "text": "From our latest replication, on contract risk and private money in renewable energy. Each dot is one project record. The green ones are nine Brazilian utilities, recorded again for most years."
     },
     "map": {
       "mark": "Brazil",
@@ -68,7 +68,7 @@
         "Brazil": "on",
         "China": "on",
         "India": "on",
-        "Mexico": "left",
+        "Mexico": "above",
         "South Africa": "below"
       },
       "title": "Brazil holds almost a quarter of the records",

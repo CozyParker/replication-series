@@ -22,7 +22,37 @@
     });
     box.addEventListener('pointerleave', () => { tip.hidden = at.hidden = true; });
   });
-  const open = () => { const d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true; };
+  // One panel of a tab group shows at a time. Without this script every panel is visible.
+  const pick = panel => {
+    const box = panel.closest('.tabs');
+    box.querySelectorAll('.panel').forEach(q => { q.hidden = q !== panel; });
+    box.querySelectorAll('nav a').forEach(a => { if (a.hash === '#' + panel.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  };
+  document.querySelectorAll('.tabs').forEach(box => {
+    pick(box.querySelector('.panel'));
+    box.querySelector('nav').addEventListener('click', ev => {
+      const a = ev.target.closest('a');
+      if (!a) return;
+      ev.preventDefault();
+      pick(document.getElementById(a.hash.slice(1)));
+      history.replaceState(null, '', a.hash);
+    });
+  });
+  const open = () => {
+    const d = document.getElementById(location.hash.slice(1));
+    if (!d) return;
+    if (d.matches('.panel')) pick(d);
+    for (let q = d; q; q = q.parentElement) if (q.tagName === 'DETAILS') q.open = true;
+    if (d.closest('.panel, details')) d.scrollIntoView();
+  };
+  let shut = [], away = [];
+  addEventListener('beforeprint', () => {
+    shut = [...document.querySelectorAll('.fold:not([open])')];
+    away = [...document.querySelectorAll('.panel[hidden]')];
+    shut.forEach(d => { d.open = true; });
+    away.forEach(d => { d.hidden = false; });
+  });
+  addEventListener('afterprint', () => { shut.forEach(d => { d.open = false; }); away.forEach(d => { d.hidden = true; }); });
   addEventListener('hashchange', open);
   open();
   document.querySelectorAll('.dots').forEach(box => {
