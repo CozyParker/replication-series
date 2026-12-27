@@ -1,0 +1,2 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Model 3,LogPI,0.359,0.1521,2215,0.3593,0.152,2215,True,True,1.001,Exact,Table 4,"TypePPP10; paper t 2.36, mine 2.36 (joint 2.36); LR test 146.96 vs 149.96; Wald 2819.21 vs 2819.21; project-level SE 0.0397"

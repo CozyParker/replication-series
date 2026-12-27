@@ -1,0 +1,47 @@
+test,sample,variable,coef,se_country,p,N,countries,note
+T1 Risk step on credit,one row per project,"Credit, 10 points",-0.0031842369208847114,0.010454194522633978,0.7606788881145374,1930.0,68,
+T2 Within country,one row per project,"Credit, 10 points",0.04034605475406457,0.03490801879835881,0.24777039636324694,1930.0,68,
+T3 Threshold jump,one row per project,Credit above 52.4% of GDP,0.29622800218370327,0.10309904779864994,0.16116116116116116,1930.0,68,11 countries cross the level; bootstrap p-value
+T4 Curve,one row per project,Credit squared,-0.0010367449096133877,0.001676126804083381,0.536222019472075,1930.0,68,turning point 61% of GDP; data 5 to 158
+T5 Log private investment,one row per project,Risk step x credit,-0.0194218050349255,0.00877295130527079,0.026840614782704712,1930.0,68,
+T5 Log private investment,one row per project,Risk step at average credit,0.04718000654864488,0.03359038027893059,0.1601494828164599,1930.0,68,
+T5 Log private investment,one row per project,"Credit, 10 points",0.024536580693024636,0.01133262584718256,0.03037791695117625,1930.0,68,
+T6 Private ownership,one row per project,"Credit, 10 points",0.0207830186225082,0.012585890766642472,0.0986783506695703,1930.0,68,
+T1 Risk step on credit,"one row per project, no Brazil BROT","Credit, 10 points",-0.0057425404241767085,0.010620983239607442,0.5887289964909044,1919.0,68,
+T2 Within country,"one row per project, no Brazil BROT","Credit, 10 points",0.027426980229354508,0.036444363235239106,0.4517075955829709,1919.0,68,
+T3 Threshold jump,"one row per project, no Brazil BROT",Credit above 48.8% of GDP,0.22611846169696412,0.10049390553239786,0.44644644644644643,1919.0,68,14 countries cross the level; bootstrap p-value
+T4 Curve,"one row per project, no Brazil BROT",Credit squared,-0.0007480725914131801,0.0018059569748033683,0.6787093087835632,1919.0,68,turning point 38% of GDP; data 5 to 158
+T5 Log private investment,"one row per project, no Brazil BROT",Risk step x credit,-0.01617593466639988,0.010173250849688332,0.11182448435692822,1919.0,68,
+T5 Log private investment,"one row per project, no Brazil BROT",Risk step at average credit,0.01725840342413998,0.023006426203847147,0.4531608923015157,1919.0,68,
+T5 Log private investment,"one row per project, no Brazil BROT","Credit, 10 points",0.023361498643002923,0.011572631251048474,0.043519956310409884,1919.0,68,
+T6 Private ownership,"one row per project, no Brazil BROT","Credit, 10 points",0.019549685225792323,0.012403558819724523,0.11499465646807508,1919.0,68,
+T1 Risk step on credit,all rows,"Credit, 10 points",-0.004204235509173197,0.012401290010350069,0.7345976905816469,2132.0,68,
+T2 Within country,all rows,"Credit, 10 points",0.05703361708661575,0.0386541801227051,0.14008251691124005,2132.0,68,
+T3 Threshold jump,all rows,Credit above 52.4% of GDP,0.30100614932296527,0.1234179631335049,0.6836836836836837,2132.0,68,11 countries cross the level; bootstrap p-value
+T4 Curve,all rows,Credit squared,-0.00211630418287364,0.0015690182395175299,0.1773986794041058,2132.0,68,turning point 66% of GDP; data 5 to 158
+T5 Log private investment,all rows,Risk step x credit,-0.026658310414818035,0.01455223283965676,0.06696555180436252,2132.0,68,
+T5 Log private investment,all rows,Risk step at average credit,0.33484750424987075,0.14957910759462237,0.025182078773705464,2132.0,68,
+T5 Log private investment,all rows,"Credit, 10 points",0.03006188889807868,0.016079750163537267,0.061546403458652095,2132.0,68,
+T6 Private ownership,all rows,"Credit, 10 points",0.023225120146937263,0.01343986121034201,0.08397435231155471,2132.0,68,
+T1 Risk step on credit,"all rows, no Brazil BROT","Credit, 10 points",0.0013594272424139599,0.013508473633178615,0.9198400943136118,2002.0,68,
+T2 Within country,"all rows, no Brazil BROT","Credit, 10 points",0.03157898774752111,0.0364787496511201,0.386664712145227,2002.0,68,
+T3 Threshold jump,"all rows, no Brazil BROT",Credit above 48.8% of GDP,0.19959935286665517,0.09245881961395042,0.3263263263263263,2002.0,68,14 countries cross the level; bootstrap p-value
+T4 Curve,"all rows, no Brazil BROT",Credit squared,-0.00048344476573843287,0.0018639431215693686,0.7953523247646322,2002.0,68,turning point 90% of GDP; data 5 to 158
+T5 Log private investment,"all rows, no Brazil BROT",Risk step x credit,-0.005500878479445977,0.013494318606711811,0.6835350308089947,2002.0,68,
+T5 Log private investment,"all rows, no Brazil BROT",Risk step at average credit,-0.020319692049681905,0.04708231053042535,0.6660481102051221,2002.0,68,
+T5 Log private investment,"all rows, no Brazil BROT","Credit, 10 points",0.022338186117463903,0.011570793060128,0.053536676989540656,2002.0,68,
+T6 Private ownership,"all rows, no Brazil BROT","Credit, 10 points",0.019636003700941124,0.012687513778189385,0.12170330160366251,2002.0,68,
+T1 leave one country out,one row per project,without India,-0.008566408461132597,,0.39206587224343836,,67,p below 0.05 in 0 of 68 runs
+T1 leave one country out,one row per project,without Turkey,0.007747084063707296,,0.5277547809239433,,67,p below 0.05 in 0 of 68 runs
+Rival: adjusted R-squared,one row per project,credit alone,0.027508029037984993,,,1930.0,68,
+Rival: adjusted R-squared,one row per project,credit and income,0.02707166069615774,,,1930.0,68,
+Rival: adjusted R-squared,one row per project,"period, technology, capacity",0.11851344132616648,,,1930.0,68,
+Rival: adjusted R-squared,one row per project,country alone,0.1520335211521554,,,1930.0,68,
+Rival: adjusted R-squared,one row per project,country and credit,0.16452079369653483,,,1930.0,68,
+T1 leave one country out,"one row per project, no Brazil BROT",without India,-0.011434011900324703,,0.2612674989771292,,67,p below 0.05 in 0 of 68 runs
+T1 leave one country out,"one row per project, no Brazil BROT",without Turkey,0.00471069886851054,,0.7074117803057369,,67,p below 0.05 in 0 of 68 runs
+Rival: adjusted R-squared,"one row per project, no Brazil BROT",credit alone,0.0345579100751382,,,1919.0,68,
+Rival: adjusted R-squared,"one row per project, no Brazil BROT",credit and income,0.03431665630036407,,,1919.0,68,
+Rival: adjusted R-squared,"one row per project, no Brazil BROT","period, technology, capacity",0.10458792053627897,,,1919.0,68,
+Rival: adjusted R-squared,"one row per project, no Brazil BROT",country alone,0.16223130038391775,,,1919.0,68,
+Rival: adjusted R-squared,"one row per project, no Brazil BROT",country and credit,0.17035506801597566,,,1919.0,68,
