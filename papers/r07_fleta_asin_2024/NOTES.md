@@ -7,13 +7,13 @@ All 22 models with a risk coefficient match the paper (ratio 0.978 to 1.001). R 
 - Renewable share: later World Bank release (mean 31.715 against 32.262). Moves Models 13 to 23 slightly.
 - Standard errors: the design treated coefficients and variances separately. A joint version, added after the headline run, reproduces the paper's t-statistics and Wald statistics (Model 3: 2819.21). The grade is Exact with either.
 
-## Found in the paper
+## Findings and differences
 - The result depends on Brazil. Without Brazil: 0.067, p = 0.08. Leaving out any other country keeps p below 0.05.
-- Within Brazil it depends on 130 BROT rows. Without them: 0.015, p = 0.79. 128 of the 130 are nine utilities repeated year after year; most also distribute electricity.
-- BOO, one step riskier than BOT, attracts less investment than BOT, not more (-0.36, p = 0.06). The effect is not a steady rise along the scale.
-- Large and small hydro labels are swapped in Tables 2 and 3 only. Table 4 has them right.
+- Within Brazil it depends on 130 BROT rows. Without them: 0.015, p = 0.79. Without only the 128 rows of the nine utilities: 0.030, p = 0.51. 128 of the 130 are nine utilities repeated year after year; most also distribute electricity.
+- BOO, one step riskier than BOT, has a lower estimate than BOT, not a higher one (-0.36), though not significant at the 5% level (p = 0.06).
+- Large and small hydro labels in the paper's Tables 2 and 3 differ from the source data; Table 4 agrees with it.
 - The World Bank support variable equals "any bank listed" (1,157). Projects naming a World Bank Group lender: 190; coefficient 0.18 instead of 0.34.
-- Table 4 prints a likelihood-ratio statistic of 146.96 for Model 3; the rebuilt value is 149.96. The other Table 4 models match, so this looks like a misprint.
+- Table 4 prints a likelihood-ratio statistic of 146.96 for Model 3; the rebuilt value is 149.96. The other Table 4 models match.
 - Capacity mixes units: 124 projects are not recorded in megawatts. Without them: 0.288, p = 0.11.
 
 ## Status of the checks

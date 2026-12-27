@@ -57,6 +57,8 @@ mixed("7 Model 13, World Bank Group named", x, Y, v="WB_named", note=f"{int(x.WB
 brot, br = x.TypePPP10 == 5, x.country == "Brazil"
 key = ["country", "Projectname"]
 mixed("8 Exploratory: without Brazil's BROT rows", x[~(brot & br)])
+ut = x[brot & br].groupby("Projectname").obs.transform("size") > 1  # utilities recorded in more than one year
+mixed("8 Exploratory: without the repeated Brazilian utilities", x.drop(ut[ut].index), note=f"{ut.sum()} rows, {x.loc[ut[ut].index].Projectname.nunique()} utilities")
 mixed("8 Exploratory: without all other BROT rows", x[~(brot & ~br)])
 first = x.sort_values(["year", "obs"]).drop_duplicates(key)
 mixed("8 Exploratory: one row per project name (first year)", first)

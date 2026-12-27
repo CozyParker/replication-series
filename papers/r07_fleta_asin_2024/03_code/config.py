@@ -15,7 +15,7 @@ TYPE10 = {"Management contract": 1, "Lease contract": 2, "Rehabilitate, operate,
           "Rehabilitate, lease or rent, and transfer": 4, "Build, rehabilitate, operate, and transfer": 5,
           "Build, lease, and transfer": 6, "Build, operate, and transfer": 7, "Build, own, and operate": 8,
           "Merchant": 9, "Rental": 10}
-# Technology pattern: variable name. DHydroL and DHydroS follow the source labels (swapped in the paper's Tables 2 and 3, right in Table 4).
+# Technology pattern: variable name. DHydroL and DHydroS follow the source labels (the labels in the paper's Tables 2 and 3 differ from the source data; Table 4 agrees with it).
 TECH = {"Solar": "DSolar", "Wind": "DWind", "Hydro, Large": "DHydroL", "Hydro, Small": "DHydroS",
         "Waste": "DWaste", "Biogas": "DBiogas", "Biomass": "DBiomass", "Geothermal": "DGeothermal"}
 EUROPE = {"Albania", "Belarus", "Bulgaria", "North Macedonia", "Russian Federation", "Ukraine"}
@@ -35,6 +35,7 @@ INTERACT = dict(zip(range(14, 24), FACTORS))
 CONTINUOUS = {"GDPpercap", "Checks", "RenewEneComp"}
 
 HEADLINE = 3
+# All PAPER values below are from Fleta-Asín and Muñoz (2024), https://doi.org/10.1016/j.jenvman.2024.120650
 # Reported values: model -> (variable, coefficient, t, likelihood-ratio test, Wald chi-squared, table)
 PAPER = {2: ("TypePPP3", 1.751, 3.07, 133.44, 2867.23, "Table 4"), 3: ("TypePPP10", 0.359, 2.36, 146.96, 2819.21, "Table 4"),
          4: ("TypePPP10D", 1.944, 2.08, 147.16, 2401.11, "Table 4"), 5: ("TypePPP10I", 2.133, 2.36, 148.46, 3125.0, "Table 4"),
@@ -47,7 +48,7 @@ PAPER = {2: ("TypePPP3", 1.751, 3.07, 133.44, 2867.23, "Table 4"), 3: ("TypePPP1
          18: ("Interaction", -0.061, -1.33, 188.85, 10564.45, "Table 6"), 19: ("Interaction", -0.112, -2.41, 185.09, 9756.44, "Table 6"),
          20: ("Interaction", -0.380, -2.96, 176.42, 8740.83, "Table 6"), 21: ("Interaction", 0.094, 1.49, 169.04, 13064.23, "Table 6"),
          22: ("Interaction", 0.073, 1.45, 159.17, 12808.29, "Table 6"), 23: ("Interaction", 0.007, 1.92, 205.46, 9438.73, "Table 6")}
-# Table 4, Model 3, all other coefficients. Hydro labels are right in Table 4; they are swapped only in Tables 2 and 3.
+# Table 4, Model 3, all other coefficients. Hydro labels in Table 4 agree with the source data.
 PAPER_M3 = {"D97_02": -0.769, "D03_08": -0.491, "D09_13": 0.106, "DEurope": -0.360, "DAsia": -0.075, "DAmerica": -0.130,
             "DWind": 0.125, "DHydroL": -0.187, "DHydroS": 0.159, "DWaste": 0.073, "DBiogas": -0.127, "DBiomass": -0.230,
             "DGeothermal": 0.821, "LogCap": 0.680, "const": 3.599}
