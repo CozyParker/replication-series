@@ -3,8 +3,10 @@
 bad=$(git diff --cached --name-only --diff-filter=ACMR | grep -iE '(^|/)02_data/|\.(dta|sav|parquet|rds|rdata|xlsx?|zip|gz|7z)$|brazil_brot_projects\.csv$')
 big=$(git diff --cached --name-only --diff-filter=ACMR | while IFS= read -r f; do
   [ "$(git cat-file -s ":$f")" -gt 1000000 ] && echo "$f"; done)
-if [ -n "$bad$big" ]; then
-  echo "Commit blocked. Data files or files over 1 MB:" >&2
-  printf '%s\n%s\n' "$bad" "$big" | sed '/^$/d' | sort -u >&2
+long=$(git diff --cached --name-only --diff-filter=ACMR | grep -iE '\.(csv|tsv|txt|json)$' | while IFS= read -r f; do
+  [ "$(git cat-file -p ":$f" | wc -l)" -gt 600 ] && echo "$f"; done)
+if [ -n "$bad$big$long" ]; then
+  echo "Commit blocked. Data files, tables over 600 lines, or files over 1 MB:" >&2
+  printf '%s\n%s\n%s\n' "$bad" "$big" "$long" | sed '/^$/d' | sort -u >&2
   exit 1
 fi
