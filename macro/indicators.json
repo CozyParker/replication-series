@@ -1,0 +1,7 @@
+[
+  {"id": "cpi_yoy", "name": "Consumer price inflation", "short": "Inflation", "slug": "inflation", "chart": "line", "unit": "%", "chart_title": "Consumer Price Index inflation, % on a year earlier", "axis": [0, 8], "ticks": [0, 2, 4, 6, 8], "decimals": 2, "dates": "month"},
+  {"id": "repo_rate", "name": "Policy repo rate", "short": "Repo rate", "slug": "repo-rate", "chart": "step", "unit": "%", "chart_title": "Policy repo rate after each decision, %", "axis": [4.5, 6.5], "ticks": [4.5, 5, 5.5, 6, 6.5], "decimals": 2, "dates": "day"},
+  {"id": "iip_yoy", "name": "Industrial production", "short": "Industry", "slug": "industry", "chart": "line", "unit": "%", "chart_title": "Index of Industrial Production, % growth on a year earlier", "axis": [0, 15], "ticks": [0, 5, 10, 15], "decimals": 1, "dates": "month"},
+  {"id": "fx_reserves", "name": "Foreign exchange reserves", "short": "Reserves", "slug": "reserves", "chart": "line", "unit": "", "chart_title": "Foreign exchange reserves, USD billion", "axis": [650, 800], "ticks": [650, 700, 750, 800], "decimals": 1, "dates": "day"},
+  {"id": "gst_collections", "name": "GST (Goods and Services Tax) collections", "short": "GST", "slug": "gst", "chart": "pair", "unit": "", "chart_title": "Gross GST collections in the same report, ₹ crore", "dates": "month"}
+]

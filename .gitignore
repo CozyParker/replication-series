@@ -2,3 +2,5 @@
 brazil_brot_projects.csv
 __pycache__/
 .pytest_cache/
+_site/
+_preview/

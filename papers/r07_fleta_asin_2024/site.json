@@ -1,0 +1,58 @@
+{
+  "published": true,
+  "slug": "contract-risk-private-investment",
+  "short_cite": "Fleta-Asín and Muñoz (2024)",
+  "paper_title": "Risk allocation schemes between public and private sectors in green energy projects",
+  "journal": "Journal of Environmental Management 357, 120650",
+  "paper_url": "https://doi.org/10.1016/j.jenvman.2024.120650",
+  "theme": "Development economics",
+  "question": "Does more risk for the company bring more private money?",
+  "main_limit": "The link depends on Brazil. Without it the estimate falls to 0.067 and is not significant at the 5% level (p = 0.08).",
+  "chart": {
+    "title": "The published result is rebuilt exactly, but it depends on Brazil",
+    "subtitle": "Change in log private investment for one step up the paper's 10-step contract-risk scale. Renewable energy projects, 1997 to 2019.",
+    "source_file": "04_outputs/robustness.csv",
+    "variable": "TypePPP10",
+    "se_column": "se_country",
+    "axis": [
+      -0.16,
+      0.72
+    ],
+    "ticks": [
+      0,
+      0.2,
+      0.4,
+      0.6
+    ],
+    "rows": [
+      {
+        "check": "2 Without Brazil",
+        "label": "Without Brazil"
+      },
+      {
+        "check": "8 Exploratory: without Brazil's BROT rows",
+        "label": "Without 130 Brazilian rehabilitation-contract rows"
+      },
+      {
+        "check": "8 Exploratory: one row per project name (investment summed)",
+        "label": "One row per project, yearly investment added up"
+      },
+      {
+        "check": "8 Exploratory: one row per project name (first year)",
+        "label": "One row per project, first year only"
+      }
+    ],
+    "headline_check": "0 Headline",
+    "note": "Dots are estimates; lines are 95% confidence intervals, clustered by country. A line that crosses zero means not significant at the 5% level. The paper's interval is worked out from its t-statistic. The last three rows are checks added after seeing the Brazil result.",
+    "source": "Data: Fernández-Olmos et al. (2025), Zenodo 14786273, CC BY 4.0; Cruz, Keefer and Scartascini (2021), CC BY-NC-ND 3.0 IGO; World Bank, World Development Indicators, CC BY 4.0."
+  },
+  "published_date": "2026-12-27",
+  "updated_date": "2026-12-27",
+  "corrections": [],
+  "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:share:7542874322869071872/",
+  "summary": [
+    "A 2024 study found that renewable energy contracts which pass more risk to a private company go with more private investment.",
+    "We rebuilt its sample of 2,215 project records in 73 developing countries from public data and got the same main number.",
+    "The link rests mainly on nine Brazilian utilities, so it may not hold elsewhere, and it does not show cause."
+  ]
+}

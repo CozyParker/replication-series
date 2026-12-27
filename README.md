@@ -1,5 +1,7 @@
 # Replication series
 
+Website: https://cozyparker.github.io/replication-series/
+
 Published economic studies, re-estimated on public data. One folder per paper, with our own code, result tables and a write-up. No raw data is stored here.
 
 | Paper | Main result: paper | Ours | Grade | Write-up |
@@ -32,3 +34,6 @@ Our code: MIT. The article and the data belong to their owners and keep the lice
 
 ## For contributors
 Run `git config core.hooksPath hooks` once after cloning. The check in `hooks/pre-commit` then blocks commits that contain data files.
+
+## Website
+`site/` builds the website from the paper folders and `macro/`, which holds the published macro posts and their chart tables. See [site/README.md](site/README.md).

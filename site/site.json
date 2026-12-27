@@ -1,0 +1,11 @@
+{
+  "name": "India Evidence Desk",
+  "headline": "Published research, re‑estimated on public data",
+  "intro": "We rebuild one main result from a published paper with our own code, and report whether it holds and where it breaks. We also track Indian economic data every week.",
+  "description": "Replications of published economic research and a weekly tracker of Indian economic data, with sources, code and limits.",
+  "repo_url": "https://github.com/CozyParker/replication-series",
+  "linkedin_url": "https://www.linkedin.com/company/indiaevidencedesk",
+  "tagline": "Economic data and replications",
+  "base_url": "https://cozyparker.github.io/replication-series/",
+  "email": "varun.singoor@hotmail.com"
+}

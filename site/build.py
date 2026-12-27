@@ -1,0 +1,318 @@
+"""Build the website from the paper folders.
+
+python site/build.py            published papers only; stops if a [[gap]] is unfilled
+python site/build.py --draft    every paper, with a draft notice and gaps marked
+Output: _site/ (one folder per page). A draft also writes _preview/index.html, all pages in one file.
+Macro posts come from macro/posts/, filled by import_macro.py.
+
+A paper appears once its folder has a site.json. Only that file, 05_comparison.csv,
+06_writeup.md and the chart's source file are read; nothing in 02_data/ is touched.
+"""
+import base64, csv, html, json, re, shutil, sys
+from datetime import date
+from pathlib import Path
+import markdown
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+DRAFT = "--draft" in sys.argv
+SITE = json.loads((HERE / "site.json").read_text("utf-8"))
+JS = (HERE / "site.js").read_text("utf-8")
+CSS = (HERE / "style.css").read_text("utf-8")
+GRADES = [
+    ("Exact", "Same sign and significance level. Estimate within 5% of the paper."),
+    ("Close", "Same sign and significance level. Estimate within 25%."),
+    ("Qualitative", "Same sign, and the same side of the 5% significance level. Estimate differs by more than 25%."),
+    ("Fail", "The sign or the significance differs."),
+]
+e = html.escape
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def day(s, short=False):
+    d = date.fromisoformat(s)
+    m = MONTHS[d.month - 1]
+    return f"{d.day} {m[:3] if short else m} {d.year}"
+
+
+def month(s):
+    d = date.fromisoformat(s)
+    return f"{MONTHS[d.month - 1][:3]} {d.year}"
+
+
+def md(text, prefix):
+    out = markdown.markdown(text, extensions=["tables", "sane_lists"])
+    out = re.sub(r'(?<!["=>/\w])(https?://[^\s<]+?)(?=[.,;]?(?:\s|<|$))', r'<a href="\1">\1</a>', out)
+    out = re.sub(r"<h([23])>(.*?)</h\1>", lambda m: f'<h{m[1]} id="{prefix}-{slug(m[2])}">{m[2]}</h{m[1]}>', out)
+    return out.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", re.sub(r"<.*?>", "", s).lower()).strip("-")
+
+
+def rows_of(path):
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def load_papers():
+    papers = []
+    for f in sorted((ROOT / "papers").glob("*/site.json"), reverse=True):
+        p = json.loads(f.read_text("utf-8"))
+        if not (p["published"] or DRAFT):
+            continue
+        p["dir"] = f.parent
+        p["cmp"] = rows_of(f.parent / "05_comparison.csv")[0]
+        if p["cmp"]["grade"] not in dict(GRADES):
+            sys.exit(f"{f.parent.name}: unknown grade {p['cmp']['grade']!r}")
+        c = p["chart"]
+        res = {r["check"]: r for r in rows_of(f.parent / c["source_file"]) if r["variable"] == c["variable"]}
+        def ours(check, label):
+            r = res[check]
+            return label, int(float(r["N"])), float(r["coef"]), float(r[c["se_column"]]), "ours"
+        k = p["cmp"]
+        p["points"] = [("Published in the paper", int(k["paper_n"]), float(k["paper_coef"]), float(k["paper_se"]), "theirs"),
+                       ours(c["headline_check"], "Our rebuild")] + [ours(r["check"], r["label"]) for r in c["rows"]]
+        papers.append(p)
+    return papers
+
+
+def load_posts():
+    known = {i["id"]: i for i in json.loads((ROOT / "macro" / "indicators.json").read_text("utf-8"))}
+    posts = []
+    for f in (ROOT / "macro" / "posts").glob("*.md"):
+        _, head, body = f.read_text("utf-8").split("---\n", 2)
+        m = dict(line.split(": ", 1) for line in head.strip().splitlines())
+        paras = body.strip().split("\n\n")
+        lead = re.match(r"(.+?): (?:(USD) \(.*?\) )?(\S+)( billion| crore)? (.+)\.$", paras[0])
+        if not lead or not paras[-1].startswith("Source: "):
+            sys.exit(f"{f.name}: the text must open with 'Name: value period.' and end with a Source line")
+        m["value"] = (lead[2] + " " if lead[2] else "") + lead[3] + (lead[4] or "")
+        m["when"] = lead[5]
+        m["paras"], (m["source"], m["disclaimer"]) = paras[:-1], paras[-1].split("\n")
+        m["info"], m["rows"], m["key"] = known[m["indicator_id"]], rows_of(f.with_suffix(".csv")), f.stem.replace("_", "-")
+        posts.append(m)
+    return sorted(posts, key=lambda m: (m["release_date"], m["key"]), reverse=True), list(known.values())
+
+
+def macro_chart(m):
+    i = m["info"]
+    if i["chart"] == "pair":
+        a = re.search(r"₹([\d,]+) crore in (\w+ \d{4})", m["paras"][0])
+        b = re.search(r"vs (\w+ \d{4}) \(same report, year-ago value ₹([\d,]+) crore\)", m["paras"][1])
+        if not a or not b:
+            sys.exit(f"{m['key']}: both values must be in the text")
+        pts = [(b[1], b[2]), (a[2], a[1])]
+        top = max(int(v.replace(",", "")) for _, v in pts)
+        bars = "".join(f'<li><span>{l}</span><div><i style="width:{int(v.replace(",", "")) / top * 100:.1f}%"></i></div><b>{v}</b></li>' for l, v in pts)
+        return f'<figure class="mini"><figcaption>{e(i["chart_title"])}</figcaption><ul class="pair">{bars}</ul></figure>'
+    lo, hi = i["axis"]
+    show = month if i["dates"] == "month" else lambda s: day(s, True)
+    num = lambda v: f'{v:.{i["decimals"]}f}{i["unit"]}'
+    data = [(date.fromisoformat(r["date"]), float(r["value"]), show(r["date"])) for r in m["rows"]]
+    t0, t1 = data[0][0].toordinal(), data[-1][0].toordinal()
+    pts = [((d.toordinal() - t0) / (t1 - t0) * 100, (hi - v) / (hi - lo) * 100, l, v) for d, v, l in data]
+    if any(not 0 <= y <= 100 for _, y, _, _ in pts):
+        sys.exit(f"{m['key']}: a value leaves the chart axis; widen it in macro/indicators.json")
+    path, last = "", None
+    for x, y, *_ in pts:
+        path += f"M{x:.2f} {y:.2f}" if last is None else (f"H{x:.2f}V{y:.2f}" if i["chart"] == "step" else f"L{x:.2f} {y:.2f}")
+        last = x, y
+    grid = "".join(f'<i style="top:{(hi - t) / (hi - lo) * 100:.2f}%"><span>{t:g}</span></i>' for t in i["ticks"])
+    hover = e(json.dumps([[round(x, 2), round(y, 2), f"{l}: {num(v)}"] for x, y, l, v in pts], ensure_ascii=False))
+    table = "".join(f"<tr><td>{l}</td><td>{num(v)}</td></tr>" for _, _, l, v in reversed(pts))
+    return (f'<figure class="mini"><figcaption>{e(i["chart_title"])}</figcaption><div class="line" role="img" aria-label="{e(m["alt_text"])}" data-points="{hover}">{grid}'
+            f'<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{path}"/></svg><u style="left:{last[0]}%;top:{last[1]:.2f}%"></u>'
+            f'<b class="{"low" if last[1] < 18 else ""}" style="top:{last[1]:.2f}%">{num(pts[-1][3])}</b></div><div class="ends"><span>{pts[0][2]}</span><span>{pts[-1][2]}</span></div>'
+            f'<details><summary>Show the data as a table</summary><div class="scroll tall"><table><thead><tr><th>Date</th><th>Value</th></tr></thead><tbody>{table}</tbody></table></div></details></figure>')
+
+
+def post_body(m, skip=0):
+    text = "".join(f"<p>{e(t)}</p>" for t in m["paras"][skip:])
+    return f'{text}<p class="note">{e(m["source"])} Published {day(m["published_date"])}. <a href="{e(m["linkedin_url"])}">See the LinkedIn post</a></p>'
+
+
+def macro(posts, order):
+    latest = [next(m for m in posts if m["info"] is i) for i in order if any(m["info"] is i for m in posts)]
+    jump = "".join(f'<a href="#macro-{m["info"]["slug"]}">{e(m["info"]["short"])}</a>' for m in latest)
+    body = "".join(f'<section class="band reading" id="macro-{m["info"]["slug"]}"><div><h2>{e(m["info"]["name"])}</h2><p class="big">{e(m["value"])}</p><p class="when">{e(m["when"])}</p>{post_body(m, 1)}</div>{macro_chart(m)}</section>' for m in latest)
+    old = "".join(f'<details class="old" id="macro-{m["key"]}"><summary><span>{day(m["published_date"])}</span><span>{e(m["info"]["name"])}</span><b>{e(m["value"])}</b><span>{e(m["when"])}</span></summary><div class="reading"><div>{post_body(m)}</div>{macro_chart(m)}</div></details>'
+                  for m in posts if m not in latest)
+    past = f'<section class="band"><h2>Earlier posts</h2><p class="note">Kept as published. Later releases have replaced these figures.</p>{old}</section>' if old else ""
+    return f'<header class="top"><h1>Indian macro tracker</h1><p class="lead">The latest release of five indicators, each with its source. {e(posts[0]["disclaimer"])}</p><nav class="jump" aria-label="Indicators">{jump}</nav></header>{body}{past}'
+
+
+def chart(p, short=False):
+    c = p["chart"]
+    lo, hi = c["axis"]
+    x = lambda v: f"{(v - lo) / (hi - lo) * 100:.2f}%"
+    pts = p["points"][:3] if short else p["points"]
+    grid = "".join(f'<i class="{"zero" if t == 0 else ""}" style="left:{x(t)}"></i>' for t in c["ticks"])
+    out = []
+    for label, n, b, se, who in pts:
+        a, z = b - 1.96 * se, b + 1.96 * se
+        if a < lo or z > hi:
+            sys.exit(f"{p['slug']}: the interval of {label!r} leaves the chart axis")
+        out.append(f'<li class="{who}"><div class="lab">{e(label)}<small>{n:,} records</small></div>'
+                   f'<div class="track">{grid}<span class="ci" style="left:{x(a)};width:{(z - a) / (hi - lo) * 100:.2f}%"></span>'
+                   f'<span class="dot" style="left:{x(b)}"></span><b style="left:{x(b)}">{b:.3f}</b></div></li>')
+    ticks = "".join(f'<span style="left:{x(t)}">{t:.1f}</span>' for t in c["ticks"])
+    return f'<ul class="plot">{"".join(out)}</ul><div class="axis" aria-hidden="true"><div>{ticks}</div></div>'
+
+
+def listing(papers, url):
+    rows = "".join(
+        f'<tr data-theme-name="{e(q["theme"])}"><td class="name"><a href="{url(q["slug"])}">{e(q["question"])}</a><small>{e(q["short_cite"])}, {e(q["journal"])}</small></td>'
+        f'<td data-l="Theme">{e(q["theme"])}</td><td data-l="Date" class="num">{day(q["published_date"], True)}</td>'
+        f'<td data-l="Published" class="num">{float(q["cmp"]["paper_coef"]):.3f}</td><td data-l="Ours" class="num">{float(q["cmp"]["my_coef"]):.3f}</td>'
+        f'<td data-l="Grade"><strong class="grade {q["cmp"]["grade"].lower()}">{e(q["cmp"]["grade"])}</strong></td><td data-l="Main limit">{e(q["main_limit"])}</td></tr>' for q in papers)
+    return f'''<table class="all"><thead><tr><th>Question and paper</th><th>Theme</th><th>Date</th><th>Published</th><th>Ours</th><th>Grade</th><th>Main limit</th></tr></thead><tbody>{rows}</tbody></table>
+<p class="note">Published and Ours are the main estimate in the paper and in our rebuild. <a href="{url("method")}">What the grades mean</a></p>'''
+
+
+def replications(papers, url):
+    themes = sorted({p["theme"] for p in papers})
+    pick = ('<div class="pick" role="group" aria-label="Filter by theme">' + "".join(
+        f'<button type="button" aria-pressed="{"true" if not t else "false"}" data-pick="{e(t)}">{e(t) or "All themes"}</button>' for t in [""] + themes) + "</div>") if len(papers) >= 5 else ""
+    return f'''<header class="top"><h1>Replications</h1><p class="lead">Published studies in monetary policy, gender and development economics, rebuilt from public data. Newest first.</p></header>
+<section class="band">{pick}{listing(papers, url)}</section>'''
+
+
+def people(short=False):
+    return '<div class="people">' + "".join(f'<div><h3>{e(q["name"])}</h3><p>{e(q["role"])}</p>{"" if short else "<p>" + e(q["text"]) + "</p>"}</div>'
+        for q in json.loads((HERE / "people.json").read_text("utf-8"))) + "</div>"
+
+
+CHECKS = [
+    ("Run the code", "Each replication has its own public code, which rebuilds the result from the source files."),
+    ("Read the limits first", "The main limit stands beside every grade, on this page and at the top of each paper's page."),
+    ("Trace each figure", "Every number names its source, its licence or its release date, and links to the original paper or post."),
+    ("Know what AI did", "Claude, an AI (artificial intelligence) model, writes the code and the drafts. We ratify the methods and approve what is published."),
+]
+
+
+def home(papers, posts, order, url):
+    if not papers:
+        sys.exit("No published paper. Set published to true in a paper's site.json, or build with --draft.")
+    p = papers[0]
+    tiles = "".join(f'<a href="{"" if url("macro")[0] == "#" else url("macro")}#macro-{i["slug"]}"><span>{e(i["name"])}</span><b>{e(m["value"])}</b><small>{e(m["when"])}</small></a>'
+                    for i in order for m in [next((m for m in posts if m["info"] is i), None)] if m)
+    checks = "".join(f"<div><h3>{e(t)}</h3><p>{e(d)}</p></div>" for t, d in CHECKS)
+    return f'''<section class="hero"><div class="say"><h1>{e(SITE["headline"])}</h1><p>{e(SITE["intro"])}</p>
+<p class="acts"><a class="btn" href="{url(p["slug"])}">Read the latest replication</a><a href="{url("macro")}">See the macro tracker</a></p></div>
+<figure class="show"><figcaption><h2>{e(p["chart"]["title"])}</h2><p>{e(p["short_cite"])}. {e(p["chart"]["subtitle"])}</p></figcaption>{chart(p, True)}
+<p class="note">Lines are 95% confidence intervals, clustered by country. One that crosses zero is not significant at the 5% level.</p></figure></section>
+<section class="band"><div class="head"><h2>Latest Indian data</h2><a href="{url("macro")}">Charts, sources and earlier posts</a></div><div class="tiles">{tiles}</div></section>
+<section class="band"><div class="head"><h2>Latest replications</h2><a href="{url("replications")}">All replications</a></div>{listing(papers[:5], url)}</section>
+<section class="band"><h2>How to check our work</h2><div class="checks">{checks}</div></section>
+<section class="band"><div class="head"><h2>Who we are</h2><a href="{url("about")}">About and contact</a></div>{people(True)}</section>'''
+
+
+def paper(p, url):
+    text = (p["dir"] / "06_writeup.md").read_text("utf-8")
+    m = re.match(r"# .*?\n+(Drafted by [^\n]*)\n+## ([^\n]*)\n(.*)", text, re.S)
+    if not m:
+        sys.exit(f"{p['slug']}: 06_writeup.md must open with a title, a 'Drafted by' line and a ## heading")
+    byline, title, body = m.groups()
+    body = re.sub(r"^### ", "## ", body, flags=re.M)
+    body = md(body, p["slug"])
+    toc = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall(r'<h2 id="(.*?)">(.*?)</h2>', body) + [(p["slug"] + "-cite", "Cite this replication"), (p["slug"] + "-corrections", "Corrections")])
+    k, c = p["cmp"], p["chart"]
+    live = SITE["base_url"] + p["slug"] + "/"
+    cite = f'India Evidence Desk ({p["published_date"][:4]}). "{title}". Published {day(p["published_date"])}. {live}'
+    fixes = "".join(f'<li>{day(c["date"])}: {e(c["text"])}</li>' for c in p["corrections"])
+    fixes = f"<ul>{fixes}</ul>" if fixes else "<p>No corrections so far.</p>"
+    code = f'{SITE["repo_url"]}/tree/main/papers/{p["dir"].name}'
+    return f'''<header class="top"><h1>{e(title)}</h1><p class="note">{e(p["theme"])}. Published {day(p["published_date"])}. Last changed {day(p["updated_date"])}.</p>
+<p class="lead">{e(" ".join(p["summary"]))}</p>
+<dl class="facts"><div><dt>Grade</dt><dd><strong class="grade {k["grade"].lower()}">{e(k["grade"])}</strong></dd></div><div><dt>Published</dt><dd>{float(k["paper_coef"]):.3f}</dd></div><div><dt>Ours</dt><dd>{float(k["my_coef"]):.3f}</dd></div>
+<div class="wide"><dt>Main limit</dt><dd>{e(p["main_limit"])}</dd></div></dl>
+<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a><a href="{e(p["linkedin_url"])}">LinkedIn post</a></p></header>
+<section class="band"><figure class="full"><figcaption><h2>{e(c["title"])}</h2><p>{e(c["subtitle"])}</p></figcaption>{chart(p)}<p class="note">{e(c["note"])}</p><p class="note">{e(c["source"])}</p></figure></section>
+<section class="band split"><nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>{toc}</ul></nav><article class="prose">{body}<p class="note">{e(byline)}</p>
+<h2 id="{p["slug"]}-cite">Cite this replication</h2><p class="cite">{e(cite)}</p><button class="copy" type="button" data-copy="{e(cite)}">Copy citation</button><p>Please also cite the original paper.</p>
+<h2 id="{p["slug"]}-corrections">Corrections</h2>{fixes}</article></section>'''
+
+
+def simple(name, url):
+    text = (HERE / "pages" / f"{name}.md").read_text("utf-8")
+    text = re.sub(r"\{\{url:(\w+)\}\}", lambda m: url(m[1]), text)
+    title, body = re.match(r"# (.*?)\n(.*)", text, re.S).groups()
+    body = md(body, name)
+    grades = '<dl class="grades">' + "".join(f"<div><dt>{g}</dt><dd>{d}</dd></div>" for g, d in GRADES) + "</dl>"
+    body = body.replace("<p>{{grades}}</p>", grades).replace("<p>{{people}}</p>", people())
+    toc = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall(r'<h2 id="(.*?)">(.*?)</h2>', body))
+    return f'<header class="top"><h1>{e(title)}</h1></header><section class="band split"><nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>{toc}</ul></nav><article class="prose">{body}</article></section>'
+
+
+def gaps(body):
+    if not DRAFT and re.search(r"\[\[[A-Za-z]", body):
+        sys.exit("Unfilled gap: " + re.search(r"\[\[[A-Za-z].*?\]\]", body)[0])
+    return re.sub(r"\[\[([A-Za-z].*?)\]\]", r"<mark>To fill: \1</mark>", body)
+
+
+NAV = (("", "Home"), ("replications", "Replications"), ("macro", "Macro tracker"), ("method", "Method"), ("about", "About"))
+
+
+def shell(body, url, here, logo):
+    on = here if here in dict(NAV) else "replications"
+    nav = "".join(f'<a href="{url(s)}"{" aria-current=page" if s == on else ""}>{t}</a>' for s, t in NAV)
+    draft = '<p class="draft">Private draft. Not published.</p>' if DRAFT else ""
+    return f'''<a class="skip" href="#main">Skip to content</a>{draft}<header class="bar"><a class="brand" href="{url("")}"><img src="{logo}" width="56" height="56" alt=""><span>{e(SITE["name"])}<small>{e(SITE["tagline"])}</small></span></a><nav aria-label="Site">{nav}</nav></header>
+<main id="main" tabindex="-1">{body}</main><footer><div><p>{e(SITE["name"])}</p><p>{e(SITE["description"])}</p><p>Informational only. Not investment advice.</p></div><nav aria-label="Links"><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><a href="{e(SITE["repo_url"])}">Code on GitHub</a><a href="{e(SITE["linkedin_url"])}">LinkedIn</a></nav></footer>'''
+
+
+def doc(title, inner, extra="", desc="", script=""):
+    return f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title>{extra}
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(desc or SITE["description"])}">
+{'<meta name="robots" content="noindex">' if DRAFT else ""}<style>{CSS}</style></head><body>{inner}<script>{JS}{script}</script></body></html>'''
+
+
+def main():
+    papers = sorted(load_papers(), key=lambda p: p["published_date"], reverse=True)
+    posts, order = load_posts()
+
+    def pages(url):
+        yield "", SITE["name"], SITE["description"], home(papers, posts, order, url)
+        yield "replications", "Replications", "All replications, with grades and main limits.", replications(papers, url)
+        for p in papers:
+            yield p["slug"], p["question"], " ".join(p["summary"]), paper(p, url)
+        yield "macro", "Indian macro tracker", "The latest release of five Indian economic indicators, with charts and sources.", macro(posts, order)
+        yield "method", "Method", "How papers are chosen, rebuilt and graded, and how macro posts are checked.", simple("method", url)
+        yield "about", "About", "Who runs India Evidence Desk, and how to reach us.", simple("about", url)
+
+    out = ROOT / "_site"
+    shutil.rmtree(out, ignore_errors=True)
+    shutil.copytree(HERE / "assets", out / "assets")
+    base = SITE["base_url"]
+
+    def write(f, here, up, title, desc, body):
+        url = lambda s: up + (s + "/" if s else "")
+        card = f"card-{here or 'home'}.png"
+        card = card if (HERE / "assets" / card).exists() else "card-home.png"
+        name = title if title == SITE["name"] else f'{title} | {SITE["name"]}'
+        tags = f'''
+<link rel="canonical" href="{base}{here + "/" if here else ""}"><link rel="icon" href="{up}assets/logo.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE["name"])}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{base}{here + "/" if here else ""}"><meta property="og:image" content="{base}assets/{card}"><meta name="twitter:card" content="summary_large_image">'''
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(doc(name, shell(gaps(body), url, here, up + "assets/logo.png"), tags, desc), "utf-8")
+
+    for up in ("./", "../"):
+        for here, title, desc, body in pages(lambda s: up + (s + "/" if s else "")):
+            if bool(here) == (up == "../"):
+                write(out / here / "index.html", here, up, title, desc, body)
+    write(out / "404.html", "404", base, "Page not found", "", f'<header class="top"><h1>Page not found</h1><p class="lead"><a href="{base}">Go to the home page</a></p></header>')
+    if DRAFT:
+        url = lambda s: "#" + (s or "home")
+        logo = "data:image/png;base64," + base64.b64encode((HERE / "assets" / "logo.png").read_bytes()).decode()
+        body = "".join(f'<div class="page" id="{h or "home"}"{" hidden" if h else ""}>{gaps(b)}</div>' for h, _, _, b in pages(url))
+        f = ROOT / "_preview" / "index.html"
+        f.parent.mkdir(exist_ok=True)
+        search = '<meta name="claude:search" content="Private draft of a website with replications of published economic research and a tracker of Indian economic data. It has a home page, a list of replications, one page per paper with an estimate chart, a macro tracker with line charts, a method page and an about page.">'
+        f.write_text(doc("Replication series website", shell(body, url, "", logo), search, script=(HERE / "preview.js").read_text("utf-8")), "utf-8")
+    print(f"{len(papers)} paper(s) and {len(posts)} macro post(s) built")
+
+
+main()
