@@ -180,7 +180,7 @@ def replications(papers, url):
 
 
 def people(short=False):
-    return '<div class="people">' + "".join(f'<div><h3>{e(q["name"])}</h3><p>{e(q["role"])}</p>{"" if short else "<p>" + e(q["text"]) + "</p>"}</div>'
+    return '<div class="people">' + "".join(f'<div><h3>{e(q["name"])}</h3><p>{e(q["role"])}</p>{"" if short else "<p>" + e(q["text"]) + "</p>"}<p><a href="{e(q["linkedin"])}">{e(q["name"].split()[0])} on LinkedIn</a></p></div>'
         for q in json.loads((HERE / "people.json").read_text("utf-8"))) + "</div>"
 
 
