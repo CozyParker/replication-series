@@ -1,0 +1,107 @@
+group,item,records
+country,Brazil,528
+country,China,330
+country,India,267
+country,Turkey,118
+country,South Africa,79
+country,Mexico,73
+country,Vietnam,68
+country,Sri Lanka,60
+country,Thailand,55
+country,Peru,47
+country,Argentina,44
+country,Pakistan,38
+country,Ukraine,35
+country,Bulgaria,30
+country,Indonesia,30
+country,Nepal,29
+country,Philippines,29
+country,"Egypt, Arab Rep.",27
+country,Jordan,24
+country,Lao PDR,23
+country,Honduras,21
+country,Costa Rica,18
+country,Guatemala,18
+country,Russian Federation,17
+country,Uganda,17
+country,Malaysia,15
+country,Albania,12
+country,Kenya,11
+country,Colombia,10
+country,Dominican Republic,10
+country,Morocco,10
+country,Cambodia,9
+country,Kazakhstan,9
+country,Nicaragua,9
+country,El Salvador,8
+country,Ecuador,7
+country,Senegal,7
+country,Jamaica,5
+country,Mongolia,5
+country,Georgia,4
+country,"Iran, Islamic Rep.",4
+country,Namibia,4
+country,Zambia,4
+country,Belize,3
+country,Cameroon,3
+country,Myanmar,3
+country,Rwanda,3
+country,Tajikistan,3
+country,Angola,2
+country,Bangladesh,2
+country,Bhutan,2
+country,Bolivia,2
+country,Burkina Faso,2
+country,Gabon,2
+country,Zimbabwe,2
+country,Algeria,1
+country,Belarus,1
+country,Cabo Verde,1
+country,Chad,1
+country,Côte d'Ivoire,1
+country,Ethiopia,1
+country,Liberia,1
+country,Madagascar,1
+country,Malawi,1
+country,Mali,1
+country,Mauritius,1
+country,Mozambique,1
+country,Nigeria,1
+country,North Macedonia,1
+country,Sierra Leone,1
+country,Solomon Islands,1
+country,St. Lucia,1
+country,Vanuatu,1
+step,1 Management contract,0
+step,2 Lease contract,7
+step,"3 Rehabilitate, operate, and transfer",14
+step,"4 Rehabilitate, lease or rent, and transfer",1
+step,"5 Build, rehabilitate, operate, and transfer",156
+step,"6 Build, lease, and transfer",10
+step,"7 Build, operate, and transfer",719
+step,"8 Build, own, and operate",1244
+step,9 Merchant,64
+step,10 Rental,0
+year,1997,20
+year,1998,15
+year,1999,17
+year,2000,23
+year,2001,28
+year,2002,22
+year,2003,38
+year,2004,33
+year,2005,49
+year,2006,62
+year,2007,71
+year,2008,87
+year,2009,85
+year,2010,102
+year,2011,239
+year,2012,283
+year,2013,177
+year,2014,141
+year,2015,169
+year,2016,116
+year,2017,169
+year,2018,155
+year,2019,114

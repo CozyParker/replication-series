@@ -54,5 +54,36 @@
     "A 2024 study found that renewable energy contracts which pass more risk to a private company go with more private investment.",
     "We rebuilt its sample of 2,215 project records in 73 developing countries from public data and got the same main number.",
     "The link rests mainly on nine Brazilian utilities, so it may not hold elsewhere, and it does not show cause."
-  ]
+  ],
+  "visuals": {
+    "art": "energy",
+    "dots": {
+      "check": "8 Exploratory: without the repeated Brazilian utilities",
+      "title": "128 of 2,215 records carry the result",
+      "text": "Each dot is one renewable energy project record. The green ones are nine Brazilian utilities, recorded again for most years."
+    },
+    "map": {
+      "mark": "Brazil",
+      "labels": {
+        "Brazil": "on",
+        "China": "on",
+        "India": "on",
+        "Mexico": "left",
+        "South Africa": "below"
+      },
+      "title": "Brazil holds almost a quarter of the records",
+      "text": "Circles show the 2,215 project records by country. The sample covers 73 developing countries.",
+      "years": "Seven in ten records date from 2011 or later"
+    },
+    "leaveout": {
+      "mark": "Brazil",
+      "top": 0.5,
+      "title": "Only leaving out Brazil breaks the result",
+      "text": "Each bar is the main estimate with one of the 73 countries left out, in order of the number of records. Without Brazil it is no longer significant at the 5% level."
+    },
+    "ladder": {
+      "title": "Nearly nine in ten records sit on two steps",
+      "text": "Project records on each step of the paper's contract-risk scale."
+    }
+  }
 }

@@ -25,4 +25,19 @@
   const open = () => { const d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true; };
   addEventListener('hashchange', open);
   open();
+  document.querySelectorAll('.dots').forEach(box => {
+    const btn = box.querySelector('button'), num = box.querySelector('b'), say = box.querySelector('.swing span');
+    btn.addEventListener('click', () => {
+      const out = box.classList.toggle('out');
+      btn.setAttribute('aria-pressed', out);
+      btn.textContent = out ? btn.dataset.on : btn.dataset.off;
+      num.textContent = out ? box.dataset.b : box.dataset.a;
+      say.textContent = out ? say.dataset.off : say.dataset.on;
+    });
+  });
+  document.querySelectorAll('.outs').forEach(box => {
+    const read = box.querySelector('.read b'), first = read.textContent;
+    box.addEventListener('pointerover', ev => { const li = ev.target.closest('[data-tip]'); if (li) read.textContent = li.dataset.tip; });
+    box.addEventListener('pointerleave', () => { read.textContent = first; });
+  });
 }
