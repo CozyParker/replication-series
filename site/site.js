@@ -14,7 +14,7 @@
     f.allowFullscreen = true;
     f.className = 'play';
     a.replaceWith(f);
-    f.focus();
+    f.focus({ preventScroll: true });
   }));
   document.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
     document.querySelectorAll('[data-pick]').forEach(o => o.setAttribute('aria-pressed', o === b));
