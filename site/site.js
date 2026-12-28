@@ -15,6 +15,7 @@
     f.className = 'play';
     a.replaceWith(f);
     f.focus({ preventScroll: true });
+    f.scrollIntoView({ block: 'nearest' });
   }));
   document.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
     document.querySelectorAll('[data-pick]').forEach(o => o.setAttribute('aria-pressed', o === b));

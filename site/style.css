@@ -139,3 +139,7 @@ pre{margin:14px 0;padding:14px 18px;overflow-x:auto;background:var(--ink);color:
 /* a chart in the home banner sits on a white card; the date line on a blue page header */
 .hero .show{margin:24px max(5vw,16px,calc((100vw - 1240px)/2)) 24px 0;background:#fff;color:var(--ink);border-radius:12px;padding:clamp(16px,2vw,28px)}.hero .show h2{font-size:clamp(21px,1.9vw,27px);color:var(--ink)}.top.plain .note{color:#fff}
 @media(max-width:860px){.hero .show{margin:0 16px 24px}}
+/* A list of videos is compact. The one being played takes the full row. */
+.films:has(.film+.film){display:grid;gap:32px 48px;grid-auto-flow:dense}.films:has(.film+.film)>.film{grid-template-columns:180px minmax(0,1fr);gap:24px;margin:0;padding:0;border:0;align-items:start}.films:has(.film+.film) h2{font-size:21px}.films:has(.film+.film) .play i{scale:.72}.films:has(.film+.film)>.film:has(iframe){grid-column:1/-1;grid-template-columns:300px minmax(0,1fr)}.films:has(.film+.film)>.note{grid-column:1/-1;margin:0}
+@media(min-width:1000px){.films:has(.film+.film){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.films:has(.film+.film)>.film{grid-template-columns:112px minmax(0,1fr);gap:16px}.films:has(.film+.film)>.film:has(iframe){grid-template-columns:minmax(0,1fr)}.films:has(.film+.film) h2{font-size:18px}.films:has(.film+.film) .film p{font-size:15px;margin-top:6px}.films:has(.film+.film) .acts{margin-top:4px!important}.films:has(.film+.film) .fold{margin-top:6px}.films:has(.film+.film) .play i{scale:.58}}
