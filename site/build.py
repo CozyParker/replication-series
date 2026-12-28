@@ -58,6 +58,9 @@ def rows_of(path):
         return list(csv.DictReader(f))
 
 
+VIDEOS = json.loads((HERE / "videos.json").read_text("utf-8"))      # newest first
+
+
 KEEP_OPEN = {"paper": ("Result against the paper", "Limits"), "method": ("The steps", "The grades"), "about": ("Who we are", "Contact")}
 
 
@@ -219,7 +222,7 @@ def cards(papers, url):
         k = q["cmp"]
         pic = v.art(q["visuals"]["art"]) if "visuals" in q else chart(q, True)
         out += f'''<article class="card"><div class="pic">{pic}</div><div class="txt"><p class="note">{e(q["theme"])}. {day(q["published_date"])}</p><h3><a href="{url(q["slug"])}">{e(q["question"])}</a></h3><p>{e(q["short_cite"])}, {e(q["journal"])}</p>
-{facts(k)}<p><strong>Main limit.</strong> {e(q["main_limit"])}</p></div></article>'''
+{facts(k)}<p><strong>Main limit.</strong> {e(q["main_limit"])}</p><p class="film-link">{film(q, url)}</p></div></article>'''
     return out
 
 
@@ -242,6 +245,31 @@ CHECKS = [
     ("trace", "Trace each figure", "Every number names its source, its licence or its release date, and links to the original paper or post."),
     ("people", "Know what AI did", "Claude, an AI (artificial intelligence) model, writes the code and the drafts. We ratify the methods and approve what is published."),
 ]
+
+
+def length(v):
+    return f'{v["seconds"] // 60} min {v["seconds"] % 60} s'
+
+
+def film(p, url):
+    """Link from a paper to its video, if it has one."""
+    return "".join(f'<a href="{url("videos")}{"" if url("videos")[0] == "#" else "#video-" + q["slug"]}">Watch the video ({length(q)})</a>' for q in VIDEOS if q.get("paper") == p["slug"])
+
+
+def videos(papers, url, up):
+    """Nothing is loaded from YouTube until the visitor presses play."""
+    known = {p["slug"] for p in papers}
+    out = ""
+    for q in VIDEOS:
+        watch = f'https://www.youtube.com/watch?v={q["youtube"]}'
+        more = f'<a href="{url(q["paper"])}">Full write-up</a>' if q.get("paper") in known else ""
+        img = HERE / "assets" / q["image"]
+        src = up + "assets/" + q["image"] if up else "data:image/webp;base64," + base64.b64encode(img.read_bytes()).decode()
+        out += f'''<article class="film" id="video-{q["slug"]}"><a class="play" href="{watch}" data-video="{q["youtube"]}" data-title="{e(q["title"])}" aria-label="Play: {e(q["title"])}"><img src="{src}" width="720" height="1280" alt=""><i aria-hidden="true"></i></a>
+<div><h2>{e(q["title"])}</h2><p class="note">{day(q["published_date"])}. {length(q)}.</p><p>{e(q["text"])}</p><p class="acts">{more}<a href="{watch}">Watch on YouTube</a></p>
+<details class="fold"><summary><h3>Transcript</h3></summary><p>{e(q["transcript"])}</p></details></div></article>'''
+    return f'''<header class="top plain"><h1>Videos</h1><p class="lead">Our results in under two minutes. Claude, an AI (artificial intelligence) model, makes the videos. The voice is also AI.</p></header>
+<section class="band films">{out}<p class="note">Pressing play loads the video from YouTube, which may set cookies. <a href="{e(SITE["youtube_url"])}">Our YouTube channel</a></p></section>'''
 
 
 def home(papers, posts, order, url):
@@ -287,7 +315,7 @@ def paper(p, url):
              f'<h2 id="{p["slug"]}-corrections">Corrections</h2>{fixes}')
     return f'''<header class="top{" pictured" if has else ""}"><div><h1>{e(title)}</h1><p class="note">{e(p["theme"])}. Published {day(p["published_date"])}. Last changed {day(p["updated_date"])}.</p>
 <p class="lead">{e(" ".join(p["summary"]))}</p>
-<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a><a href="{e(p["linkedin_url"])}">LinkedIn post</a></p></div>{f'<div class="pic">{v.art(p["visuals"]["art"])}</div>' if has else ""}
+<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a><a href="{e(p["linkedin_url"])}">LinkedIn post</a>{film(p, url)}</p></div>{f'<div class="pic">{v.art(p["visuals"]["art"])}</div>' if has else ""}
 {facts(k, p["main_limit"])}</header>
 <section class="band sky tabs"><nav class="pills" aria-label="Charts">{tabs}</nav>{panels}</section>
 <section class="band last"><article class="prose wide">{fold(body, KEEP_OPEN["paper"])}<p class="note">{e(byline)}</p></article></section>'''
@@ -311,7 +339,7 @@ def gaps(body):
     return re.sub(r"\[\[([A-Za-z].*?)\]\]", r"<mark>To fill: \1</mark>", body)
 
 
-NAV = (("", "Home"), ("replications", "Replications"), ("macro", "Macro tracker"), ("method", "Method"), ("about", "About"))
+NAV = (("", "Home"), ("replications", "Replications"), ("macro", "Macro tracker"), ("videos", "Videos"), ("method", "Method"), ("about", "About"))
 
 
 def shell(body, url, here, logo):
@@ -319,7 +347,7 @@ def shell(body, url, here, logo):
     nav = "".join(f'<a href="{url(s)}"{" aria-current=page" if s == on else ""}>{t}</a>' for s, t in NAV)
     draft = '<p class="draft">Private draft. Not published.</p>' if DRAFT else ""
     return f'''<a class="skip" href="#main">Skip to content</a>{draft}<header class="bar"><a class="brand" href="{url("")}"><img src="{logo}" width="56" height="56" alt=""><span>{e(SITE["name"])}<small>{e(SITE["tagline"])}</small></span></a><nav aria-label="Site">{nav}</nav></header>
-<main id="main" tabindex="-1">{body}</main><footer><div><p>{e(SITE["name"])}</p><p>{e(SITE["description"])}</p><p>Informational only. Not investment advice.</p></div><nav aria-label="Links"><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><a href="{e(SITE["repo_url"])}">Code on GitHub</a><a href="{e(SITE["linkedin_url"])}">LinkedIn</a></nav></footer>'''
+<main id="main" tabindex="-1">{body}</main><footer><div><p>{e(SITE["name"])}</p><p>{e(SITE["description"])}</p><p>Informational only. Not investment advice.</p></div><nav aria-label="Links"><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><a href="{e(SITE["repo_url"])}">Code on GitHub</a><a href="{e(SITE["linkedin_url"])}">LinkedIn</a><a href="{e(SITE["youtube_url"])}">YouTube</a></nav></footer>'''
 
 
 def doc(title, inner, font, extra="", desc="", script=""):
@@ -333,12 +361,13 @@ def main():
     papers = sorted(load_papers(), key=lambda p: p["published_date"], reverse=True)
     posts, order = load_posts()
 
-    def pages(url):
+    def pages(url, up=""):
         yield "", SITE["name"], SITE["description"], home(papers, posts, order, url)
         yield "replications", "Replications", "All replications, with grades and main limits.", replications(papers, url)
         for p in papers:
             yield p["slug"], p["question"], " ".join(p["summary"]), paper(p, url)
         yield "macro", "Indian macro tracker", "The latest release of five Indian economic indicators, with charts and sources.", macro(posts, order)
+        yield "videos", "Videos", "Short videos on our results.", videos(papers, url, up)
         yield "method", "Method", "How papers are chosen, rebuilt and graded, and how macro posts are checked.", simple("method", url)
         yield "about", "About", "Who runs India Evidence Desk, and how to reach us.", simple("about", url)
 
@@ -360,7 +389,7 @@ def main():
         f.write_text(doc(name, shell(gaps(body), url, here, up + "assets/logo.png"), up + "assets/font.woff2", tags, desc), "utf-8")
 
     for up in ("./", "../"):
-        for here, title, desc, body in pages(lambda s: up + (s + "/" if s else "")):
+        for here, title, desc, body in pages(lambda s: up + (s + "/" if s else ""), up):
             if bool(here) == (up == "../"):
                 write(out / here / "index.html", here, up, title, desc, body)
     write(out / "404.html", "404", base, "Page not found", "", f'<header class="top"><h1>Page not found</h1><p class="lead"><a href="{base}">Go to the home page</a></p></header>')
@@ -370,7 +399,7 @@ def main():
         body = "".join(f'<div class="page" id="{h or "home"}"{" hidden" if h else ""}>{gaps(b)}</div>' for h, _, _, b in pages(url))
         f = ROOT / "_preview" / "index.html"
         f.parent.mkdir(exist_ok=True)
-        search = '<meta name="claude:search" content="Private draft of a website with replications of published economic research and a tracker of Indian economic data. It has a home page with a field of dots, one per project record, a list of replications, one page per paper with an estimate chart and a world map of its records, a macro tracker with line charts, a method page and an about page.">'
+        search = '<meta name="claude:search" content="Private draft of a website with replications of published economic research and a tracker of Indian economic data. It has a home page with a field of dots, one per project record, a list of replications, one page per paper with an estimate chart and a world map of its records, a macro tracker with line charts, a videos page, a method page and an about page.">'
         f.write_text(doc("Replication series website", shell(body, url, "", logo), "data:font/woff2;base64," + base64.b64encode((HERE / "assets" / "font.woff2").read_bytes()).decode(), search, script=(HERE / "preview.js").read_text("utf-8")), "utf-8")
     print(f"{len(papers)} paper(s) and {len(posts)} macro post(s) built")
 

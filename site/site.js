@@ -3,6 +3,19 @@
     try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; }
     catch { b.textContent = 'Select the text above to copy it'; }
   }));
+  document.querySelectorAll('[data-video]').forEach(a => a.addEventListener('click', ev => {
+    if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    ev.preventDefault();
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.video + '?autoplay=1&playsinline=1&rel=0';
+    f.title = a.dataset.title;
+    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.allowFullscreen = true;
+    f.className = 'play';
+    a.replaceWith(f);
+    f.focus();
+  }));
   document.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
     document.querySelectorAll('[data-pick]').forEach(o => o.setAttribute('aria-pressed', o === b));
     document.querySelectorAll('[data-theme-name]').forEach(r => { r.hidden = !!b.dataset.pick && r.dataset.themeName !== b.dataset.pick && !!r.closest('.band').querySelector('.pick'); });

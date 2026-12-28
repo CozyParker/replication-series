@@ -16,3 +16,7 @@ To correct a published replication: change the text, set `updated_date` in its `
 A share image for a page is `site/assets/card-<slug>.png` (1200 x 630); without one, the home image is used.
 
 To go live: set Pages to deploy from GitHub Actions in the repository settings, then run the "Publish website" workflow by hand.
+
+## Add a video
+
+After the video is public on YouTube, add an entry at the top of `site/videos.json`: the YouTube id, the title as on YouTube, the date, the length in seconds, one or two sentences, the transcript from the caption file and, if it is about a replication, the `paper` slug, which links the two pages. Put a 720 by 1280 WebP of the thumbnail in `site/assets/`. YouTube is contacted only when a visitor presses play.

@@ -1,0 +1,13 @@
+[
+  {
+    "slug": "brazil-result",
+    "youtube": "am5SgibLCCQ",
+    "title": "We rebuilt a published result, then removed Brazil",
+    "published_date": "2026-12-28",
+    "seconds": 98,
+    "image": "video-brazil-result.webp",
+    "text": "We rebuilt a published result on renewable energy contracts, then left out one country at a time. Without Brazil, most of the link goes away.",
+    "paper": "contract-risk-private-investment",
+    "transcript": "We rebuilt this study's main result exactly. Then we took out one country, and most of the link went away. The study looks at renewable energy. Its theory: a company that carries more of a project's risk also gains more control, and more ways to earn. So riskier contracts should attract more private money. On its ten-step risk scale, each step up goes with about 43% more private investment. The paper's estimate is 0.359. Our rebuild, from public data, gives 0.359. Next, we left out one country at a time, and put it back each time. Without China, the link holds. Without India, it holds. For 72 of the 73 countries, it stays statistically significant. Then, Brazil. The estimate falls to 0.067. 43% becomes about 7%, and it is no longer significant at the 5% level. These are all 2,215 records in the sample. Inside Brazil, the link rests on these 128. They are nine utilities, recorded again for most years. Without them, the estimate is 0.030. One check does hold. Keep only the first year of each project, and the estimate is 0.091. Smaller, but still significant. So the paper's number can be rebuilt. But in this sample, the evidence rests mainly on a small group of Brazilian utilities. And it is an association, not proof of cause. The full write-up, the code and the sources are on our website."
+  }
+]
