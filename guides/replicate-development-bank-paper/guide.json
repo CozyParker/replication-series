@@ -1,0 +1,15 @@
+{
+  "published": true,
+  "kind": "Replication guide",
+  "slug": "replicate-development-bank-paper",
+  "title": "How to replicate a paper on development banks",
+  "short": "Replicate a development bank paper",
+  "facts": "Six steps, two free files, one short script",
+  "main_trap": "The paper's equation has project size in dollars, but its table appears to use logs. The scale decides what 0.157 means.",
+  "summary": "Rebuild the main result of Taguchi and Yasumura (2021) on your own computer. You need two free files and about 50 lines of Python. The script runs in a few seconds.",
+  "data_url": "https://zenodo.org/records/14786273",
+  "published_date": "2026-12-28",
+  "updated_date": "2026-12-28",
+  "linkedin_url": "",
+  "corrections": []
+}

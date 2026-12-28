@@ -7,6 +7,7 @@ Published economic studies, re-estimated on public data. One folder per paper, w
 | Paper | Main result: paper | Ours | Grade | Write-up |
 |---|---|---|---|---|
 | Fleta-Asín and Muñoz (2024), [Risk allocation schemes between public and private sectors in green energy projects](https://doi.org/10.1016/j.jenvman.2024.120650) | 0.359 (t = 2.36) | 0.359 (t = 2.36) | Exact; the result depends on Brazil | [Read](papers/r07_fleta_asin_2024/06_writeup.md) |
+| Taguchi and Yasumura (2021), [Financial Additionality of Multilateral Development Banks in Private Participation in Infrastructure Projects](https://doi.org/10.3390/su13158412) | 0.157 (t = 9.7) | 0.212 (t = 2.7) | Qualitative; the published table appears to use the log of size | [Read](papers/r08_taguchi_2021/06_writeup.md) |
 
 ## Run it
 1. Download the raw files into `papers/r07_fleta_asin_2024/02_data/raw/`:
@@ -17,6 +18,11 @@ Published economic studies, re-estimated on public data. One folder per paper, w
 3. `python papers/r07_fleta_asin_2024/03_code/run_all.py`
 
 The R cross-check runs if R is installed with `lme4` and `clubSandwich`. The World Bank revises its series, so models that use the renewable share can move slightly.
+
+For the second paper, put these in `papers/r08_taguchi_2021/02_data/raw/`, then run `python papers/r08_taguchi_2021/03_code/run_all.py` (about 40 seconds):
+- `ppi_improved_v2.dta`, the same Zenodo file as above
+- `weoapr2021all.xls` from the International Monetary Fund's [World Economic Outlook, April 2021](https://www.imf.org/en/Publications/WEO/weo-database/2021/April/download-entire-database), "By countries"
+- `wb_private_credit_1995_2020.json` from https://api.worldbank.org/v2/country/all/indicator/FS.AST.PRVT.GD.ZS?date=1995:2020&format=json&per_page=20000
 
 ## Who did what
 Claude, an AI (artificial intelligence) model, wrote the code and drafted the analysis files. Varun Singoor chose the paper, ratified the identification and theory files, and confirmed the grade.

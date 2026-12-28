@@ -1,0 +1,55 @@
+{
+  "published": true,
+  "slug": "development-banks-project-size",
+  "short_cite": "Taguchi and Yasumura (2021)",
+  "paper_title": "Financial Additionality of Multilateral Development Banks in Private Participation in Infrastructure Projects",
+  "journal": "Sustainability 13(15), 8412",
+  "paper_url": "https://doi.org/10.3390/su13158412",
+  "theme": "Development economics",
+  "question": "Are projects backed by development banks larger?",
+  "main_limit": "It is an association: banks may pick projects that are already large. In dollars, the gap is at the edge of the 5% significance level (p = 0.050), and without Brazil it is not significant (p = 0.16).",
+  "story": {"slug": "how-we-chose-our-second-paper", "title": "How we chose our second paper", "desc": "Four theories, 15 papers and one suspicion that turned out wrong."},
+  "guide": "replicate-development-bank-paper",
+  "chart": {
+    "title": "Bank-backed projects are larger. How much depends on the scale",
+    "subtitle": "Link between development bank support and project size, Poisson model. 120 developing countries, 1997 to 2020.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "mdb",
+    "se_column": "se_country",
+    "axis": [-0.14, 0.56],
+    "ticks": [0, 0.2, 0.4],
+    "headline_check": "Headline",
+    "headline_label": "Our rebuild, size in dollars",
+    "rows": [
+      {"check": "On logs", "label": "Our rebuild, size in logs"},
+      {"check": "One row per project", "label": "In dollars, each project counted once"},
+      {"check": "Country averages removed", "label": "In dollars, each country's own average removed"},
+      {"check": "Without Brazil", "label": "In dollars, without Brazil"}
+    ],
+    "note": "Dots are estimates; lines are 95% confidence intervals, clustered by country. A line that crosses zero means not significant at the 5% level. The paper's interval is worked out from its t-statistic. In dollars, 0.212 means about 24% larger. The log version cannot be read as a percentage.",
+    "source": "Data: Fernández-Olmos et al. (2025), Zenodo 14786273, CC BY 4.0; International Monetary Fund, World Economic Outlook, April 2021."
+  },
+  "published_date": "2026-12-28",
+  "updated_date": "2026-12-28",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A 2021 study found that infrastructure projects backed by a development bank are larger. Its main estimate implies about 17%.",
+    "We rebuilt it from public data. Backed projects are larger in our sample too, by about 24% in dollars.",
+    "The published table appears to use the log of project size, so 17% may not be the right reading. This is our inference; we have not asked the authors."
+  ],
+  "visuals": {
+    "art": "bridge",
+    "sizes": {
+      "title": "The typical backed project is almost twice as large. The average is not.",
+      "text": "Investment per project in USD (United States Dollar) million. A few very large projects pull the averages together."
+    },
+    "leaveout": {
+      "file": "site_leave_one_out.csv",
+      "mark": "Turkey",
+      "top": 0.32,
+      "title": "Leaving out one country moves the gap only a little",
+      "text": "Each bar is the dollar estimate with one of the 120 countries left out, in order of the number of projects. It stays between 0.169 and 0.282, but it is not significant at the 5% level in 73 of the 120 runs. The green bar, without Turkey, is the highest."
+    }
+  }
+}

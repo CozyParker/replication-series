@@ -4,7 +4,7 @@ Each replication asks one question: can the paper's main number be rebuilt from 
 
 ## Choosing the paper
 
-The subject is monetary policy, gender studies or development economics. We agree a research area, collect twelve papers in it, and choose one. A paper qualifies only if:
+The subject is monetary policy, gender studies or development economics. We start from a research area or a set of theories, compare the papers that fit, and choose one. A paper qualifies only if:
 
 - its data is free to obtain, by download or by a free application
 - it has one main estimate in one identifiable table
@@ -38,7 +38,7 @@ A grade says whether the number can be rebuilt. It does not say that the paper's
 
 ## The role of AI
 
-Claude, an AI (artificial intelligence) model, writes the code and drafts the identification, theory and write-up files. A person chooses the paper, ratifies the identification and theory files, and confirms the grade.
+Claude, an AI (artificial intelligence) model, writes the code and drafts the identification, theory and write-up files. A person chooses or approves the paper, ratifies the identification and theory files, and confirms the grade.
 
 ## The macro tracker
 

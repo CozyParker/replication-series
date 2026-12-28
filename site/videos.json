@@ -1,5 +1,16 @@
 [
   {
+    "slug": "development-banks",
+    "youtube": "nWPrklXks5U",
+    "title": "Are projects larger when a development bank backs them?",
+    "published_date": "2026-12-28",
+    "seconds": 94,
+    "image": "video-development-banks.webp",
+    "text": "We rebuilt a published result on development banks and project size. The projects are larger, but the 17% may not mean what it seems.",
+    "paper": "development-banks-project-size",
+    "transcript": "A study finds that infrastructure projects are larger when a development bank backs them. Its number implies about 17%. We rebuilt it. The projects are larger. But the 17% may not mean what it seems. Why would they be larger? A development bank can lend for longer, and carry political risk. So it may bring in money that the market would not. We used public data: 7,550 project records, in 120 developing countries. The paper's number is 0.157. Its equation measures size in dollars. In dollars, we get 0.212. That is about 24% larger. Then we looked at its results by sector. In logs, ours match almost exactly. In dollars, they do not. So the paper's table seems to be in logs. On that scale, the number is not a percentage of dollars. This is our reading. We have not asked the authors. Next, we checked for repeats. Some projects are recorded again, year after year. In our first replication, repeats carried the result. Here, they do not. Count each project once, and the gap goes from 24% to 29%. Two limits. In dollars, the gap is at the edge of statistical significance. Without Brazil, it is not significant. And banks may choose projects that are already large. So this is an association, not proof of cause. The full write-up, a guide to do it yourself, and the story of how we chose this paper are on our website."
+  },
+  {
     "slug": "world-bank-infrastructure-guide",
     "youtube": "WVzj10cNb6Y",
     "title": "How to use World Bank infrastructure data in five steps",

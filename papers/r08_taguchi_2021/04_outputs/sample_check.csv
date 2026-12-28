@@ -1,0 +1,13 @@
+check,paper,ours,gap_percent
+rows,8161.0,8186.0,0.31
+countries,121.0,124.0,2.48
+supported,1167.0,1159.0,-0.69
+mean_investment,227.7,228.7,0.43
+mean_investment_supported,268.4,268.8,0.15
+obs_ppi,8108.0,8133.0,0.31
+obs_gdp,7894.0,7775.0,-1.51
+obs_ypc,7891.0,7773.0,-1.5
+obs_inf,7850.0,7716.0,-1.71
+obs_exr,7888.0,7768.0,-1.52
+obs_gbl,7790.0,7656.0,-1.72
+obs_regression,7357.0,7550.0,2.62

@@ -104,7 +104,7 @@ def load_papers():
             return label, int(float(r["N"])), float(r["coef"]), float(r[c["se_column"]]), "ours"
         k = p["cmp"]
         p["points"] = [("Published in the paper", int(k["paper_n"]), float(k["paper_coef"]), float(k["paper_se"]), "theirs"),
-                       ours(c["headline_check"], "Our rebuild")] + [ours(r["check"], r["label"]) for r in c["rows"]]
+                       ours(c["headline_check"], c.get("headline_label", "Our rebuild"))] + [ours(r["check"], r["label"]) for r in c["rows"]]
         papers.append(p)
     return papers
 
@@ -294,7 +294,7 @@ def guide_list(guides, url):
 
 
 def guides_page(guides, url):
-    return f'''<header class="top plain"><h1>Dataset guides</h1><p class="lead">What a public dataset covers, how to get it, and the mistakes to avoid. Each count is checked in the file itself.</p></header>
+    return f'''<header class="top plain"><h1>Guides</h1><p class="lead">How to use a public dataset, and how to replicate a published paper. Each number is checked in the files themselves.</p></header>
 <section class="band sky">{guide_list(guides, url)}</section>'''
 
 
@@ -312,18 +312,18 @@ def guide(g, url, up):
     steps, rest = re.match(r"## Steps\n(.*?)\n(## .*)", text, re.S).groups()
     steps = [s.split("\n", 1) for s in re.split(r"^### ", steps, flags=re.M)[1:]]
     tabs = "".join(f'<a href="#{g["slug"]}-step-{i}">{i}. {e(t)}</a>' for i, (t, _) in enumerate(steps, 1))
-    panels = "".join(f'<div class="panel view step prose wide" id="{g["slug"]}-step-{i}"><h2>Step {i}. {e(t)}</h2>{md(s, g["slug"]).replace("<p>{{chart}}</p>", rows_chart(g))}</div>' for i, (t, s) in enumerate(steps, 1))
+    panels = "".join(f'<div class="panel view step prose wide" id="{g["slug"]}-step-{i}"><h2>Step {i}. {e(t)}</h2>{md(s, g["slug"]).replace("<p>{{chart}}</p>", rows_chart(g) if "{{chart}}" in s else "")}</div>' for i, (t, s) in enumerate(steps, 1))
     rest, byline = rest.rstrip().rsplit("\n\n", 1)
     live = SITE["base_url"] + g["slug"] + "/"
     cite = f'India Evidence Desk ({g["published_date"][:4]}). "{g["title"]}". Published {day(g["published_date"])}. {live}'
     fixes = "".join(f'<li>{day(c["date"])}: {e(c["text"])}</li>' for c in g["corrections"])
-    body = md(rest, g["slug"]) + (f'<h2 id="{g["slug"]}-cite">Cite this guide</h2><p class="cite">{e(cite)}</p><button class="copy" type="button" data-copy="{e(cite)}">Copy citation</button><p>Please also cite the dataset.</p>'
+    body = md(rest, g["slug"]) + (f'<h2 id="{g["slug"]}-cite">Cite this guide</h2><p class="cite">{e(cite)}</p><button class="copy" type="button" data-copy="{e(cite)}">Copy citation</button><p>Please also cite the {"paper and the data" if "kind" in g else "dataset"}.</p>'
              f'<h2 id="{g["slug"]}-corrections">Corrections</h2>' + (f"<ul>{fixes}</ul>" if fixes else "<p>No corrections so far.</p>"))
     clip = "".join(player(q, up) for q in VIDEOS if q.get("guide") == g["slug"])
     clip = f'<section class="band films">{clip}<p class="note">{COOKIES}</p></section>' if clip else ""
     post = f'<a href="{e(g["linkedin_url"])}">LinkedIn post</a>' if g["linkedin_url"] else ""
-    return f'''<header class="top"><h1>{e(g["title"])}</h1><p class="note">Dataset guide. Published {day(g["published_date"])}. Last changed {day(g["updated_date"])}.</p><p class="lead">{e(g["summary"])}</p>
-<p class="acts"><a class="btn" href="{e(g["data_url"])}">Get the data</a><a href="{SITE["repo_url"]}/tree/main/guides/{g["dir"].name}">Code and counts</a>{post}{film(g, url, "guide")}</p></header>
+    return f'''<header class="top"><h1>{e(g["title"])}</h1><p class="note">{e(g.get("kind", "Dataset guide"))}. Published {day(g["published_date"])}. Last changed {day(g["updated_date"])}.</p><p class="lead">{e(g["summary"])}</p>
+<p class="acts"><a class="btn" href="{e(g["data_url"])}">Get the data</a><a href="{SITE["repo_url"]}/tree/main/guides/{g["dir"].name}">Code</a>{post}{film(g, url, "guide")}</p></header>
 <section class="band sky tabs"><nav class="pills" aria-label="Steps">{tabs}</nav>{panels}</section>{clip}
 <section class="band last"><article class="prose wide">{fold(body, KEEP_OPEN["guide"])}<p class="note">{e(byline)}</p></article></section>'''
 
@@ -335,9 +335,9 @@ def home(papers, guides, posts, order, url):
     latest = [m for i in order for m in [next((m for m in posts if m["info"] is i), None)] if m]
     base = lambda s: "#" if url(s)[0] == "#" else url(s)
     checks = "".join(f"<div>{v.art(a)}<h3>{e(t)}</h3><p>{e(d)}</p></div>" for a, t, d in CHECKS)
-    more = f'<section class="band last"><div class="head"><h2>Dataset guides</h2><a href="{url("guides")}">All dataset guides</a></div>{guide_list(guides[:3], url)}</section>' if guides else ""
+    more = f'<section class="band last"><div class="head"><h2>Guides</h2><a href="{url("guides")}">All guides</a></div>{guide_list(guides[:3], url)}</section>' if guides else ""
     who = " and ".join(f'<a href="{e(q["linkedin"])}">{e(q["name"])}</a>' for q in json.loads((HERE / "people.json").read_text("utf-8")))
-    feature = v.dots(p) if "visuals" in p else f'''<figure class="show"><figcaption><h2>{e(p["chart"]["title"])}</h2><p>{e(p["short_cite"])}. {e(p["chart"]["subtitle"])}</p></figcaption>{chart(p, True)}
+    feature = v.dots(p) if "dots" in p.get("visuals", {}) else f'''<figure class="show"><figcaption><h2>{e(p["chart"]["title"])}</h2><p>{e(p["short_cite"])}. {e(p["chart"]["subtitle"])}</p></figcaption>{chart(p, True)}
 <p class="note">Lines are 95% confidence intervals, clustered by country. One that crosses zero is not significant at the 5% level.</p></figure>'''
     return f'''<section class="hero"><div class="say"><h1>{e(SITE["headline"])}</h1><p>{e(SITE["intro"])}</p>
 <p class="acts"><a class="btn" href="{url(p["slug"])}">Read the latest replication</a><a href="{url("macro")}">See the macro tracker</a></p></div>
@@ -346,6 +346,21 @@ def home(papers, guides, posts, order, url):
 <section class="band last"><div class="head"><h2>Latest replications</h2><a href="{url("replications")}">All replications</a></div>{cards(papers[:3], url)}{key(url)}</section>{more}
 <section class="band mint"><div class="head"><h2>How to check our work</h2><a href="{url("method")}">Our method</a></div><div class="checks">{checks}</div>
 <p class="by">Run by {who}, third-year economics students at PES University (PESU). <a href="{url("about")}">About and contact</a></p></section>'''
+
+
+def links(p, url):
+    """The LinkedIn post, the guide and the story behind a paper, each only if it is there."""
+    out = f'<a href="{e(p["linkedin_url"])}">LinkedIn post</a>' if p["linkedin_url"] else ""
+    if p.get("guide") in {g["slug"] for g in load_guides()}:
+        out += f'<a href="{url(p["guide"])}">Replicate it yourself</a>'
+    return out + (f'<a href="{url(p["story"]["slug"])}">How we chose it</a>' if "story" in p else "")
+
+
+def story(p, url):
+    text = re.sub(r"\{\{url:([\w-]+)\}\}", lambda m: url(m[1]), (p["dir"] / "story.md").read_text("utf-8"))
+    title, byline, body = re.match(r"# (.*?)\n+(Drafted by [^\n]*)\n(.*)", text, re.S).groups()
+    return f'''<header class="top plain"><h1>{e(title)}</h1><p class="lead">{e(p["story"]["desc"])}</p><p class="note">Published {day(p["published_date"])}.</p></header>
+<section class="band last"><article class="prose wide">{md(body, p["story"]["slug"])}<p class="note">{e(byline)}</p></article></section>'''
 
 
 def paper(p, url):
@@ -364,15 +379,14 @@ def paper(p, url):
     code = f'{SITE["repo_url"]}/tree/main/papers/{p["dir"].name}'
     has = "visuals" in p
     views = [("estimate", "Main estimate", f'<figure class="full"><figcaption><h2>{e(c["title"])}</h2><p>{e(c["subtitle"])}</p></figcaption>{chart(p)}<p class="note">{e(c["note"])}</p><p class="note">{e(c["source"])}</p></figure>')]
-    if has:
-        views += [("countries", "Leave one country out", v.leaveout(p)), ("map", "Where and when", v.world(p)), ("types", "Contract types", v.ladder(p))]
+    views += [(i, t, draw(p)) for k, i, t, draw in (("sizes", "sizes", "Typical and average size", v.sizes), ("leaveout", "countries", "Leave one country out", v.leaveout), ("map", "map", "Where and when", v.world), ("ladder", "types", "Contract types", v.ladder)) if k in p.get("visuals", {})]
     tabs = "".join(f'<a href="#{p["slug"]}-{i}">{t}</a>' for i, t, _ in views)
     panels = "".join(f'<div class="panel view" id="{p["slug"]}-{i}">{h}</div>' for i, _, h in views)
     body += (f'<h2 id="{p["slug"]}-cite">Cite this replication</h2><p class="cite">{e(cite)}</p><button class="copy" type="button" data-copy="{e(cite)}">Copy citation</button><p>Please also cite the original paper.</p>'
              f'<h2 id="{p["slug"]}-corrections">Corrections</h2>{fixes}')
     return f'''<header class="top{" pictured" if has else ""}"><div><h1>{e(title)}</h1><p class="note">{e(p["theme"])}. Published {day(p["published_date"])}. Last changed {day(p["updated_date"])}.</p>
 <p class="lead">{e(" ".join(p["summary"]))}</p>
-<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a><a href="{e(p["linkedin_url"])}">LinkedIn post</a>{film(p, url)}</p></div>{f'<div class="pic">{v.art(p["visuals"]["art"])}</div>' if has else ""}
+<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a>{links(p, url)}{film(p, url)}</p></div>{f'<div class="pic">{v.art(p["visuals"]["art"])}</div>' if has else ""}
 {facts(k, p["main_limit"])}</header>
 <section class="band sky tabs"><nav class="pills" aria-label="Charts">{tabs}</nav>{panels}</section>
 <section class="band last"><article class="prose wide">{fold(body, KEEP_OPEN["paper"])}<p class="note">{e(byline)}</p></article></section>'''
@@ -425,8 +439,10 @@ def main():
         yield "replications", "Replications", "All replications, with grades and main limits.", replications(papers, url)
         for p in papers:
             yield p["slug"], p["question"], " ".join(p["summary"]), paper(p, url)
+            if "story" in p:
+                yield p["story"]["slug"], p["story"]["title"], p["story"]["desc"], story(p, url)
         if guides:
-            yield "guides", "Dataset guides", "What public datasets cover, how to get them, and the mistakes to avoid.", guides_page(guides, url)
+            yield "guides", "Guides", "How to use public datasets and how to replicate a published paper, step by step.", guides_page(guides, url)
         for g in guides:
             yield g["slug"], g["title"], g["summary"], guide(g, url, up)
         yield "macro", "Indian macro tracker", "The latest release of five Indian economic indicators, with charts and sources.", macro(posts, order)

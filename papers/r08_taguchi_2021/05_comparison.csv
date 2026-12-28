@@ -1,0 +1,4 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+"Poisson model, size in dollars (the paper's equation 2)",investment,0.157,0.0161,7357,0.212,0.0772,7550,True,True,1.35,Qualitative,"Table 7, column a","headline; paper t 9.745, ours 2.75 robust and 1.96 by country"
+"Poisson model, size in logs",investment,0.157,0.0161,7357,0.145,0.0109,7550,True,True,0.923,Close,"Table 7, column a","the version the published numbers fit best; paper t 9.745, ours 13.28 robust and 6.32 by country"
+"Least squares, size in logs",investment,0.671,0.0534,7357,0.6456,0.0498,7550,True,True,0.962,Exact,"Table 6, column a","paper t 12.557, ours 12.97 robust and 6.49 by country"

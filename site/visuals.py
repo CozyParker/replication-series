@@ -63,11 +63,20 @@ def world(p):
 <div class="years"><h3>{e(v["years"])}</h3><ul role="img" aria-label="Records per year, from {years[0][1]} in {years[0][0]} to a high of {high} in {years[peak][0]}.">{bars}</ul><p><span>{years[0][0]}</span><span style="left:{(peak + .5) / len(years) * 100:.1f}%">{years[peak][0]}: {high}</span><span>{years[-1][0]}</span></p></div></figure>'''
 
 
+def sizes(p):
+    """Middle and average project, with and without support."""
+    v = p["visuals"]["sizes"]
+    without, backed = sorted(table(p, "site_sizes.csv"), key=lambda r: r["mdb"])
+    top = max(float(r[k]) for r in (without, backed) for k in ("median", "mean"))
+    bars = "".join(f'<li><span>{t}</span><div>' + "".join(f'<p><i class="{c}" style="width:{float(r[k]) / top * 84:.1f}%"></i><b>{float(r[k]):.0f}</b></p>' for c, r in (("projects", backed), ("rows", without))) + "</div></li>" for k, t in (("median", "Middle project"), ("mean", "Average")))
+    return f'''<figure class="counts"><figcaption><h2>{e(v["title"])}</h2><p>{e(v["text"])}</p><p class="note"><i class="projects" style="margin-left:0"></i>With bank support ({int(float(backed["size"])):,}) <i class="rows" style="margin-left:12px"></i>Without ({int(float(without["size"])):,})</p></figcaption><ul>{bars}</ul></figure>'''
+
+
 def leaveout(p):
     v = p["visuals"]["leaveout"]
-    data = [(r["country_left_out"], float(r["coef"])) for r in table(p, "leave_one_country_out.csv")]
+    data = [(r["country_left_out"], float(r["coef"])) for r in table(p, v.get("file", "leave_one_country_out.csv"))]
     top = v["top"]
-    full = next(float(r["coef"]) for r in table(p, "robustness.csv") if r["check"] == p["chart"]["headline_check"])
+    full = next(float(r["coef"]) for r in table(p, Path(p["chart"]["source_file"]).name) if r["check"] == p["chart"]["headline_check"])
     bars = "".join(f'<li{" class=mark" if c == v["mark"] else ""} data-tip="Without {e(c)}: {b:.3f}"><i style="height:{b / top * 100:.1f}%"></i></li>' for c, b in data)
     m = next(b for c, b in data if c == v["mark"])
     return f'''<figure class="outs"><figcaption><h2>{e(v["title"])}</h2><p>{e(v["text"])}</p></figcaption>
