@@ -268,7 +268,7 @@ def videos(papers, url, up):
         out += f'''<article class="film" id="video-{q["slug"]}"><a class="play" href="{watch}" data-video="{q["youtube"]}" data-title="{e(q["title"])}" aria-label="Play: {e(q["title"])}"><img src="{src}" width="720" height="1280" alt=""><i aria-hidden="true"></i></a>
 <div><h2>{e(q["title"])}</h2><p class="note">{day(q["published_date"])}. {length(q)}.</p><p>{e(q["text"])}</p><p class="acts">{more}<a href="{watch}">Watch on YouTube</a></p>
 <details class="fold"><summary><h3>Transcript</h3></summary><p>{e(q["transcript"])}</p></details></div></article>'''
-    return f'''<header class="top plain"><h1>Videos</h1><p class="lead">Our results in under two minutes. Claude, an AI (artificial intelligence) model, makes the videos. The voice is also AI.</p></header>
+    return f'''<header class="top plain"><h1>Videos</h1><p class="lead">Our results in under two minutes.</p></header>
 <section class="band films">{out}<p class="note">Pressing play loads the video from YouTube, which may set cookies. <a href="{e(SITE["youtube_url"])}">Our YouTube channel</a></p></section>'''
 
 
