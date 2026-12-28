@@ -130,3 +130,4 @@ footer{padding-block:20px;align-items:center}footer nav{display:flex;flex-wrap:w
 @media(max-width:700px){.film{grid-template-columns:minmax(0,1fr)}.play{max-width:240px;margin-inline:auto}}
 @media(max-width:560px){.bar nav a:first-child{display:none}}
 @media print{.play{display:none}.film{display:block}}
+@media(max-width:385px){.bar nav{font-size:14px;gap:0 4px}}
