@@ -32,6 +32,8 @@ The result replicates exactly. One step up the scale goes with about 43% more pr
 
 **4. The data covers only projects with private participation.** It says nothing about projects that governments kept fully public.
 
+**5. Project capacity is not always recorded in megawatts.** With only projects recorded in megawatts, the estimate is 0.288 and not significant (p = 0.11). We planned this check before the run. It was added here on 28 December 2026, after publication.
+
 ### Differences in data and specification
 - The World Bank has revised its renewable energy series since the paper. The average is 31.7 against 32.3. The main model does not use this variable.
 - The paper's World Bank support variable matches the data only when any listed bank is counted: 1,157 projects. A World Bank Group lender is named in 190.
