@@ -1,6 +1,6 @@
 # About
 
-India Evidence Desk publishes two series. The [replications]({{url:replications}}) rebuild the main result of a published economics paper from public data. The [macro tracker]({{url:macro}}) follows five Indian indicators as each is released. Both also appear on [LinkedIn](https://www.linkedin.com/company/indiaevidencedesk).
+India Evidence Desk publishes replications, Indian economic data and other posts. The [replications]({{url:replications}}) rebuild the main result of a published economics paper from public data. The [macro tracker]({{url:macro}}) follows five Indian indicators as each is released. The [videos]({{url:videos}}) explain our results in under two minutes. We also post on [LinkedIn](https://www.linkedin.com/company/indiaevidencedesk).
 
 ## Who we are
 
