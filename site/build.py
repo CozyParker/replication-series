@@ -8,6 +8,7 @@ Macro posts come from macro/posts/, filled by import_macro.py.
 
 A paper appears once its folder has a site.json. Only that file, 05_comparison.csv,
 06_writeup.md and the chart's source file are read; nothing in 02_data/ is touched.
+A dataset guide is a folder in guides/ with guide.json and guide.md.
 """
 import base64, csv, html, json, re, shutil, sys
 from datetime import date
@@ -43,7 +44,7 @@ def month(s):
 
 
 def md(text, prefix):
-    out = markdown.markdown(text, extensions=["tables", "sane_lists"])
+    out = markdown.markdown(text, extensions=["tables", "sane_lists", "fenced_code"])
     out = re.sub(r'(?<!["=>/\w])(https?://[^\s<]+?)(?=[.,;]?(?:\s|<|$))', r'<a href="\1">\1</a>', out)
     out = re.sub(r"<h([23])>(.*?)</h\1>", lambda m: f'<h{m[1]} id="{prefix}-{slug(m[2])}">{m[2]}</h{m[1]}>', out)
     return out.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
@@ -58,10 +59,10 @@ def rows_of(path):
         return list(csv.DictReader(f))
 
 
-VIDEOS = json.loads((HERE / "videos.json").read_text("utf-8"))      # newest first
+VIDEOS = [q for q in json.loads((HERE / "videos.json").read_text("utf-8")) if q["youtube"] or DRAFT]      # newest first
 
 
-KEEP_OPEN = {"paper": ("Result against the paper", "Limits"), "method": ("The steps", "The grades"), "about": ("Who we are", "Contact")}
+KEEP_OPEN = {"paper": ("Result against the paper", "Limits"), "method": ("The steps", "The grades"), "about": ("Who we are", "Contact"), "guide": ("What is in the file",)}
 
 
 def fold(body, keep):
@@ -251,34 +252,90 @@ def length(v):
     return f'{v["seconds"] // 60} min {v["seconds"] % 60} s'
 
 
-def film(p, url):
-    """Link from a paper to its video, if it has one."""
-    return "".join(f'<a href="{url("videos")}{"" if url("videos")[0] == "#" else "#video-" + q["slug"]}">Watch the video ({length(q)})</a>' for q in VIDEOS if q.get("paper") == p["slug"])
+def film(p, url, kind="paper"):
+    """Link from a paper or guide to its video, if it has one."""
+    return "".join(f'<a href="{url("videos")}{"" if url("videos")[0] == "#" else "#video-" + q["slug"]}">Watch the video ({length(q)})</a>' for q in VIDEOS if q.get(kind) == p["slug"])
 
 
-def videos(papers, url, up):
+def player(q, up, more=""):
     """Nothing is loaded from YouTube until the visitor presses play."""
-    known = {p["slug"] for p in papers}
-    out = ""
-    for q in VIDEOS:
-        watch = f'https://www.youtube.com/watch?v={q["youtube"]}'
-        more = f'<a href="{url(q["paper"])}">Full write-up</a>' if q.get("paper") in known else ""
-        img = HERE / "assets" / q["image"]
-        src = up + "assets/" + q["image"] if up else "data:image/webp;base64," + base64.b64encode(img.read_bytes()).decode()
-        out += f'''<article class="film" id="video-{q["slug"]}"><a class="play" href="{watch}" data-video="{q["youtube"]}" data-title="{e(q["title"])}" aria-label="Play: {e(q["title"])}"><img src="{src}" width="720" height="1280" alt=""><i aria-hidden="true"></i></a>
+    watch = f'https://www.youtube.com/watch?v={q["youtube"]}'
+    img = HERE / "assets" / q["image"]
+    src = up + "assets/" + q["image"] if up else "data:image/webp;base64," + base64.b64encode(img.read_bytes()).decode()
+    return f'''<article class="film" id="video-{q["slug"]}"><a class="play" href="{watch}" data-video="{q["youtube"]}" data-title="{e(q["title"])}" aria-label="Play: {e(q["title"])}"><img src="{src}" width="720" height="1280" alt=""><i aria-hidden="true"></i></a>
 <div><h2>{e(q["title"])}</h2><p class="note">{day(q["published_date"])}. {length(q)}.</p><p>{e(q["text"])}</p><p class="acts">{more}<a href="{watch}">Watch on YouTube</a></p>
 <details class="fold"><summary><h3>Transcript</h3></summary><p>{e(q["transcript"])}</p></details></div></article>'''
-    return f'''<header class="top plain"><h1>Videos</h1><p class="lead">Our results in under two minutes.</p></header>
-<section class="band films">{out}<p class="note">Pressing play loads the video from YouTube, which may set cookies. <a href="{e(SITE["youtube_url"])}">Our YouTube channel</a></p></section>'''
 
 
-def home(papers, posts, order, url):
+COOKIES = "Pressing play loads the video from YouTube, which may set cookies."
+
+
+def videos(papers, guides, url, up):
+    known = {p["slug"] for p in papers}, {g["slug"] for g in guides}
+    out = ""
+    for q in VIDEOS:
+        more = f'<a href="{url(q["paper"])}">Full write-up</a>' if q.get("paper") in known[0] else f'<a href="{url(q["guide"])}">Full guide</a>' if q.get("guide") in known[1] else ""
+        out += player(q, up, more)
+    return f'''<header class="top plain"><h1>Videos</h1><p class="lead">Our results{" and guides" if guides else ""} in under two minutes.</p></header>
+<section class="band films">{out}<p class="note">{COOKIES} <a href="{e(SITE["youtube_url"])}">Our YouTube channel</a></p></section>'''
+
+
+def load_guides():
+    out = []
+    for f in (ROOT / "guides").glob("*/guide.json"):
+        g = json.loads(f.read_text("utf-8"))
+        if g["published"] or DRAFT:
+            out.append(g | {"dir": f.parent})
+    return sorted(out, key=lambda g: g["published_date"], reverse=True)
+
+
+def guide_list(guides, url):
+    return '<div class="guides">' + "".join(f'''<article><p class="note">{e(g["facts"])}</p><h3><a href="{url(g["slug"])}">{e(g["title"])}</a></h3><p><strong>Main trap.</strong> {e(g["main_trap"])}</p><p class="film-link">{film(g, url, "guide")}</p></article>''' for g in guides) + "</div>"
+
+
+def guides_page(guides, url):
+    return f'''<header class="top plain"><h1>Dataset guides</h1><p class="lead">What a public dataset covers, how to get it, and the mistakes to avoid. Each count is checked in the file itself.</p></header>
+<section class="band sky">{guide_list(guides, url)}</section>'''
+
+
+def rows_chart(g):
+    """Rows against projects for the five countries with the most rows."""
+    data = rows_of(g["dir"] / "ppi_rows_and_projects_by_country.csv")[:5]
+    top = int(data[0]["rows"])
+    bars = "".join(f'<li><span>{e({"Russian Federation": "Russia"}.get(r["country"], r["country"]))}</span><div>' + "".join(f'<p><i class="{k}" style="width:{int(r[k]) / top * 84:.1f}%"></i><b>{int(r[k]):,}</b></p>' for k in ("rows", "projects")) + "</div></li>" for r in data)
+    return f'<figure class="counts"><figcaption><h3>Count rows and Brazil leads. Count projects and China does.</h3><p class="note"><i class="rows"></i>Rows <i class="projects"></i>Projects, each counted once. The five countries with the most rows.</p></figcaption><ul>{bars}</ul></figure>'
+
+
+def guide(g, url, up):
+    text = (g["dir"] / "guide.md").read_text("utf-8")
+    text = re.sub(r"\{\{url:([\w-]+)\}\}", lambda m: url(m[1]), text)
+    steps, rest = re.match(r"## Steps\n(.*?)\n(## .*)", text, re.S).groups()
+    steps = [s.split("\n", 1) for s in re.split(r"^### ", steps, flags=re.M)[1:]]
+    tabs = "".join(f'<a href="#{g["slug"]}-step-{i}">{i}. {e(t)}</a>' for i, (t, _) in enumerate(steps, 1))
+    panels = "".join(f'<div class="panel view step prose wide" id="{g["slug"]}-step-{i}"><h2>Step {i}. {e(t)}</h2>{md(s, g["slug"]).replace("<p>{{chart}}</p>", rows_chart(g))}</div>' for i, (t, s) in enumerate(steps, 1))
+    rest, byline = rest.rstrip().rsplit("\n\n", 1)
+    live = SITE["base_url"] + g["slug"] + "/"
+    cite = f'India Evidence Desk ({g["published_date"][:4]}). "{g["title"]}". Published {day(g["published_date"])}. {live}'
+    fixes = "".join(f'<li>{day(c["date"])}: {e(c["text"])}</li>' for c in g["corrections"])
+    body = md(rest, g["slug"]) + (f'<h2 id="{g["slug"]}-cite">Cite this guide</h2><p class="cite">{e(cite)}</p><button class="copy" type="button" data-copy="{e(cite)}">Copy citation</button><p>Please also cite the dataset.</p>'
+             f'<h2 id="{g["slug"]}-corrections">Corrections</h2>' + (f"<ul>{fixes}</ul>" if fixes else "<p>No corrections so far.</p>"))
+    clip = "".join(player(q, up) for q in VIDEOS if q.get("guide") == g["slug"])
+    clip = f'<section class="band films">{clip}<p class="note">{COOKIES}</p></section>' if clip else ""
+    post = f'<a href="{e(g["linkedin_url"])}">LinkedIn post</a>' if g["linkedin_url"] else ""
+    return f'''<header class="top"><h1>{e(g["title"])}</h1><p class="note">Dataset guide. Published {day(g["published_date"])}. Last changed {day(g["updated_date"])}.</p><p class="lead">{e(g["summary"])}</p>
+<p class="acts"><a class="btn" href="{e(g["data_url"])}">Get the data</a><a href="{SITE["repo_url"]}/tree/main/guides/{g["dir"].name}">Code and counts</a>{post}{film(g, url, "guide")}</p></header>
+<section class="band sky tabs"><nav class="pills" aria-label="Steps">{tabs}</nav>{panels}</section>{clip}
+<section class="band last"><article class="prose wide">{fold(body, KEEP_OPEN["guide"])}<p class="note">{e(byline)}</p></article></section>'''
+
+
+def home(papers, guides, posts, order, url):
     if not papers:
         sys.exit("No published paper. Set published to true in a paper's site.json, or build with --draft.")
     p = papers[0]
     latest = [m for i in order for m in [next((m for m in posts if m["info"] is i), None)] if m]
     base = lambda s: "#" if url(s)[0] == "#" else url(s)
     checks = "".join(f"<div>{v.art(a)}<h3>{e(t)}</h3><p>{e(d)}</p></div>" for a, t, d in CHECKS)
+    more = f'<section class="band last"><div class="head"><h2>Dataset guides</h2><a href="{url("guides")}">All dataset guides</a></div>{guide_list(guides[:3], url)}</section>' if guides else ""
     who = " and ".join(f'<a href="{e(q["linkedin"])}">{e(q["name"])}</a>' for q in json.loads((HERE / "people.json").read_text("utf-8")))
     feature = v.dots(p) if "visuals" in p else f'''<figure class="show"><figcaption><h2>{e(p["chart"]["title"])}</h2><p>{e(p["short_cite"])}. {e(p["chart"]["subtitle"])}</p></figcaption>{chart(p, True)}
 <p class="note">Lines are 95% confidence intervals, clustered by country. One that crosses zero is not significant at the 5% level.</p></figure>'''
@@ -286,7 +343,7 @@ def home(papers, posts, order, url):
 <p class="acts"><a class="btn" href="{url(p["slug"])}">Read the latest replication</a><a href="{url("macro")}">See the macro tracker</a></p></div>
 {feature}</section>
 <section class="band"><div class="head"><h2>Latest Indian data</h2><a href="{url("macro")}">Charts, sources and earlier posts</a></div>{tiles(latest, base)}</section>
-<section class="band last"><div class="head"><h2>Latest replications</h2><a href="{url("replications")}">All replications</a></div>{cards(papers[:3], url)}{key(url)}</section>
+<section class="band last"><div class="head"><h2>Latest replications</h2><a href="{url("replications")}">All replications</a></div>{cards(papers[:3], url)}{key(url)}</section>{more}
 <section class="band mint"><div class="head"><h2>How to check our work</h2><a href="{url("method")}">Our method</a></div><div class="checks">{checks}</div>
 <p class="by">Run by {who}, third-year economics students at PES University (PESU). <a href="{url("about")}">About and contact</a></p></section>'''
 
@@ -339,12 +396,13 @@ def gaps(body):
     return re.sub(r"\[\[([A-Za-z].*?)\]\]", r"<mark>To fill: \1</mark>", body)
 
 
-NAV = (("", "Home"), ("replications", "Replications"), ("macro", "Macro tracker"), ("videos", "Videos"), ("method", "Method"), ("about", "About"))
+NAV = (("", "Home"), ("replications", "Replications"), ("guides", "Guides"), ("macro", "Macro tracker"), ("videos", "Videos"), ("method", "Method"), ("about", "About"))
 
 
 def shell(body, url, here, logo):
-    on = here if here in dict(NAV) else "replications"
-    nav = "".join(f'<a href="{url(s)}"{" aria-current=page" if s == on else ""}>{t}</a>' for s, t in NAV)
+    guides = {g["slug"] for g in load_guides()}
+    on = here if here in dict(NAV) else "guides" if here in guides else "replications"
+    nav = "".join(f'<a href="{url(s)}"{" aria-current=page" if s == on else ""}>{t.replace(' tracker', '<span> tracker</span>')}</a>' for s, t in NAV if s != "guides" or guides)
     draft = '<p class="draft">Private draft. Not published.</p>' if DRAFT else ""
     return f'''<a class="skip" href="#main">Skip to content</a>{draft}<header class="bar"><a class="brand" href="{url("")}"><img src="{logo}" width="56" height="56" alt=""><span>{e(SITE["name"])}<small>{e(SITE["tagline"])}</small></span></a><nav aria-label="Site">{nav}</nav></header>
 <main id="main" tabindex="-1">{body}</main><footer><div><p>{e(SITE["name"])}</p><p>{e(SITE["description"])}</p><p>Informational only. Not investment advice.</p></div><nav aria-label="Links"><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><a href="{e(SITE["repo_url"])}">Code on GitHub</a><a href="{e(SITE["linkedin_url"])}">LinkedIn</a><a href="{e(SITE["youtube_url"])}">YouTube</a></nav></footer>'''
@@ -360,14 +418,19 @@ def doc(title, inner, font, extra="", desc="", script=""):
 def main():
     papers = sorted(load_papers(), key=lambda p: p["published_date"], reverse=True)
     posts, order = load_posts()
+    guides = load_guides()
 
     def pages(url, up=""):
-        yield "", SITE["name"], SITE["description"], home(papers, posts, order, url)
+        yield "", SITE["name"], SITE["description"], home(papers, guides, posts, order, url)
         yield "replications", "Replications", "All replications, with grades and main limits.", replications(papers, url)
         for p in papers:
             yield p["slug"], p["question"], " ".join(p["summary"]), paper(p, url)
+        if guides:
+            yield "guides", "Dataset guides", "What public datasets cover, how to get them, and the mistakes to avoid.", guides_page(guides, url)
+        for g in guides:
+            yield g["slug"], g["title"], g["summary"], guide(g, url, up)
         yield "macro", "Indian macro tracker", "The latest release of five Indian economic indicators, with charts and sources.", macro(posts, order)
-        yield "videos", "Videos", "Short videos on our results.", videos(papers, url, up)
+        yield "videos", "Videos", "Short videos on our results.", videos(papers, guides, url, up)
         yield "method", "Method", "How papers are chosen, rebuilt and graded, and how macro posts are checked.", simple("method", url)
         yield "about", "About", "Who runs India Evidence Desk, and how to reach us.", simple("about", url)
 
@@ -396,12 +459,12 @@ def main():
     if DRAFT:
         url = lambda s: "#" + (s or "home")
         logo = "data:image/png;base64," + base64.b64encode((HERE / "assets" / "logo.png").read_bytes()).decode()
-        body = "".join(f'<div class="page" id="{h or "home"}"{" hidden" if h else ""}>{gaps(b)}</div>' for h, _, _, b in pages(url))
+        body = "".join(f'<div class="page" id="{h or "home"}"{' data-nav="guides"' if h in {g["slug"] for g in guides} else ""}{" hidden" if h else ""}>{gaps(b)}</div>' for h, _, _, b in pages(url))
         f = ROOT / "_preview" / "index.html"
         f.parent.mkdir(exist_ok=True)
         search = '<meta name="claude:search" content="Private draft of a website with replications of published economic research and a tracker of Indian economic data. It has a home page with a field of dots, one per project record, a list of replications, one page per paper with an estimate chart and a world map of its records, a macro tracker with line charts, a videos page, a method page and an about page.">'
         f.write_text(doc("Replication series website", shell(body, url, "", logo), "data:font/woff2;base64," + base64.b64encode((HERE / "assets" / "font.woff2").read_bytes()).decode(), search, script=(HERE / "preview.js").read_text("utf-8")), "utf-8")
-    print(f"{len(papers)} paper(s) and {len(posts)} macro post(s) built")
+    print(f"{len(papers)} paper(s), {len(posts)} macro post(s) and {len(guides)} guide(s) built")
 
 
 main()

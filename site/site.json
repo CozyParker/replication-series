@@ -1,8 +1,8 @@
 {
   "name": "India Evidence Desk",
   "headline": "Published research, re‑estimated on public data",
-  "intro": "We rebuild one main result from a published paper with our own code, and report whether it holds and where it breaks. We also track Indian economic data and make short videos.",
-  "description": "Replications of published economic research, Indian economic data and short videos, with sources, code and limits.",
+  "intro": "We rebuild one main result from a published paper with our own code, and report whether it holds and where it breaks. We also track Indian economic data, write guides to public datasets and make short videos.",
+  "description": "Replications of published economic research, Indian economic data, dataset guides and short videos, with sources, code and limits.",
   "repo_url": "https://github.com/CozyParker/replication-series",
   "linkedin_url": "https://www.linkedin.com/company/indiaevidencedesk",
   "youtube_url": "https://www.youtube.com/@IndiaEvidenceDesk",

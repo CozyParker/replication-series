@@ -1,5 +1,16 @@
 [
   {
+    "slug": "world-bank-infrastructure-guide",
+    "youtube": "WVzj10cNb6Y",
+    "title": "How to use World Bank infrastructure data in five steps",
+    "published_date": "2026-12-28",
+    "seconds": 88,
+    "image": "video-world-bank-infrastructure-guide.webp",
+    "text": "A short walkthrough: download the file, look for repeats, keep one row per project, choose the right year and count the gaps.",
+    "guide": "world-bank-infrastructure-projects",
+    "transcript": "In this file, Brazil has the most rows. But count each project once, and China comes first. The file lists infrastructure projects with private money. Here is how to use it well, in five steps. Step one. Download it. It is free on Zenodo, in Stata format, with a codebook. Step two. Look for repeats. This Brazilian electricity company appears 19 times, once for every year from 1997 to 2015. In the whole file, 706 projects take up more than 3,000 rows. Step three. Make one row for each project. Add up the investment. But do not add up the capacity. It is a running total, so take the latest one. Add it up by mistake, and 1.3 million connections become 15.9 million. Step four. Choose the right year. The file has two. One is the year of investment. The other is the year the deal closed. For 1997, the first gives 82 billion dollars. The second gives 115 billion. Step five. Count the gaps. Investment is missing in about one row in eight. Capacity, in one row in five. And most investment figures are promises made when the deal closed, not money spent. Do this, and 10,958 rows become 8,560 projects. The full walkthrough, with the code, is on our website."
+  },
+  {
     "slug": "brazil-result",
     "youtube": "am5SgibLCCQ",
     "title": "We rebuilt a published result, then removed Brazil",

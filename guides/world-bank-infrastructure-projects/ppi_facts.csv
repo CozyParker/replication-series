@@ -1,0 +1,16 @@
+check,value
+rows,10958.0
+projects (country and name),8560.0
+countries,130.0
+projects with more than one row,706.0
+rows belonging to those projects,3104.0
+"of those rows, Brazil and Argentina",1609.0
+rows with no investment figure,1443.0
+rows with no capacity figure,2209.0
+rows with no award method,4628.0
+rows where the two years differ,2444.0
+"investment in 1997 by time, USD million",82167.0
+"investment in 1997 by closure year, USD million",114718.0
+CEMAT rows,19.0
+"CEMAT connections, all rows added (thousand)",15909.0
+"CEMAT connections, latest row (thousand)",1297.0

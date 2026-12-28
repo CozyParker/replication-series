@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "slug": "world-bank-infrastructure-projects",
+  "title": "How to use World Bank infrastructure project data",
+  "short": "World Bank infrastructure projects",
+  "facts": "10,958 rows, 130 countries, 1900 to 2021",
+  "main_trap": "A row is not always a project. The file has 10,958 rows but 8,560 projects.",
+  "summary": "The file lists infrastructure projects with private money in 130 developing countries. Some projects are recorded again in later years, so counts, averages and regressions can lean on a few companies. Five steps avoid that.",
+  "data_url": "https://zenodo.org/records/14786273",
+  "published_date": "2026-12-28",
+  "updated_date": "2026-12-28",
+  "linkedin_url": "",
+  "corrections": []
+}
