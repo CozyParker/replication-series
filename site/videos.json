@@ -1,5 +1,16 @@
 [
   {
+    "slug": "story-second-paper",
+    "youtube": "kW1Px1ZmHKI",
+    "title": "We expected this result to fall apart. Behind the scenes of a replication",
+    "published_date": "2026-12-28",
+    "seconds": 103,
+    "image": "video-story-second-paper.webp",
+    "text": "How we chose our second paper: four theories, 15 papers, a suspicion that turned out wrong and a surprise about the unit.",
+    "story": "how-we-chose-our-second-paper",
+    "transcript": "We thought this result would fall apart. It did not. This is how our second replication went, behind the scenes. Our first replication matched the published number exactly. Then we took out one country, and most of the result went away. It rested mainly on nine power companies, recorded again year after year. So this time, we started with theories, not papers. Four of them. Each one had a way to be wrong. Then we compared 15 papers. Most fell for practical reasons. The data costs money, or the text is not free. Five were left. The best-known one scored 73. The winner scored 80. It is less famous, and statistically weaker. But its data is free, and we could rebuild its sample closely. It finds that projects backed by a development bank are larger. Then we saw a warning sign. Brazilian power companies, again. One name appeared 20 times. So we wrote the check down first. Count each project once, and see if the gap survives. It did. The gap went from 24% to 29%. Our suspicion was wrong. The surprise was somewhere else. The paper's equation measures size in dollars. But its table seems to use logs. So its main number may not be a percentage of dollars. This is our reading. We have not asked the authors. Our own theory failed too. We expected these banks to matter most where local lenders are weak. The data does not show it. So what did we learn? A strong suspicion is still only a suspicion. And the gap itself is uncertain. It sits at the edge of statistical significance. The full story, the write-up and the guide are on our website."
+  },
+  {
     "slug": "development-banks",
     "youtube": "nWPrklXks5U",
     "title": "Are projects larger when a development bank backs them?",

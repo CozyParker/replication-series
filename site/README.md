@@ -21,4 +21,4 @@ To go live: set Pages to deploy from GitHub Actions in the repository settings, 
 
 ## Add a video
 
-After the video is public on YouTube, add an entry at the top of `site/videos.json`: the YouTube id, the title as on YouTube, the date, the length in seconds, one or two sentences, the transcript from the caption file and, if it is about a replication, the `paper` slug, or `guide` for a dataset guide, which links the two pages. An entry with an empty `youtube` id shows only in a draft. Put a 720 by 1280 WebP of the thumbnail in `site/assets/`. YouTube is contacted only when a visitor presses play.
+After the video is public on YouTube, add an entry at the top of `site/videos.json`: the YouTube id, the title as on YouTube, the date, the length in seconds, one or two sentences, the transcript from the caption file and, if it is about a replication, the `paper` slug, `guide` for a guide, or `story` (the story page's slug) for a behind-the-scenes video, which links the two pages. An entry with an empty `youtube` id shows only in a draft. Put a 720 by 1280 WebP of the thumbnail in `site/assets/`. YouTube is contacted only when a visitor presses play.

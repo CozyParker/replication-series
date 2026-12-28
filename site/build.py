@@ -272,9 +272,10 @@ COOKIES = "Pressing play loads the video from YouTube, which may set cookies."
 
 def videos(papers, guides, url, up):
     known = {p["slug"] for p in papers}, {g["slug"] for g in guides}
+    stories = {p["story"]["slug"] for p in papers if "story" in p}
     out = ""
     for q in VIDEOS:
-        more = f'<a href="{url(q["paper"])}">Full write-up</a>' if q.get("paper") in known[0] else f'<a href="{url(q["guide"])}">Full guide</a>' if q.get("guide") in known[1] else ""
+        more = f'<a href="{url(q["paper"])}">Full write-up</a>' if q.get("paper") in known[0] else f'<a href="{url(q["guide"])}">Full guide</a>' if q.get("guide") in known[1] else f'<a href="{url(q["story"])}">Full story</a>' if q.get("story") in stories else ""
         out += player(q, up, more)
     return f'''<header class="top plain"><h1>Videos</h1><p class="lead">Our results{" and guides" if guides else ""} in under two minutes.</p></header>
 <section class="band films">{out}<p class="note">{COOKIES} <a href="{e(SITE["youtube_url"])}">Our YouTube channel</a></p></section>'''
@@ -356,10 +357,12 @@ def links(p, url):
     return out + (f'<a href="{url(p["story"]["slug"])}">How we chose it</a>' if "story" in p else "")
 
 
-def story(p, url):
+def story(p, url, up):
     text = re.sub(r"\{\{url:([\w-]+)\}\}", lambda m: url(m[1]), (p["dir"] / "story.md").read_text("utf-8"))
     title, byline, body = re.match(r"# (.*?)\n+(Drafted by [^\n]*)\n(.*)", text, re.S).groups()
-    return f'''<header class="top plain"><h1>{e(title)}</h1><p class="lead">{e(p["story"]["desc"])}</p><p class="note">Published {day(p["published_date"])}.</p></header>
+    clip = "".join(player(q, up) for q in VIDEOS if q.get("story") == p["story"]["slug"])
+    clip = f'<section class="band films">{clip}<p class="note">{COOKIES}</p></section>' if clip else ""
+    return f'''<header class="top plain"><h1>{e(title)}</h1><p class="lead">{e(p["story"]["desc"])}</p><p class="note">Published {day(p["published_date"])}.</p></header>{clip}
 <section class="band last"><article class="prose wide">{md(body, p["story"]["slug"])}<p class="note">{e(byline)}</p></article></section>'''
 
 
@@ -440,7 +443,7 @@ def main():
         for p in papers:
             yield p["slug"], p["question"], " ".join(p["summary"]), paper(p, url)
             if "story" in p:
-                yield p["story"]["slug"], p["story"]["title"], p["story"]["desc"], story(p, url)
+                yield p["story"]["slug"], p["story"]["title"], p["story"]["desc"], story(p, url, up)
         if guides:
             yield "guides", "Guides", "How to use public datasets and how to replicate a published paper, step by step.", guides_page(guides, url)
         for g in guides:
