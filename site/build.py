@@ -383,7 +383,7 @@ def main():
         card = card if (HERE / "assets" / card).exists() else "card-home.png"
         name = title if title == SITE["name"] else f'{title} | {SITE["name"]}'
         tags = f'''
-<link rel="canonical" href="{base}{here + "/" if here else ""}"><link rel="icon" href="{up}assets/logo.png">
+<link rel="canonical" href="{base}{here + "/" if here else ""}"><link rel="icon" href="{up}assets/favicon-32.png" sizes="32x32"><link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE["name"])}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{base}{here + "/" if here else ""}"><meta property="og:image" content="{base}assets/{card}"><meta name="twitter:card" content="summary_large_image">'''
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(doc(name, shell(gaps(body), url, here, up + "assets/logo.png"), up + "assets/font.woff2", tags, desc), "utf-8")
