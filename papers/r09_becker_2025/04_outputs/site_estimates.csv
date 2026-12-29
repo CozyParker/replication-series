@@ -1,0 +1,6 @@
+check,variable,coef,se,p,N
+Headline,herding,0.0490159,0.0108289,1.29021e-05,205201
+Without South Africa,herding,0.0283856,0.0146508,0.0548236,193188
+Without both,herding,0.0176512,0.022368,0.431452,190669
+Countries equal,herding,0.060593,0.0230304,0.00948874,205201
+India only,herding,-0.0414014,0.0975817,0.678303,3352

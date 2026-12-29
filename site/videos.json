@@ -1,5 +1,29 @@
 [
   {
+    "slug": "ancestral-herding",
+    "short": "Two countries carry most of this result",
+    "youtube": "",
+    "title": "Do herding ancestors mean stricter views on women? We checked",
+    "published_date": "2026-12-30",
+    "seconds": 117,
+    "image": "video-ancestral-herding.webp",
+    "text": "We rebuilt a 2025 result on herding ancestors and views on abortion, then asked which of its 96 countries it comes from.",
+    "paper": "ancestral-herding-abortion-views",
+    "transcript": "Can the way your ancestors found food shape what you think today? A study from 2025 says yes. We rebuilt it, and the number matched. Then we asked which countries it comes from. The idea starts with herding. Men left with the animals, often for long. They could not see what happened at home. So, the study argues, herding societies made stricter rules for women. And the rules outlived the herds. How do you test that? Ask people today how far abortion can be justified. Then use the language they speak at home to look up how their ancestors lived. And compare people only with others in the same country. We ran this on the author's data, with our own code. 205,201 people. The study says 0.049. We get 0.049. It is a small link. But in this data, it is there. Now the catch. The test works only where one country has groups with different pasts. In 27 of the 96 countries, everyone has the same score. And just two countries, South Africa and Kazakhstan, supply 77% of the comparison. Take South Africa out, and the link falls to 0.028. It is no longer statistically significant. Why South Africa? People who speak Afrikaans have the highest herding score there. The record behind it describes the Boers, around 1850. These groups differ in far more than herding. That is our reading. We have not asked the author. The link is not only that contrast. Among South Africa's African languages alone, it points the same way. So is the study wrong? We cannot say that. Its number follows from its data. And one of its results on past societies holds up well. But this data cannot show a pattern across the world. It rests mostly on two countries. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "replicate-herding-paper",
+    "short": "Is a big sample a broad one?",
+    "youtube": "",
+    "title": "How to replicate a paper and check how broad its evidence is",
+    "published_date": "2026-12-30",
+    "seconds": 76,
+    "image": "video-replicate-herding-paper.webp",
+    "text": "Match a published number with free data, then find the countries that carry it, in five short steps.",
+    "guide": "replicate-herding-paper",
+    "transcript": "205,201 people. 96 countries. It sounds like strong evidence. Five short steps show what it rests on. Step one. Get the paper and the data. The study links herding ancestors to views on abortion. The number to match is 0.049. The author's file is free, and needs no account. Step two. Compare people inside one country. Take away each country's average, and keep what is left. People who share a language share one herding score. So count them as one group, not as thousands of separate clues. Step three. Match the number. The paper says 0.049. We get 0.049. Step four. Find the countries that carry it. A country counts only if its groups have different scores. South Africa supplies 58% of the comparison. Kazakhstan, 19%. Step five. Leave them out. Without South Africa, 0.028. Without both, 0.018. And it could be zero. So the match is exact, but the evidence is narrow. A large sample is not always a broad one. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "reliability-log-1",
     "short": "19 mistakes in our first study",
     "youtube": "ZBLP6Orcn-4",

@@ -1,0 +1,3 @@
+Locked 2026-12-29T16:03:40Z, before any estimation
+a4474a2df5ef18f84b8b09ba4b14f161a44b23772801e0a275bc11f5c75ba08b  01_identification.md
+6586a59c43f1c90def81f287397814b007cc1c1cbb39e5f3a86992981300ce1a  07_theory_plan.md

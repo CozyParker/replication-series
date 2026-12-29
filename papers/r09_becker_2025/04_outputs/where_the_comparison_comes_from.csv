@@ -1,0 +1,97 @@
+country,n,languages,herding_levels,share_of_variation
+South Africa,12013,10,5,0.576255
+Kazakhstan,2519,5,5,0.189327
+Ethiopia,1811,9,5,0.0506995
+Iran,627,4,3,0.0236283
+Nigeria,4251,14,4,0.020648
+Romania,5378,3,2,0.0151974
+Zimbabwe,2637,7,4,0.0145634
+India,3352,14,5,0.0128133
+Cyprus,2935,4,3,0.00909089
+Zambia,1364,16,7,0.0087779
+Algeria,920,2,2,0.00703029
+Bulgaria,1843,5,3,0.00678473
+Serbia,4186,4,2,0.00585049
+Moldova,2123,5,4,0.0058403
+Ghana,2295,16,5,0.00571216
+Pakistan,2576,3,2,0.00558322
+Ukraine,5798,5,3,0.00446141
+Uzbekistan,115,3,3,0.00444207
+Canada,3746,18,7,0.00366217
+Latvia,1106,2,2,0.00320534
+Malaysia,3349,7,3,0.00258888
+Russia,7431,10,7,0.00254702
+Australia,6336,28,8,0.00247099
+Andorra,1029,3,2,0.0024304
+Singapore,3059,4,2,0.00220906
+Bangladesh,2681,2,2,0.00199911
+Burkina Faso,1045,4,2,0.00174115
+Kyrgyzstan,618,5,5,0.00173347
+United States,8414,6,4,0.00127169
+Uganda,529,5,3,0.00113627
+Lithuania,892,2,2,0.000917729
+Germany,140,10,5,0.000624143
+Rwanda,3025,5,4,0.00061662
+New Zealand,2685,4,4,0.000446196
+Mexico,7941,5,4,0.000445092
+Chile,5008,3,3,0.000420805
+Slovenia,29,2,2,0.000349357
+Guatemala,2073,5,4,0.000277674
+Philippines,645,3,3,0.000226002
+Puerto Rico,2870,3,3,0.000224014
+Haiti,1935,4,3,0.000182435
+Netherlands,2657,5,4,0.000162807
+Georgia,4391,9,3,0.000144734
+Colombia,3004,3,3,0.000137543
+Slovakia,63,4,4,0.000121856
+Switzerland,367,2,2,0.000117325
+Uruguay,2856,3,3,0.000114159
+Lebanon,46,3,3,9.62926e-05
+Tanzania,945,2,2,9.56724e-05
+Ecuador,2382,2,2,6.8682e-05
+Morocco,43,3,3,6.77388e-05
+Japan,5570,2,2,5.42557e-05
+Sweden,24,5,4,5.2265e-05
+Hong Kong SAR,65,2,2,4.89868e-05
+France,971,5,2,4.80459e-05
+Thailand,1793,2,2,3.61229e-05
+Spain,2885,3,3,3.3117e-05
+Greece,1153,3,3,3.01424e-05
+Brazil,4278,4,4,2.71369e-05
+United Kingdom,913,5,3,2.7055e-05
+Belarus,3041,4,3,2.40866e-05
+Finland,39,3,3,2.1339e-05
+Macau SAR,32,3,2,1.64898e-05
+Trinidad and Tobago,1957,2,2,9.032e-06
+Peru,5049,2,2,3.01469e-06
+Armenia,2854,4,2,3.01423e-06
+Hungary,1415,2,2,3.01316e-06
+Azerbaijan,195,2,2,2.99983e-06
+Jordan,9,2,2,2.68026e-06
+Albania,19,1,1,0
+Bosnia Herzegovina,741,1,1,0
+Argentina,4027,1,1,0
+Czech Rep.,1078,1,1,0
+China,4301,1,1,0
+Estonia,2386,2,1,0
+Bolivia,1842,2,1,0
+Iraq,14,1,1,0
+Indonesia,2755,4,1,0
+Kuwait,5,1,1,0
+Libya,5,1,1,0
+Poland,2,2,1,0
+North Macedonia,44,2,1,0
+Nicaragua,1194,1,1,0
+Myanmar,1078,1,1,0
+Montenegro,1026,2,1,0
+Mali,980,3,1,0
+Qatar,1,1,1,0
+Saudi Arabia,7,1,1,0
+Tajikistan,15,1,1,0
+Taiwan ROC,1653,1,1,0
+South Korea,1245,1,1,0
+Tunisia,1186,1,1,0
+Turkey,2568,1,1,0
+Venezuela,1180,1,1,0
+Yemen,2,1,1,0
+Vietnam,3521,3,1,0

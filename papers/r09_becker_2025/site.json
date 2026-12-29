@@ -1,0 +1,60 @@
+{
+  "published": false,
+  "slug": "ancestral-herding-abortion-views",
+  "short_cite": "Becker (2025)",
+  "paper_title": "On the Economic Origins of Concerns over Women's Chastity",
+  "journal": "Review of Economic Studies 92(4), 2303-2329",
+  "paper_url": "https://restud.com/wp-content/uploads/2024/08/Main.pdf",
+  "theme": "Gender studies",
+  "unit": "people",
+  "question": "Do people whose ancestors herded animals hold stricter views on women?",
+  "main_limit": "77% of the comparison comes from South Africa and Kazakhstan. Without South Africa the estimate is 0.028 and no longer significant at the 5% level (p = 0.055, or 0.30 by a stricter test).",
+  "guide": "replicate-herding-paper",
+  "one": "The published link replicates exactly. Two countries, South Africa and Kazakhstan, supply 77% of the comparison behind it.",
+  "landing": {"big": "2 of 96", "text": "The published link replicates exactly. But 2 of 96 countries supply 77% of the comparison behind it."},
+  "cards": [
+    ["The question", "", "Herding men were often away for long. Did that lead to rules for women that people still hold today?", "", ""],
+    ["What the paper found", "0.049", "Inside a country, people with more herding in their ancestry disapprove of abortion a little more.", "In standard deviations, for one standard deviation more herding.", "dk"],
+    ["What we got", "0.049", "Our own code gives the same number from the author's file.", "205,201 people who speak 138 languages at home.", "gn"],
+    ["Where it comes from", "77%", "South Africa and Kazakhstan supply 77% of the comparison.", "Without South Africa: 0.028, p = 0.055.", "dk"],
+    ["What it means", "", "The number is right for this file. It is not evidence of a pattern across the world's countries.", "", ""]
+  ],
+  "chart": {
+    "title": "The link is much smaller without South Africa",
+    "subtitle": "Disapproval of abortion, in standard deviations, for one standard deviation more ancestral herding. People compared within countries.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "herding",
+    "se_column": "se",
+    "axis": [-0.25, 0.17],
+    "ticks": [-0.2, -0.1, 0, 0.1],
+    "headline_check": "Headline",
+    "headline_label": "Our code, author's data",
+    "rows": [
+      {"check": "Without South Africa", "label": "Without South Africa"},
+      {"check": "Without both", "label": "Without South Africa and Kazakhstan (added later)"},
+      {"check": "Countries equal", "label": "Every country counted equally"},
+      {"check": "India only", "label": "India only"}
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level.",
+    "source": "Data: Becker (2024), Zenodo 11491850, CC BY 4.0 (Creative Commons Attribution); World Values Survey; Ethnographic Atlas."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A 2025 study finds that people whose ancestors herded animals disapprove of abortion more than others in the same country.",
+    "We ran our own code on the author's data and got the same number.",
+    "But South Africa and Kazakhstan supply 77% of the comparison. Without South Africa the link is about half as large and no longer statistically significant."
+  ],
+  "visuals": {
+    "art": "herd",
+    "leaveout": {
+      "file": "site_leave_one_out.csv",
+      "mark": "South Africa",
+      "top": 0.06,
+      "title": "One country moves the estimate. The other 95 barely do",
+      "text": "Each bar is the estimate with one of the 96 countries left out. Without South Africa it falls to 0.028. Without any other single country it stays between 0.047 and 0.053."
+    }
+  }
+}

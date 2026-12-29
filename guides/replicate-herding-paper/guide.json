@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-herding-paper",
+  "title": "How to replicate a paper on herding and views on women",
+  "short": "Replicate a herding paper",
+  "facts": "Five steps, one file, one short script",
+  "main_trap": "205,201 people in 96 countries look like broad evidence. Three quarters of the comparison comes from two countries.",
+  "summary": "Rebuild the main result of Becker (2025) on your own computer, then find out which countries carry it. You need one download and about 25 lines of Python. The script runs in a few seconds.",
+  "data_url": "https://zenodo.org/records/11491850",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}
