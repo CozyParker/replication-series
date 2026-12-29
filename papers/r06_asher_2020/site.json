@@ -9,6 +9,7 @@
   "unit": "villages",
   "question": "Do new village roads move workers out of farming?",
   "main_limit": "The 2011 Population Census does not confirm the fall on the same villages: 1.2 points, with a range from a fall of 7.2 to a rise of 4.9. The gap between the two sources is not significant (p = 0.09).",
+  "guide": "replicate-rural-roads-paper",
   "one": "The published fall of 9.2 points replicates exactly. A second official count of the same villages does not confirm it.",
   "landing": {"big": "9 or 1 in 100", "text": "The paper finds that 9 in 100 workers leave farming, and we get the same. The 2011 Census shows 1 in 100 in the same villages, and it could be zero."},
   "cards": [

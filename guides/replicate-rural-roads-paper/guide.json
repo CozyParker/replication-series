@@ -1,0 +1,15 @@
+{
+  "published": true,
+  "kind": "Replication guide",
+  "slug": "replicate-rural-roads-paper",
+  "title": "How to replicate a paper on village roads",
+  "short": "Replicate a village roads paper",
+  "facts": "Six steps, three files, one short script",
+  "main_trap": "An exact match shows that the number follows from the data. It does not show that the number is right: a second count of the same villages gives a much smaller fall.",
+  "summary": "Rebuild the main result of Asher and Novosad (2020) on your own computer, then test it with the 2011 Census. You need three files and about 40 lines of Python. The script runs in about ten seconds.",
+  "data_url": "https://doi.org/10.3886/E109703V2",
+  "published_date": "2026-12-29",
+  "updated_date": "2026-12-29",
+  "linkedin_url": "",
+  "corrections": []
+}

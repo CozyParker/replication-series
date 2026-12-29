@@ -1,5 +1,17 @@
 [
   {
+    "slug": "replicate-rural-roads-paper",
+    "short": "Match a village roads result yourself",
+    "youtube": "qoQN3hJq4TI",
+    "title": "How to replicate a paper on village roads in six steps",
+    "published_date": "2026-12-29",
+    "seconds": 94,
+    "image": "video-replicate-rural-roads-paper.webp",
+    "text": "A short walkthrough: get the data, find the fair comparison, match the number, stress it, count the workers again and say what it means.",
+    "guide": "replicate-rural-roads-paper",
+    "transcript": "You can match a top journal's result on your own computer. Exactly. Then one more file gives a very different answer. Here is how, in six steps. Step one. Get the paper and the data. The number to match is 9.2. That is how many workers, in every 100, leave farm work after a new road. The authors share their file. It covers 11,432 villages. Step two. Find the fair comparison. Villages above a population line had priority for a road. So compare villages just above the line with villages just below. Then check that the line worked. It raised the chance of a road by 21 points. Step three. Match the number. First, use the line to predict who got a road. Then see how farm work changes with that prediction. The paper says 9.2. We get 9.2. Step four. Stress it. Let villages in the same district move together. The range now touches zero. Then leave out one state, Odisha. The fall is about half as large. Step five. Count the workers again. Take the 2011 Census, and join it to the same villages. Change nothing else. Now the fall is 1.2. And it could be zero. Step six. Say what it means. A match shows that the number follows from the data. It does not show that the number is right. The gap between the two counts could still be chance. So the result is not confirmed, and not ruled out. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "rural-roads-farm-work",
     "short": "9 workers or 1? A second count",
     "youtube": "Cg8TH61xEsI",
