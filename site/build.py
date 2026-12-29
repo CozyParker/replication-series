@@ -10,7 +10,7 @@ A paper appears once its folder has a site.json. Only that file, 05_comparison.c
 06_writeup.md and the chart's source file are read; nothing in 02_data/ is touched.
 A dataset guide is a folder in guides/ with guide.json and guide.md.
 """
-import base64, csv, html, json, re, shutil, sys
+import base64, csv, gzip, hashlib, html, json, re, shutil, sys
 from datetime import date
 from pathlib import Path
 import markdown
@@ -20,8 +20,10 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DRAFT = "--draft" in sys.argv
 SITE = json.loads((HERE / "site.json").read_text("utf-8"))
-JS = (HERE / "site.js").read_text("utf-8")
-CSS = (HERE / "style.css").read_text("utf-8")
+JS = (HERE / "site.js").read_text("utf-8") + (HERE / "app.js").read_text("utf-8")
+CSS = (HERE / "style.css").read_text("utf-8") + (HERE / "app.css").read_text("utf-8")
+NEXT = json.loads((ROOT / "macro" / "releases.json").read_text("utf-8"))      # expected dates of the next official releases
+LIMIT = 100_000                                                             # bytes, compressed, for the first view of a page
 GRADES = [
     ("Exact", "Same sign and significance level. Estimate within 5% of the paper."),
     ("Close", "Same sign and significance level. Estimate within 25%."),
@@ -170,16 +172,36 @@ def post_body(m, skip=0):
     return f'{text}<p class="note">{e(m["source"])} Published {day(m["published_date"])}. <a href="{e(m["linkedin_url"])}">See the LinkedIn post</a></p>'
 
 
+def follow(m):
+    i, nxt = m["info"], NEXT.get(m["info"]["id"])
+    when = f'<p class="next" data-until="{nxt}"><strong>Next release</strong> Expected {day(nxt)}. <a href="release-{i["slug"]}.ics" download>Add to calendar</a></p>' if nxt else ""
+    return f'<div class="do"><button type="button" data-follow="{i["slug"]}" aria-pressed="false">Follow</button>{share("macro", i["name"], "#macro-" + i["slug"])}</div>{when}'
+
+
+def calendar(i):
+    d = NEXT[i["id"]].replace("-", "")
+    return "\r\n".join(["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//India Evidence Desk//Releases//EN", "BEGIN:VEVENT", f'UID:{i["slug"]}-{d}@indiaevidencedesk', f"DTSTAMP:{d}T000000Z", f"DTSTART;VALUE=DATE:{d}",
+                        f'SUMMARY:{i["name"]}: expected release', f'DESCRIPTION:Expected date. The official source may change it. {SITE["base_url"]}macro/', "END:VEVENT", "END:VCALENDAR", ""])
+
+
+def share(slug, title, tail=""):
+    return f'<button type="button" data-share="{SITE["base_url"]}{slug + "/" if slug else ""}{tail}" data-title="{e(title)}">Share</button>'
+
+
+def save(item):
+    return f'<button type="button" data-save="{item}" aria-pressed="false">Save</button>'
+
+
 def tiles(latest, base):
     """Newest reading of each indicator with its drawing and a small chart. The first one is large."""
     return '<div class="tiles">' + "".join(
-        f'<a href="{base("macro")}{"" if base("macro") == "#" else "#"}macro-{m["info"]["slug"]}"><div>{v.art(m["info"]["slug"])}<span>{e(m["info"]["name"])}</span></div><b>{e(m["value"])}</b><small>{e(m["when"])}</small>{macro_chart(m, True)}</a>'
+        f'<a href="{base("macro")}{"" if base("macro") == "#" else "#"}macro-{m["info"]["slug"]}"><div>{v.art(m["info"]["slug"])}<span class="long">{e(m["info"]["name"])}</span><span class="short">{e(m["info"]["short"])}</span></div><b>{e(m["value"])}</b><small>{e(m["when"])}</small>{macro_chart(m, True)}</a>'
         for m in latest) + "</div>"
 
 
 def macro(posts, order):
     latest = [next(m for m in posts if m["info"] is i) for i in order if any(m["info"] is i for m in posts)]
-    body = "".join(f'<section class="reading panel" id="macro-{m["info"]["slug"]}"><div><h2>{e(m["info"]["name"])}</h2><p class="big">{e(m["value"])}</p><p class="when">{e(m["when"])}</p>{post_body(m, 1)}</div>{macro_chart(m)}</section>' for m in latest)
+    body = "".join(f'<section class="reading panel" id="macro-{m["info"]["slug"]}"><div><h2>{e(m["info"]["name"])}</h2><p class="big">{e(m["value"])}</p><p class="when">{e(m["when"])}</p>{post_body(m, 1)}{follow(m)}</div>{macro_chart(m)}</section>' for m in latest)
     old = "".join(f'<details class="old" id="macro-{m["key"]}"><summary><span>{day(m["published_date"])}</span><span>{e(m["info"]["name"])}</span><b>{e(m["value"])}</b><span>{e(m["when"])}</span></summary><div class="reading"><div>{post_body(m)}</div>{macro_chart(m)}</div></details>'
                   for m in posts if m not in latest)
     past = f'<section class="band last"><details class="fold"><summary><h2>Earlier posts ({len(posts) - len(latest)})</h2></summary><p class="note">Kept as published. Later releases have replaced these figures.</p>{old}</details></section>' if old else ""
@@ -224,29 +246,26 @@ def cards(papers, url):
         k = q["cmp"]
         pic = v.art(q["visuals"]["art"]) if "visuals" in q else chart(q, True)
         out += f'''<article class="card"><div class="pic">{pic}</div><div class="txt"><p class="note">{e(q["theme"])}. {day(q["published_date"])}</p><h3><a href="{url(q["slug"])}">{e(q["question"])}</a></h3><p>{e(q["short_cite"])}, {e(q["journal"])}</p>
-{facts(k)}<p><strong>Main limit.</strong> {e(q["main_limit"])}</p><p class="film-link">{film(q, url)}</p></div></article>'''
+<p class="one">{e(q["one"])}</p><p class="one"><strong class="grade {k["grade"].lower()}">{e(k["grade"])} match</strong></p>{facts(k)}<p class="limit"><strong>Main limit.</strong> {e(q["main_limit"])}</p><p class="film-link">{film(q, url)}</p></div></article>'''
     return out
+
+
+def switch(url, on):
+    """Replications and guides share one tab on a phone."""
+    return '<nav class="switch" aria-label="Research">' + "".join(f'<a href="{url(s)}"{" aria-current=page" if s == on else ""}>{t}</a>' for s, t in (("replications", "Replications"), ("guides", "Guides"))) + "</nav>"
 
 
 def replications(papers, url):
     themes = sorted({p["theme"] for p in papers})
     pick = ('<div class="pick" role="group" aria-label="Filter by theme">' + "".join(
         f'<button type="button" aria-pressed="{"true" if not t else "false"}" data-pick="{e(t)}">{e(t) or "All themes"}</button>' for t in [""] + themes) + "</div>") if len(papers) >= 5 else ""
-    return f'''<header class="top plain"><h1>Replications</h1><p class="lead">Published studies in monetary policy, gender and development economics, rebuilt from public data. Newest first.</p></header>
+    return f'''<header class="top plain"><h1>Replications</h1><p class="lead">Published studies in monetary policy, gender and development economics, rebuilt from public data. Newest first.</p>{switch(url, "replications")}</header>
 <section class="band{"" if pick else " sky"}">{pick + listing(papers, url) if pick else cards(papers, url) + key(url)}</section>'''
 
 
 def people():
     return '<div class="people">' + "".join(f'<div><h3>{e(q["name"])}</h3><p>{e(q["role"])}</p><p>{e(q["text"])}</p><p><a href="{e(q["linkedin"])}">{e(q["name"].split()[0])} on LinkedIn</a></p></div>'
         for q in json.loads((HERE / "people.json").read_text("utf-8"))) + "</div>"
-
-
-CHECKS = [
-    ("code", "Run the code", "Each replication has its own public code, which rebuilds the result from the source files."),
-    ("limits", "Read the limits first", "The main limit stands beside every result, on this page and at the top of each paper's page."),
-    ("trace", "Trace each figure", "Every number names its source, its licence or its release date, and links to the original paper or post."),
-    ("people", "Know what AI did", "Claude, an AI (artificial intelligence) model, writes the code and the drafts. We ratify the methods and approve what is published."),
-]
 
 
 def length(v):
@@ -264,7 +283,7 @@ def player(q, up, more=""):
     img = HERE / "assets" / q["image"]
     src = up + "assets/" + q["image"] if up else "data:image/webp;base64," + base64.b64encode(img.read_bytes()).decode()
     return f'''<article class="film" id="video-{q["slug"]}"><a class="play" href="{watch}" data-video="{q["youtube"]}" data-title="{e(q["title"])}" aria-label="Play: {e(q["title"])}"><img src="{src}" width="720" height="1280" alt=""><i aria-hidden="true"></i></a>
-<div><h2>{e(q["title"])}</h2><p class="note">{day(q["published_date"])}. {length(q)}.</p><p>{e(q["text"])}</p><p class="acts">{more}<a href="{watch}">Watch on YouTube</a></p>
+<div><h2>{e(q["title"])}</h2><p class="note">{day(q["published_date"])}. {length(q)}.</p><p class="say-more">{e(q["text"])}</p><div class="do">{save("video-" + q["slug"])}<button type="button" data-share="{watch}" data-title="{e(q["title"])}">Share</button></div><p class="acts">{more}<a href="{watch}">Watch on YouTube</a></p>
 <details class="fold"><summary><h3>Transcript</h3></summary><p>{e(q["transcript"])}</p></details></div></article>'''
 
 
@@ -296,7 +315,7 @@ def guide_list(guides, url):
 
 
 def guides_page(guides, url):
-    return f'''<header class="top plain"><h1>Guides</h1><p class="lead">How to use a public dataset, and how to replicate a published paper. Each number is checked in the files themselves.</p></header>
+    return f'''<header class="top plain"><h1>Guides</h1><p class="lead">How to use a public dataset, and how to replicate a published paper. Each number is checked in the files themselves.</p>{switch(url, "guides")}</header>
 <section class="band sky">{guide_list(guides, url)}</section>'''
 
 
@@ -325,29 +344,92 @@ def guide(g, url, up):
     clip = f'<section class="band films">{clip}<p class="note">{COOKIES}</p></section>' if clip else ""
     post = f'<a href="{e(g["linkedin_url"])}">LinkedIn post</a>' if g["linkedin_url"] else ""
     return f'''<header class="top"><h1>{e(g["title"])}</h1><p class="note">{e(g.get("kind", "Dataset guide"))}. Published {day(g["published_date"])}. Last changed {day(g["updated_date"])}.</p><p class="lead">{e(g["summary"])}</p>
-<p class="acts"><a class="btn" href="{e(g["data_url"])}">Get the data</a><a href="{SITE["repo_url"]}/tree/main/guides/{g["dir"].name}">Code</a>{post}{film(g, url, "guide")}</p></header>
+<p class="acts"><a class="btn" href="{e(g["data_url"])}">Get the data</a><a href="{SITE["repo_url"]}/tree/main/guides/{g["dir"].name}">Code</a>{post}{film(g, url, "guide")}</p><div class="do">{save(g["slug"])}{share(g["slug"], g["title"])}</div></header>
 <section class="band sky tabs"><nav class="pills" aria-label="Steps">{tabs}</nav>{panels}</section>{clip}
 <section class="band last"><article class="prose wide">{fold(body, KEEP_OPEN["guide"])}<p class="note">{e(byline)}</p></article></section>'''
 
 
-def home(papers, guides, posts, order, url):
-    if not papers:
-        sys.exit("No published paper. Set published to true in a paper's site.json, or build with --draft.")
-    p = papers[0]
+def row(href, title, small, right="", attrs=""):
+    return f'<a class="row" href="{href}"{attrs}><span><b>{e(title)}</b><small>{e(small)}</small></span>{right}</a>'
+
+
+def newest(papers, guides, posts, url):
+    """Everything with a date, newest first. app.js marks what came after the reader's last visit."""
+    hop = lambda page, spot: (url(page) if url(page)[0] != "#" else "") + "#" + spot
+    known = {m["info"]["id"]: m for m in reversed(posts)}
+    items = [(p["published_date"], url(p["slug"]), p["question"], "Replication") for p in papers]
+    items += [(g["published_date"], url(g["slug"]), g["title"], g.get("kind", "Dataset guide")) for g in guides]
+    items += [(q["published_date"], hop("videos", "video-" + q["slug"]), q["short"], "Video") for q in VIDEOS]
+    items += [(m["published_date"], hop("macro", "macro-" + m["info"]["slug"]), f'{m["info"]["short"]}: {m["value"]}', "Data, " + m["when"]) for m in known.values()]
+    items.sort(key=lambda i: i[0], reverse=True)
+    return "".join(row(h, t, f"{k}. {day(d)}", "<em hidden>New</em>", f' data-date="{d}"') for d, h, t, k in items[:5])
+
+
+def guess(posts, url):
+    m = next(m for m in posts if m["info"]["id"] == "cpi_yoy")
+    (d0, v0), (d1, v1) = [(date.fromisoformat(r["date"]), float(r["value"])) for r in m["rows"][-2:]]
+    lo, hi = max(0, int(v0) - 2), int(v0) + 2
+    name = lambda d: f"{MONTHS[d.month - 1]} {d.year}"
+    to = url("macro") if url("macro")[0] != "#" else ""
+    return f'''<section class="ask" data-actual="{v1}"><div><h2>Guess first</h2><p>Consumer price inflation was {v0:.2f}% in {name(d0)}. What was it in {name(d1)}?</p></div>
+<div><output for="guess">{(lo + hi) / 2:.2f}%</output><input type="range" id="guess" aria-label="Your guess, in per cent" min="{lo}" max="{hi}" step="0.01" value="{(lo + hi) / 2}"><button type="button" class="btn">Show the figure</button><p aria-live="polite" hidden><b>{v1:.2f}%.</b> <span></span> <a href="{to}#macro-inflation">See the chart</a></p></div></section>'''
+
+
+def releases(order, url):
+    to = url("macro") if url("macro")[0] != "#" else ""
+    todo = sorted((NEXT[i["id"]], n, i) for n, i in enumerate(order) if i["id"] in NEXT)
+    return "".join(row(f'{to}#macro-{i["slug"]}', i["name"], f"Expected {day(d)}", "<small data-away></small>", f' data-until="{d}"') for d, _, i in todo)
+
+
+def today(papers, guides, posts, order, url):
+    p = next((p for p in papers if "headline" in p.get("visuals", {}).get("dots", {})), None)
+    if not p:
+        sys.exit("Today needs one published paper with a dots picture. Build with --draft to see the rest.")
     latest = [m for i in order for m in [next((m for m in posts if m["info"] is i), None)] if m]
     base = lambda s: "#" if url(s)[0] == "#" else url(s)
-    checks = "".join(f"<div>{v.art(a)}<h3>{e(t)}</h3><p>{e(d)}</p></div>" for a, t, d in CHECKS)
-    more = f'<section class="band last"><div class="head"><h2>Guides</h2><a href="{url("guides")}">All guides</a></div>{guide_list(guides[:3], url)}</section>' if guides else ""
-    who = " and ".join(f'<a href="{e(q["linkedin"])}">{e(q["name"])}</a>' for q in json.loads((HERE / "people.json").read_text("utf-8")))
-    feature = v.dots(p) if "dots" in p.get("visuals", {}) else f'''<figure class="show"><figcaption><h2>{e(p["chart"]["title"])}</h2><p>{e(p["short_cite"])}. {e(p["chart"]["subtitle"])}</p></figcaption>{chart(p, True)}
-<p class="note">Lines are 95% confidence intervals, clustered by country. One that crosses zero is not significant at the 5% level.</p></figure>'''
-    return f'''<section class="hero"><div class="say"><h1>{e(SITE["headline"])}</h1><p>{e(SITE["intro"])}</p>
-<p class="acts"><a class="btn" href="{url(p["slug"])}">Read the latest replication</a><a href="{url("macro")}">See the macro tracker</a></p></div>
-{feature}</section>
-<section class="band"><div class="head"><h2>Latest Indian data</h2><a href="{url("macro")}">Charts, sources and earlier posts</a></div>{tiles(latest, base)}</section>
-<section class="band last"><div class="head"><h2>Latest replications</h2><a href="{url("replications")}">All replications</a></div>{cards(papers[:3], url)}{key(url)}</section>{more}
-<section class="band mint"><div class="head"><h2>How to check our work</h2><a href="{url("method")}">Our method</a></div><div class="checks">{checks}</div>
-<p class="by">Run by {who}, third-year economics students at PES University (PESU). <a href="{url("about")}">About and contact</a></p></section>'''
+    return f'''<section class="opening">{v.dots(p, True)}<p class="go"><a href="{url(p["slug"])}">Read it in 60 seconds</a></p></section>
+<div class="duo-list band"><section><h2 id="latest">Latest</h2>{newest(papers, guides, posts, url)}</section>
+<section><h2>Next releases</h2>{releases(order, url)}</section></div>
+{guess(posts, url)}
+<section class="band"><div class="head"><h2>India in five numbers</h2><a href="{url("macro")}">Charts and sources</a></div>{tiles(latest, base)}</section>'''
+
+
+def saved(papers, guides, posts, order, url):
+    """Every item is in the page, hidden. app.js shows the ones this reader saved or follows."""
+    hop = lambda page, spot: (url(page) if url(page)[0] != "#" else "") + "#" + spot
+    items = [(p["slug"], url(p["slug"]), p["question"], "Replication") for p in papers] + [(g["slug"], url(g["slug"]), g["title"], "Guide") for g in guides]
+    items += [("video-" + q["slug"], hop("videos", "video-" + q["slug"]), q["short"], "Video, " + length(q)) for q in VIDEOS]
+    now = {m["info"]["id"]: m["value"] for m in reversed(posts)}
+    kept = "".join(row(h, t, k, "", f' data-kept="{i}" hidden') for i, h, t, k in items)
+    figs = "".join(row(hop("macro", "macro-" + i["slug"]), i["name"], f'Next expected {day(NEXT[i["id"]])}' if i["id"] in NEXT else "", f'<strong>{e(now[i["id"]])}</strong>', f' data-followed="{i["slug"]}" hidden') for i in order if i["id"] in now)
+    return f'''<header class="top plain"><h1>Saved</h1><p class="lead">Kept in this browser. No account needed.</p></header>
+<div class="duo-list band"><section><h2>Studies, guides and videos</h2><p class="tip" data-inapp hidden>You are inside another app. Its browser may not keep your list. Open this page in Chrome or Safari.</p>{kept}<p class="empty">Nothing saved yet. Tap Save on a study, a guide or a video. <a href="{url("replications")}">Find a study</a></p></section>
+<section><h2>Figures you follow</h2>{figs}<p class="empty">None yet. Tap Follow on a figure. <a href="{url("macro")}">See the five figures</a></p></section>
+<section><h2>Keep it on your phone</h2><p>It opens like an app, and pages you have opened work without a signal.</p><button type="button" class="btn" id="install" hidden>Add to Home screen</button><p><b>Android, in Chrome.</b> Open the menu, then tap Add to Home screen.</p><p><b>iPhone, in Safari.</b> Tap Share, then Add to Home Screen.</p></section>
+<section><h2>About us</h2>{row(url("about"), "Who runs this", "Two economics students, and how to reach us")}{row(url("method"), "Method", "How each result is checked and graded")}</section></div>'''
+
+
+def landing(papers, posts, order, url):
+    """The main address. Its own page, styles and script in landing.html; numbers come from the result tables."""
+    page = (HERE / "landing.html").read_text("utf-8")
+    p = next(p for p in papers if p["slug"] == "contract-risk-private-investment")
+    est = {r["country_left_out"]: float(r["coef"]) for r in v.table(p, "leave_one_country_out.csv")}
+    n = dict(v.counts(p, "country"))
+    named = "China,India,Turkey,Brazil,South Africa,Mexico,Vietnam,Sri Lanka,Thailand,Peru".split(",")
+    rest = [est[c] for c in est if c not in named]
+    show = lambda x: f"{x:.3f}"
+    sheet = [[c, n[c], show(est[c])] for c in named] + [["", sum(n.values()) - sum(n[c] for c in named), "0.36"]]
+    if any(round(x, 2) not in (0.35, 0.36, 0.37) for x in rest):
+        sys.exit("landing: the smaller countries no longer give about 0.36")
+    to = url("macro") if url("macro")[0] != "#" else ""
+    now = {m["info"]["id"]: m for m in reversed(posts)}
+    figs = "".join(f'<li><a href="{to}#macro-{i["slug"]}"><div><b>{e(i["name"])}</b><small>{e(now[i["id"]]["when"])}</small></div><strong>{e(now[i["id"]]["value"])}</strong></a></li>' for i in order if i["id"] in now)
+    soon = "".join(f'<li class="next" data-until="{d}" hidden><b>Next, on {day(d)}</b><small>{e(" and ".join(i["name"] for i in order if NEXT.get(i["id"]) == d))}. Expected date.</small></li>' for d in sorted(set(NEXT.values())))
+    films = "".join(f'<a href="{(url("videos") if to else "") + "#video-" + q["slug"]}"><img src="{{{{assets}}}}{q["image"]}" alt="" loading="lazy"><b>{e(q["short"])}</b><small>{length(q)}</small></a>' for q in VIDEOS)
+    fill = {"sheet": json.dumps(sheet, ensure_ascii=False), "others": str(len(rest)), "low": show(min(rest)), "high": show(max(rest)), "paper": show(float(p["cmp"]["paper_coef"])), "total": f"{sum(n.values()):,}", "figs": figs + soon, "vids": films,
+            "draft": "Private draft, not published. " if DRAFT else "", "repo": SITE["repo_url"], "linkedin": SITE["linkedin_url"], "youtube": SITE["youtube_url"], "art-energy": v.art("energy"), "art-bridge": v.art("bridge")}
+    page = re.sub(r"\{\{(?!url:|assets|root)([\w-]+)\}\}", lambda m: fill[m[1]], page)
+    return re.sub(r"\{\{url:([\w-]*)\}\}", lambda m: url(m[1]), page)
 
 
 def links(p, url):
@@ -388,10 +470,13 @@ def paper(p, url):
     panels = "".join(f'<div class="panel view" id="{p["slug"]}-{i}">{h}</div>' for i, _, h in views)
     body += (f'<h2 id="{p["slug"]}-cite">Cite this replication</h2><p class="cite">{e(cite)}</p><button class="copy" type="button" data-copy="{e(cite)}">Copy citation</button><p>Please also cite the original paper.</p>'
              f'<h2 id="{p["slug"]}-corrections">Corrections</h2>{fixes}')
-    return f'''<header class="top{" pictured" if has else ""}"><div><h1>{e(title)}</h1><p class="note">{e(p["theme"])}. Published {day(p["published_date"])}. Last changed {day(p["updated_date"])}.</p>
-<p class="lead">{e(" ".join(p["summary"]))}</p>
-<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a>{links(p, url)}{film(p, url)}</p></div>{f'<div class="pic">{v.art(p["visuals"]["art"])}</div>' if has else ""}
-{facts(k, p["main_limit"])}</header>
+    cards = "".join(f'<li class="{c[4]}"><small>{n} of {len(p["cards"])}</small><h3>{e(c[0])}</h3>{f"<b>{e(c[1])}</b>" if c[1] else ""}<p{"" if c[1] else " class=big-text"}>{e(c[2])}</p>{f"<p><small>{e(c[3])}</small></p>" if c[3] else ""}</li>' for n, c in enumerate(p["cards"], 1))
+    pips = "".join(f'<button type="button" aria-label="Card {n}: {e(c[0])}"><i></i></button>' for n, c in enumerate(p["cards"], 1))
+    return f'''<header class="top{" pictured" if has else ""}"><div><h1>{e(title)}</h1><p class="note">{e(p["short_cite"])}. Published {day(p["published_date"])}. Last changed {day(p["updated_date"])}.</p>
+<p class="lead">{e(" ".join(p["summary"]))}</p></div>{f'<div class="pic">{v.art(p["visuals"]["art"])}</div>' if has else ""}</header>
+<section class="brief"><ol class="story" tabindex="0" aria-label="The study in {len(p["cards"])} cards">{cards}</ol><div class="pips">{pips}</div></section>
+<section class="band sum"><div class="do">{save(p["slug"])}{share(p["slug"], p["question"])}</div>{facts(k, p["main_limit"])}
+<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a>{links(p, url)}{film(p, url)}</p></section>
 <section class="band sky tabs"><nav class="pills" aria-label="Charts">{tabs}</nav>{panels}</section>
 <section class="band last"><article class="prose wide">{fold(body, KEEP_OPEN["paper"])}<p class="note">{e(byline)}</p></article></section>'''
 
@@ -414,23 +499,50 @@ def gaps(body):
     return re.sub(r"\[\[([A-Za-z].*?)\]\]", r"<mark>To fill: \1</mark>", body)
 
 
-NAV = (("", "Home"), ("replications", "Replications"), ("guides", "Guides"), ("macro", "Macro tracker"), ("videos", "Videos"), ("method", "Method"), ("about", "About"))
+NAV = (("today", "Today"), ("replications", "Research"), ("guides", "Guides"), ("macro", "Data"), ("videos", "Videos"), ("saved", "Saved"), ("method", "Method"), ("about", "About"))
+DOCK = (("today", "Today", "M4 11 12 4l8 7v9H4z"), ("replications", "Research", "M6 3h9l4 4v14H6zM9 12h7M9 16h7"), ("macro", "Data", "M4 20V4m0 16h16M8 15l4-5 3 3 5-7"),
+        ("videos", "Watch", "M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM10.500 9l4 3-4 3z"), ("saved", "Saved", "M6 4h12v17l-6-4-6 4z"))
+OPENS = {"guides": "replications", "method": "saved", "about": "saved"}         # which bottom tab lights up for a page without one
+
+
+def section(here):
+    guides = {g["slug"] for g in load_guides()}
+    return here if here in dict(NAV) else "guides" if here in guides else "" if here in ("", "404") else "replications"
+
+
+def icon(d):
+    return f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg>'
 
 
 def shell(body, url, here, logo):
-    guides = {g["slug"] for g in load_guides()}
-    on = here if here in dict(NAV) else "guides" if here in guides else "replications"
-    nav = "".join(f'<a href="{url(s)}"{" aria-current=page" if s == on else ""}>{t.replace(' tracker', '<span> tracker</span>')}</a>' for s, t in NAV if s != "guides" or guides)
+    on = section(here)
+    nav = "".join(f'<a href="{url(s)}"{" aria-current=page" if s == on else ""}>{t}</a>' for s, t in NAV)
+    dock = "".join(f'<a href="{url(s)}"{" aria-current=page" if s == OPENS.get(on, on) else ""}>{icon(d)}{t}</a>' for s, t, d in DOCK)
     draft = '<p class="draft">Private draft. Not published.</p>' if DRAFT else ""
-    return f'''<a class="skip" href="#main">Skip to content</a>{draft}<header class="bar"><a class="brand" href="{url("")}"><img src="{logo}" width="56" height="56" alt=""><span>{e(SITE["name"])}<small>{e(SITE["tagline"])}</small></span></a><nav aria-label="Site">{nav}</nav></header>
-<main id="main" tabindex="-1">{body}</main><footer><div><p>{e(SITE["name"])}</p><p>{e(SITE["description"])}</p><p>Informational only. Not investment advice.</p></div><nav aria-label="Links"><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><a href="{e(SITE["repo_url"])}">Code on GitHub</a><a href="{e(SITE["linkedin_url"])}">LinkedIn</a><a href="{e(SITE["youtube_url"])}">YouTube</a></nav></footer>'''
+    here_url = SITE["base_url"] + (here + "/" if here not in ("", "404") else "")
+    return f'''<a class="skip" href="#main">Skip to content</a>{draft}<header class="bar"><a class="brand" href="{url("today")}"><img src="{logo}" width="56" height="56" alt=""><span>{e(SITE["name"])}<small>{e(SITE["tagline"])}</small></span></a><nav aria-label="Site">{nav}</nav><button type="button" class="send" data-share="{here_url}" data-title="{e(SITE["name"])}" aria-label="Share this page">{icon("M12 15V3m-4 4 4-4 4 4M5 12v8h14v-8")}</button></header>
+<main id="main" tabindex="-1">{body}</main><footer><div><p>{e(SITE["name"])}</p><p>{e(SITE["description"])}</p><p>Informational only. Not investment advice.</p></div><nav aria-label="Links"><a href="{url("method")}">Method</a><a href="{url("about")}">About</a><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><a href="{e(SITE["repo_url"])}">Code on GitHub</a><a href="{e(SITE["linkedin_url"])}">LinkedIn</a><a href="{e(SITE["youtube_url"])}">YouTube</a></nav></footer>
+<nav class="dock" aria-label="Main sections">{dock}</nav><p class="toast" role="status" hidden></p>'''
 
 
-def doc(title, inner, font, extra="", desc="", script=""):
+COUNT = f'''<script data-goatcounter="https://{SITE["goatcounter"]}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>''' if SITE["goatcounter"] and not DRAFT else ""
+
+
+def doc(title, inner, font, extra="", desc="", script="", here=""):
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title>{extra}
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(desc or SITE["description"])}">
-{'<meta name="robots" content="noindex">' if DRAFT else ""}<style>{CSS.replace("FONT_URL", font)}</style></head><body>{inner}<script>{JS}{script}</script></body></html>'''
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123f7d"><meta name="description" content="{e(desc or SITE["description"])}">
+{'<meta name="robots" content="noindex">' if DRAFT else ""}<style>{CSS.replace("FONT_URL", font)}</style></head><body class="p-{section(here) or here or "home"}">{inner}<script>{JS}{script}</script>{COUNT}</body></html>'''
+
+
+def front(name, body, up, tags, desc):
+    face = f'@font-face{{font-family:"Schibsted Grotesk";src:url({up}assets/font.woff2) format("woff2");font-weight:400 900;font-display:swap}}'
+    body = body.replace("{{assets}}", up + "assets/").replace("{{root}}", "document").replace("<style>", "<style>" + face, 1)
+    style, rest = body.split("</style>", 1)
+    return f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>{e(name)}</title>{tags}
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123f7d"><meta name="description" content="{e(desc)}">
+{'<meta name="robots" content="noindex">' if DRAFT else ""}{style}</style></head><body>{rest}{COUNT}</body></html>'''
 
 
 def main():
@@ -439,7 +551,8 @@ def main():
     guides = load_guides()
 
     def pages(url, up=""):
-        yield "", SITE["name"], SITE["description"], home(papers, guides, posts, order, url)
+        yield "", SITE["name"], SITE["description"], landing(papers, posts, order, url)
+        yield "today", "Today", "The newest result, the latest Indian figures and what is out next.", today(papers, guides, posts, order, url)
         yield "replications", "Replications", "All replications, with grades and main limits.", replications(papers, url)
         for p in papers:
             yield p["slug"], p["question"], " ".join(p["summary"]), paper(p, url)
@@ -451,6 +564,7 @@ def main():
             yield g["slug"], g["title"], g["summary"], guide(g, url, up)
         yield "macro", "Indian macro tracker", "The latest release of five Indian economic indicators, with charts and sources.", macro(posts, order)
         yield "videos", "Videos", "Short videos on our results.", videos(papers, guides, url, up)
+        yield "saved", "Saved", "Studies, videos and figures kept in this browser.", saved(papers, guides, posts, order, url)
         yield "method", "Method", "How papers are chosen, rebuilt and graded, and how macro posts are checked.", simple("method", url)
         yield "about", "About", "Who runs India Evidence Desk, and how to reach us.", simple("about", url)
 
@@ -468,22 +582,45 @@ def main():
         tags = f'''
 <link rel="canonical" href="{base}{here + "/" if here else ""}"><link rel="icon" href="{up}assets/favicon-32.png" sizes="32x32"><link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE["name"])}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{base}{here + "/" if here else ""}"><meta property="og:image" content="{base}assets/{card}"><meta name="twitter:card" content="summary_large_image">'''
+        tags += f'<link rel="manifest" href="{up}site.webmanifest"><link rel="apple-touch-icon" href="{up}assets/icon-192.png">'
+        if here:
+            page = doc(name, shell(gaps(body), url, here, up + "assets/logo.png"), up + "assets/font.woff2", tags, desc, here=here)
+        else:
+            page = front(name, body, up, tags, desc)
+        weight = len(gzip.compress(page.encode())) + sum((HERE / "assets" / a).stat().st_size for a in ("font.woff2", "logo.png"))
+        if weight > LIMIT:
+            sys.exit(f"{here or 'home'}: {weight:,} bytes for the first view, above the limit of {LIMIT:,}")
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(doc(name, shell(gaps(body), url, here, up + "assets/logo.png"), up + "assets/font.woff2", tags, desc), "utf-8")
+        f.write_text(page, "utf-8")
 
     for up in ("./", "../"):
         for here, title, desc, body in pages(lambda s: up + (s + "/" if s else ""), up):
             if bool(here) == (up == "../"):
                 write(out / here / "index.html", here, up, title, desc, body)
     write(out / "404.html", "404", base, "Page not found", "", f'<header class="top"><h1>Page not found</h1><p class="lead"><a href="{base}">Go to the home page</a></p></header>')
+    for i in order:
+        if i["id"] in NEXT:
+            (out / "macro" / f'release-{i["slug"]}.ics').write_text(calendar(i), "utf-8", newline="")
+    icons = [{"src": f"assets/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": "any maskable"} for n in (192, 512)]
+    (out / "site.webmanifest").write_text(json.dumps({"name": SITE["name"], "short_name": "Evidence Desk", "description": SITE["description"], "id": "./", "start_url": "./today/", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#123f7d", "icons": icons}), "utf-8")
+    stamp = hashlib.sha256(b"".join(f.read_bytes() for f in sorted(out.rglob("*.html")))).hexdigest()[:12]
+    (out / "sw.js").write_text((HERE / "sw.js").read_text("utf-8").replace("STAMP", stamp), "utf-8")
     if DRAFT:
         url = lambda s: "#" + (s or "home")
         logo = "data:image/png;base64," + base64.b64encode((HERE / "assets" / "logo.png").read_bytes()).decode()
-        body = "".join(f'<div class="page" id="{h or "home"}"{' data-nav="guides"' if h in {g["slug"] for g in guides} else ""}{" hidden" if h else ""}>{gaps(b)}</div>' for h, _, _, b in pages(url))
+        inline = lambda t: re.sub(r"\{\{assets\}\}([\w.-]+)", lambda m: "data:image/" + m[1].rsplit(".")[-1] + ";base64," + base64.b64encode((HERE / "assets" / m[1]).read_bytes()).decode(), t)
+        def tuck(h, b):                                     # the landing page has its own styles, so the preview keeps it in a shadow root
+            if h:
+                return gaps(b)
+            b, script = inline(b).split("<script>")
+            return f'<div class="front"><template shadowrootmode="open">{b}</template></div><script>' + script.replace("{{root}}", "document.querySelector('.front').shadowRoot")
+        body = "".join(f'<div class="page" id="{h or "home"}" data-nav="{section(h) or "home"}" data-dock="{OPENS.get(section(h), section(h))}"{" hidden" if h else ""}>{tuck(h, b)}</div>' for h, _, _, b in pages(url))
+        body = body.replace(" data-video=", " data-youtube=")                # the preview's viewer blocks players and downloads
+        body = re.sub(r' <a href="release-[\w-]+\.ics" download>Add to calendar</a>', "", body)
         f = ROOT / "_preview" / "index.html"
         f.parent.mkdir(exist_ok=True)
-        search = '<meta name="claude:search" content="Private draft of a website with replications of published economic research and a tracker of Indian economic data. It has a home page with a field of dots, one per project record, a list of replications, one page per paper with an estimate chart and a world map of its records, a macro tracker with line charts, a videos page, a method page and an about page.">'
-        f.write_text(doc("Replication series website", shell(body, url, "", logo), "data:font/woff2;base64," + base64.b64encode((HERE / "assets" / "font.woff2").read_bytes()).decode(), search, script=(HERE / "preview.js").read_text("utf-8")), "utf-8")
+        search = '<meta name="claude:search" content="Private draft of a phone-first website with replications of published economic research, Indian economic data, dataset guides and short videos. It opens on a landing page where a lamp moves over project records. Inside are five tabs: Today, Research, Data, Watch and Saved.">'
+        f.write_text(doc("India Evidence Desk, full draft site", shell(body, url, "", logo), "data:font/woff2;base64," + base64.b64encode((HERE / "assets" / "font.woff2").read_bytes()).decode(), search, script=(HERE / "preview.js").read_text("utf-8")), "utf-8")
     print(f"{len(papers)} paper(s), {len(posts)} macro post(s) and {len(guides)} guide(s) built")
 
 

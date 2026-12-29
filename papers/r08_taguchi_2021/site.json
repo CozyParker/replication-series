@@ -8,6 +8,14 @@
   "theme": "Development economics",
   "question": "Are projects backed by development banks larger?",
   "main_limit": "It is an association: banks may pick projects that are already large. In dollars, the gap is at the edge of the 5% significance level (p = 0.050), and without Brazil it is not significant (p = 0.16).",
+  "one": "Backed projects are larger. How much depends on the scale used. Without Brazil the gap is not significant.",
+  "cards": [
+    ["The question", "", "Development banks back some infrastructure projects. Are those projects larger than the rest?", "", ""],
+    ["What the paper found", "17%", "Backed projects are about 17% larger.", "That is the usual reading of the published estimate, 0.157.", "dk"],
+    ["What we got", "24%", "Backed projects are larger in our data too, by about 24% in dollars.", "7,550 projects in 120 developing countries. The paper has 7,357.", "gn"],
+    ["Where it breaks", "p = 0.16", "Without Brazil the gap is no longer statistically significant.", "With all countries it sits at the edge, p = 0.050.", "dk"],
+    ["What it means", "", "Banks may pick projects that are already large. So this does not show that a bank makes a project larger.", "", ""]
+  ],
   "story": {"slug": "how-we-chose-our-second-paper", "title": "How we chose our second paper", "desc": "Four theories, 15 papers and one suspicion that turned out wrong."},
   "guide": "replicate-development-bank-paper",
   "chart": {

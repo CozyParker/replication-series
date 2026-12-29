@@ -1,6 +1,6 @@
 [
   {
-    "slug": "replicate-development-bank-paper",
+    "slug": "replicate-development-bank-paper", "short": "Replicate a paper in six steps",
     "youtube": "dkzGx6mKHf8",
     "title": "How to replicate a paper on development banks in six steps",
     "published_date": "2026-12-29",
@@ -11,7 +11,7 @@
     "transcript": "You can rebuild a published economics result on your own computer. It takes two free files, and about 50 lines of code. The paper asks if infrastructure projects are larger when a development bank backs them. Here is how to rebuild it, in six steps. Step one. Get the paper and the data. Find the number to match first. Here, it is 0.157. Then download two files: one with projects, one with country data. And write down what could be wrong, before you see any result. Step two. Build the projects. Keep the years 1996 to 2020, and only projects with an investment figure. Then compare your count with the paper's. Ours is very close. Step three. Add the country data. Each project gets its country's figures from the year before. Keep the projects with complete data. We have 7,550. The paper has 7,357. Report that difference. Do not hide it. Step four. Run the model both ways. The paper's equation puts size in dollars. Its list of variables puts size in logs. In dollars, we get 0.212. In logs, 0.145. Only the dollar version can be read as a percentage. It means about 24% larger. Step five. Stress it. Count each project once, and the gap survives. Then remove each country's own average. The gap gets smaller, and it is no longer statistically significant. Step six. Say what it means. Say how close you came, and what differs. And say what it does not show. Banks may choose larger projects. So a match is not proof that banks make them larger. The full guide, with all the code, is on our website."
   },
   {
-    "slug": "iip-november-2026",
+    "slug": "iip-november-2026", "short": "Why India's industrial growth fell",
     "youtube": "Ln3enz-OzJQ",
     "title": "What this number hides: why India's industrial growth fell",
     "published_date": "2026-12-28",
@@ -21,7 +21,7 @@
     "transcript": "India's industrial growth fell from 14.2% in October, to 2.8% in November 2026. This is what those numbers hide. In 2025, Diwali fell in October. In 2026, it fell in November. The statistics ministry links part of the slowdown to the festive calendar, and fewer working days in November. Growth compares each month with the same month a year before. In October, the two years were far apart. The index was 127.4, against 111.6. In November, they almost met. 117.8, against 114.6. Take the two months together, and Diwali falls inside both years. Growth is then about 8.4%. That is our calculation, not an official figure. The official figure for April to November is 7.1%. So neither month, on its own, shows the full picture. November is a quick estimate, and it can be revised. Our readings, with their sources, are on our website."
   },
   {
-    "slug": "story-second-paper",
+    "slug": "story-second-paper", "short": "We expected this result to fall apart",
     "youtube": "kW1Px1ZmHKI",
     "title": "We expected this result to fall apart. Behind the scenes of a replication",
     "published_date": "2026-12-28",
@@ -32,7 +32,7 @@
     "transcript": "We thought this result would fall apart. It did not. This is how our second replication went, behind the scenes. Our first replication matched the published number exactly. Then we took out one country, and most of the result went away. It rested mainly on nine power companies, recorded again year after year. So this time, we started with theories, not papers. Four of them. Each one had a way to be wrong. Then we compared 15 papers. Most fell for practical reasons. The data costs money, or the text is not free. Five were left. The best-known one scored 73. The winner scored 80. It is less famous, and statistically weaker. But its data is free, and we could rebuild its sample closely. It finds that projects backed by a development bank are larger. Then we saw a warning sign. Brazilian power companies, again. One name appeared 20 times. So we wrote the check down first. Count each project once, and see if the gap survives. It did. The gap went from 24% to 29%. Our suspicion was wrong. The surprise was somewhere else. The paper's equation measures size in dollars. But its table seems to use logs. So its main number may not be a percentage of dollars. This is our reading. We have not asked the authors. Our own theory failed too. We expected these banks to matter most where local lenders are weak. The data does not show it. So what did we learn? A strong suspicion is still only a suspicion. And the gap itself is uncertain. It sits at the edge of statistical significance. The full story, the write-up and the guide are on our website."
   },
   {
-    "slug": "development-banks",
+    "slug": "development-banks", "short": "Are bank-backed projects larger?",
     "youtube": "nWPrklXks5U",
     "title": "Are projects larger when a development bank backs them?",
     "published_date": "2026-12-28",
@@ -43,7 +43,7 @@
     "transcript": "A study finds that infrastructure projects are larger when a development bank backs them. Its number implies about 17%. We rebuilt it. The projects are larger. But the 17% may not mean what it seems. Why would they be larger? A development bank can lend for longer, and carry political risk. So it may bring in money that the market would not. We used public data: 7,550 project records, in 120 developing countries. The paper's number is 0.157. Its equation measures size in dollars. In dollars, we get 0.212. That is about 24% larger. Then we looked at its results by sector. In logs, ours match almost exactly. In dollars, they do not. So the paper's table seems to be in logs. On that scale, the number is not a percentage of dollars. This is our reading. We have not asked the authors. Next, we checked for repeats. Some projects are recorded again, year after year. In our first replication, repeats carried the result. Here, they do not. Count each project once, and the gap goes from 24% to 29%. Two limits. In dollars, the gap is at the edge of statistical significance. Without Brazil, it is not significant. And banks may choose projects that are already large. So this is an association, not proof of cause. The full write-up, a guide to do it yourself, and the story of how we chose this paper are on our website."
   },
   {
-    "slug": "world-bank-infrastructure-guide",
+    "slug": "world-bank-infrastructure-guide", "short": "Use World Bank infrastructure data",
     "youtube": "WVzj10cNb6Y",
     "title": "How to use World Bank infrastructure data in five steps",
     "published_date": "2026-12-28",
@@ -54,7 +54,7 @@
     "transcript": "In this file, Brazil has the most rows. But count each project once, and China comes first. The file lists infrastructure projects with private money. Here is how to use it well, in five steps. Step one. Download it. It is free on Zenodo, in Stata format, with a codebook. Step two. Look for repeats. This Brazilian electricity company appears 19 times, once for every year from 1997 to 2015. In the whole file, 706 projects take up more than 3,000 rows. Step three. Make one row for each project. Add up the investment. But do not add up the capacity. It is a running total, so take the latest one. Add it up by mistake, and 1.3 million connections become 15.9 million. Step four. Choose the right year. The file has two. One is the year of investment. The other is the year the deal closed. For 1997, the first gives 82 billion dollars. The second gives 115 billion. Step five. Count the gaps. Investment is missing in about one row in eight. Capacity, in one row in five. And most investment figures are promises made when the deal closed, not money spent. Do this, and 10,958 rows become 8,560 projects. The full walkthrough, with the code, is on our website."
   },
   {
-    "slug": "brazil-result",
+    "slug": "brazil-result", "short": "We rebuilt a result, then removed Brazil",
     "youtube": "am5SgibLCCQ",
     "title": "We rebuilt a published result, then removed Brazil",
     "published_date": "2026-12-28",

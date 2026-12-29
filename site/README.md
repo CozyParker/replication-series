@@ -22,3 +22,13 @@ To go live: set Pages to deploy from GitHub Actions in the repository settings, 
 ## Add a video
 
 After the video is public on YouTube, add an entry at the top of `site/videos.json`: the YouTube id, the title as on YouTube, the date, the length in seconds, one or two sentences, the transcript from the caption file and, if it is about a replication, the `paper` slug, `guide` for a guide, or `story` (the story page's slug) for a behind-the-scenes video, which links the two pages. An entry with an empty `youtube` id shows only in a draft. Put a 720 by 1280 WebP of the thumbnail in `site/assets/`. YouTube is contacted only when a visitor presses play.
+
+## Phone version
+
+`app.css` and `app.js` add the bottom tabs, the Today and Saved pages, study cards, saving, following, sharing and offline reading (`sw.js`). `landing.html` is the main address; the app opens on `/today/`. Saved items stay in the reader's browser.
+
+- A new replication needs `one` (one line with the main limit) and `cards` (five: heading, large figure, sentence, small line, colour `dk`, `gn` or empty) in its `site.json`. Check each card against the result tables. The first paper whose `visuals.dots` has a `headline` opens Today.
+- After each macro post, set the next expected date in `macro/releases.json`. A past date is hidden from readers.
+- A new video needs a `short` title in `videos.json`.
+- `goatcounter` in `site.json` is the GoatCounter code. Empty means no visits are counted. Before setting it, say so on the About page.
+- The build stops if the first view of a page is above 100 KB compressed.

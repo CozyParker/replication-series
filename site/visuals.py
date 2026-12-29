@@ -21,7 +21,7 @@ def counts(p, group):
     return [(r["item"], int(r["records"])) for r in table(p, "site_counts.csv") if r["group"] == group]
 
 
-def dots(p):
+def dots(p, opening=False):
     """One dot per record. The button takes the marked records out and shows the estimate without them."""
     v = p["visuals"]["dots"]
     res = {r["check"]: r for r in table(p, "robustness.csv") if r["variable"] == p["chart"]["variable"]}
@@ -39,9 +39,13 @@ def dots(p):
     ea, eb, pb = float(a["coef"]), float(b["coef"]), float(b["p"])
     on = f"With all {total:,} records, one step up the contract-risk scale goes with {more(ea)}."
     off = f"Without the {marked}, it goes with {more(eb)}. Not significant at the 5% level (p = {pb:.2f})."
-    return f'''<figure class="dots" data-a="{ea:.3f}" data-b="{eb:.3f}"><figcaption><h2>{e(v["title"])}</h2><p>{e(v["text"])}</p></figcaption>
+    title, text, take, put, tag = v["title"], v["text"], f"Take out the {marked} green records", f"Put the {marked} records back", "h2"
+    if opening:
+        title, text, tag = v["headline"], v["short"], "h1"
+        on, off, take, put = v["swing"]
+    return f'''<figure class="dots" data-a="{ea:.3f}" data-b="{eb:.3f}"><figcaption><{tag}>{e(title)}</{tag}><p>{e(text)}</p></figcaption>
 <svg viewBox="0 0 {cols} {rows}" role="img" aria-label="{total:,} dots, one for each project record. {marked} are green."><path class="rest" d="{d(q for q in pos if q not in rest)}"/><path class="mark" d="{d(green)}"/></svg>
-<div class="swing"><p aria-live="polite"><b>{ea:.3f}</b><span data-on="{on}" data-off="{off}">{on}</span></p><button type="button" aria-pressed="false" data-on="Put the {marked} records back" data-off="Take out the {marked} green records">Take out the {marked} green records</button></div></figure>'''
+<div class="swing"><p aria-live="polite"><b>{ea:.3f}</b><span data-on="{on}" data-off="{off}">{on}</span></p><button type="button" aria-pressed="false" data-on="{e(put)}" data-off="{e(take)}">{e(take)}</button></div></figure>'''
 
 
 def world(p):
