@@ -1,0 +1,215 @@
+1
+00:00:00,500 --> 00:00:00,940
+You can match
+
+2
+00:00:00,940 --> 00:00:02,220
+a top journal's result
+
+3
+00:00:02,220 --> 00:00:03,500
+on your own computer.
+
+4
+00:00:03,500 --> 00:00:04,405
+Exactly.
+
+5
+00:00:04,525 --> 00:00:05,525
+Then one more file
+
+6
+00:00:05,525 --> 00:00:07,127
+gives a very different answer.
+
+7
+00:00:07,297 --> 00:00:09,120
+Here is how, in six steps.
+
+8
+00:00:09,540 --> 00:00:10,380
+Step one.
+
+9
+00:00:10,380 --> 00:00:12,060
+Get the paper and the data.
+
+10
+00:00:12,060 --> 00:00:14,460
+The number to match is 9.2.
+
+11
+00:00:14,460 --> 00:00:15,900
+That is how many workers,
+
+12
+00:00:15,900 --> 00:00:18,060
+in every 100, leave farm work
+
+13
+00:00:18,060 --> 00:00:19,145
+after a new road.
+
+14
+00:00:19,365 --> 00:00:21,165
+The authors share their file.
+
+15
+00:00:21,165 --> 00:00:24,463
+It covers 11,432 villages.
+
+16
+00:00:24,983 --> 00:00:27,583
+Step two. Find the fair comparison.
+
+17
+00:00:27,583 --> 00:00:29,583
+Villages above a population line
+
+18
+00:00:29,583 --> 00:00:31,583
+had priority for a road.
+
+19
+00:00:31,583 --> 00:00:32,783
+So compare villages
+
+20
+00:00:32,783 --> 00:00:33,743
+just above the line
+
+21
+00:00:33,743 --> 00:00:35,394
+with villages just below.
+
+22
+00:00:35,614 --> 00:00:37,334
+Then check that the line worked.
+
+23
+00:00:37,334 --> 00:00:38,934
+It raised the chance of a road
+
+24
+00:00:38,934 --> 00:00:40,395
+by 21 points.
+
+25
+00:00:40,915 --> 00:00:43,035
+Step three. Match the number.
+
+26
+00:00:43,035 --> 00:00:44,315
+First, use the line
+
+27
+00:00:44,315 --> 00:00:45,915
+to predict who got a road.
+
+28
+00:00:45,915 --> 00:00:47,755
+Then see how farm work changes
+
+29
+00:00:47,755 --> 00:00:48,939
+with that prediction.
+
+30
+00:00:49,159 --> 00:00:50,799
+The paper says 9.2.
+
+31
+00:00:50,799 --> 00:00:52,216
+We get 9.2.
+
+32
+00:00:52,736 --> 00:00:54,216
+Step four. Stress it.
+
+33
+00:00:54,216 --> 00:00:55,976
+Let villages in the same district
+
+34
+00:00:55,976 --> 00:00:56,936
+move together.
+
+35
+00:00:56,936 --> 00:00:58,911
+The range now touches zero.
+
+36
+00:00:59,131 --> 00:01:01,091
+Then leave out one state, Odisha.
+
+37
+00:01:01,091 --> 00:01:03,193
+The fall is about half as large.
+
+38
+00:01:03,713 --> 00:01:05,993
+Step five. Count the workers again.
+
+39
+00:01:05,993 --> 00:01:07,913
+Take the 2011 Census,
+
+40
+00:01:07,913 --> 00:01:10,073
+and join it to the same villages.
+
+41
+00:01:10,073 --> 00:01:11,440
+Change nothing else.
+
+42
+00:01:11,660 --> 00:01:13,380
+Now the fall is 1.2.
+
+43
+00:01:13,380 --> 00:01:14,620
+And it could be zero.
+
+44
+00:01:15,140 --> 00:01:17,100
+Step six. Say what it means.
+
+45
+00:01:17,100 --> 00:01:18,540
+A match shows that the number
+
+46
+00:01:18,540 --> 00:01:19,900
+follows from the data.
+
+47
+00:01:19,900 --> 00:01:20,620
+It does not show
+
+48
+00:01:20,620 --> 00:01:22,048
+that the number is right.
+
+49
+00:01:22,268 --> 00:01:23,668
+The gap between the two counts
+
+50
+00:01:23,668 --> 00:01:25,028
+could still be chance.
+
+51
+00:01:25,028 --> 00:01:26,868
+So the result is not confirmed,
+
+52
+00:01:26,868 --> 00:01:28,223
+and not ruled out.
+
+53
+00:01:28,743 --> 00:01:30,303
+The full guide, with all the code,
+
+54
+00:01:30,303 --> 00:01:31,558
+is on our website.
