@@ -1,5 +1,17 @@
 [
   {
+    "slug": "rural-roads-farm-work",
+    "short": "9 workers or 1? A second count",
+    "youtube": "Cg8TH61xEsI",
+    "title": "Do new roads take workers off the farm? We checked a second census",
+    "published_date": "2026-12-29",
+    "seconds": 85,
+    "image": "video-rural-roads.webp",
+    "text": "A well-known study says 9 in every 100 workers left farm work after a new road. On the same villages, the 2011 Population Census shows 1, and it could be zero.",
+    "paper": "rural-roads-farm-work",
+    "transcript": "India built roads to thousands of villages. A well-known study says 9 in every 100 workers then left farm work. We checked a second census. Same villages. Same roads. It says 1. So where did the other 8 go? First, how do you measure what a road does? The programme gave priority to villages above a population line. So compare villages just above the line with villages just below. Nearly the same village. Very different odds of a road. We ran that test on the study's own data, with our own code. 11,432 villages. The study says 9.2. We get 9.2. Then we changed one thing. We counted the farm workers with the 2011 Population Census instead. The fall is 1.2. And it could be zero. Here is the clue. Take 100 workers. In both sources, about 43 are cultivators. Now look at hired farm workers. The Census finds 41. The study's data has 5. Many of them may be in that data, listed only as labourers. That is our reading. We have not asked the authors. So is the study wrong? We cannot say that. The gap between the two answers could still be chance. What we can say is this. One count shows a clear fall. The other does not. The full write-up, the code, and every limit are on our website."
+  },
+  {
     "slug": "replicate-development-bank-paper", "short": "Replicate a paper in six steps",
     "youtube": "dkzGx6mKHf8",
     "title": "How to replicate a paper on development banks in six steps",
