@@ -1,0 +1,253 @@
+table,what,printed,ours,digits,match
+1,"age, same rate",45.959,45.958852327219795,3,Exact
+1,"age, others",49.15,49.15028083196941,3,Exact
+1,"age, p",0.0,2.2057735719964466e-171,3,Exact
+1,"age, se, same rate",0.107,0.10683014369880725,3,Exact
+1,"age, se, others",0.041,0.040567381609437785,3,Exact
+1,"household income, same rate",62600.062,62600.06200586635,3,Exact
+1,"household income, others",57006.375,57006.375172151595,3,Exact
+1,"household income, p",0.0,8.000797980923744e-39,3,Exact
+1,"household income, se, same rate",405.21,405.20989883875814,3,Exact
+1,"household income, se, others",141.291,141.29083902625226,3,Exact
+1,"woman, same rate",0.523,0.5230297539544814,3,Exact
+1,"woman, others",0.535,0.5352220335838944,3,Exact
+1,"woman, p",0.0,0.00019970499745937596,3,Exact
+1,"woman, se, same rate",0.003,0.003071170350130241,3,Exact
+1,"woman, se, others",0.001,0.0011459065466560825,3,Exact
+1,"college, same rate",0.468,0.46819078224124155,3,Exact
+1,"college, others",0.407,0.4069181208346236,3,Exact
+1,"college, p",0.0,4.0925708181622306e-78,3,Exact
+1,"college, se, same rate",0.003,0.0030739010865881186,3,Exact
+1,"college, se, others",0.001,0.0011262025781551789,3,Exact
+1,"error, same rate",1.049,1.0489028782156877,3,Exact
+1,"error, others",1.028,1.0282774469413785,3,Exact
+1,"error, p",0.508,0.5083557299063596,3,Exact
+1,"error, se, same rate",0.028,0.02793227161291654,3,Exact
+1,"error, se, others",0.014,0.013865717485263674,3,Exact
+1,"absolute error, same rate",2.357,2.3573676641857273,3,Exact
+1,"absolute error, others",3.503,3.503290961154356,3,Exact
+1,"absolute error, p",0.0,0.0,3,Exact
+1,"absolute error, se, same rate",0.024,0.02414809787536538,3,Exact
+1,"absolute error, se, others",0.011,0.011185192116786468,3,Exact
+1,"observations, same rate",31879.0,31879.0,0,Exact
+1,"observations, others",226326.0,226326.0,0,Exact
+2,"inflation, b, column 1",-0.958,-0.9577813164220843,3,Exact
+2,"inflation, b, column 2",-1.231,-1.231156024704705,3,Exact
+2,"inflation, b, column 3",-0.35,-0.3501477075373289,3,Exact
+2,"inflation, b, column 4",-0.224,-0.22432536969428093,3,Exact
+2,"inflation, se, column 1",0.265,0.26533131460925624,3,Exact
+2,"inflation, se, column 2",0.286,0.28620556839370187,3,Exact
+2,"inflation, se, column 3",0.054,0.05382703744127417,3,Exact
+2,"inflation, se, column 4",0.062,0.06180535277519764,3,Exact
+2,"sd of inflation, b, column 1",1.075,1.074731994473922,3,Exact
+2,"sd of inflation, b, column 2",1.053,1.052758266887546,3,Exact
+2,"sd of inflation, b, column 3",0.228,0.22843456998748443,3,Exact
+2,"sd of inflation, b, column 4",0.291,0.2908360570554979,3,Exact
+2,"sd of inflation, se, column 1",0.769,0.769070394746332,3,Exact
+2,"sd of inflation, se, column 2",0.976,0.9764192877674228,3,Exact
+2,"sd of inflation, se, column 3",0.332,0.33241685707993535,3,Exact
+2,"sd of inflation, se, column 4",0.204,0.20413796567805334,3,Exact
+2,"unemployment, b, column 1",-0.629,-0.6285172050617548,3,Exact
+2,"unemployment, b, column 2",-0.825,-0.8252322838713442,3,Exact
+2,"unemployment, b, column 3",0.06,0.05990456426171631,3,Exact
+2,"unemployment, b, column 4",-0.065,-0.06545912869131322,3,Exact
+2,"unemployment, se, column 1",0.329,0.32853102947326157,3,Exact
+2,"unemployment, se, column 2",0.365,0.3653756218376507,3,Exact
+2,"unemployment, se, column 3",0.046,0.046281506754610555,3,Exact
+2,"unemployment, se, column 4",0.023,0.02287781361590533,3,Exact
+2,"constant, b, column 1",16.502,16.502449477886397,3,Exact
+2,"constant, b, column 2",17.326,17.325810821619317,3,Exact
+2,"constant, b, column 3",1.54,1.5396503357455076,3,Exact
+2,"constant, b, column 4",1.437,1.437102183874309,3,Exact
+2,"constant, se, column 1",2.028,2.028313800462536,3,Exact
+2,"constant, se, column 2",1.981,1.9814512002462326,3,Exact
+2,"constant, se, column 3",0.521,0.5211640603481268,3,Exact
+2,"constant, se, column 4",0.185,0.18482182479485995,3,Exact
+2,"adjusted R-squared, column 1",0.08,0.08249341276447153,2,Exact
+2,"adjusted R-squared, column 2",0.03,0.02582386264159453,2,Exact
+2,"adjusted R-squared, column 3",0.42,0.41648250916395535,2,Exact
+2,"adjusted R-squared, column 4",0.32,0.31608073230142564,2,Exact
+2,"observations, column 1",477.0,477.0,0,Exact
+2,"observations, column 2",28324.0,28324.0,0,Exact
+2,"observations, column 3",284.0,284.0,0,Exact
+2,"observations, column 4",5047.0,5047.0,0,Exact
+3,"lagged error, b, column 1",0.457,0.45696755206001194,3,Exact
+3,"lagged error, se, column 1",0.104,0.10398000532064527,3,Exact
+3,"inflation x lagged error, b, column 1",-0.029,-0.028809457981918536,3,Exact
+3,"inflation x lagged error, se, column 1",0.014,0.01388086774537096,3,Exact
+3,"sd x lagged error, b, column 1",0.123,0.12273160448812906,3,Exact
+3,"sd x lagged error, se, column 1",0.042,0.0418683252432632,3,Exact
+3,"unemployment x lagged error, b, column 1",-0.025,-0.02535094728662727,3,Exact
+3,"unemployment x lagged error, se, column 1",0.018,0.01834007726852059,3,Exact
+3,"inflation, b, column 1",-0.463,-0.46319396350846104,3,Exact
+3,"inflation, b, column 2",0.134,0.13372750231895536,3,Exact
+3,"inflation, se, column 1",0.052,0.05178986907572445,3,Exact
+3,"inflation, se, column 2",0.057,0.05738442034903291,3,Exact
+3,"sd of inflation, b, column 1",-0.129,-0.12924237564098526,3,Exact
+3,"sd of inflation, b, column 2",0.524,0.5243992248602644,3,Exact
+3,"sd of inflation, se, column 1",0.156,0.15596925156159772,3,Exact
+3,"sd of inflation, se, column 2",0.231,0.23132663553060093,3,Exact
+3,"unemployment, b, column 1",0.093,0.09267707661417561,3,Exact
+3,"unemployment, b, column 2",0.077,0.07650651041459136,3,Exact
+3,"unemployment, se, column 1",0.032,0.03197371813601975,3,Exact
+3,"unemployment, se, column 2",0.047,0.047389472982610314,3,Exact
+3,"constant, b, column 1",0.922,0.9217943343756977,3,Exact
+3,"constant, b, column 2",-2.758,-2.758480761704446,3,Exact
+3,"constant, se, column 1",0.171,0.17079254363429944,3,Exact
+3,"constant, se, column 2",0.327,0.32672759884165187,3,Exact
+3,"adjusted R-squared, column 1",0.85,0.8533076152838435,2,Exact
+3,"adjusted R-squared, column 2",0.07,0.06593632742659561,2,Exact
+3,"observations, column 1",465.0,465.0,0,Exact
+3,"observations, column 2",465.0,465.0,0,Exact
+C-1,"inflation, b, column 1",-0.998,-0.9981470434483866,3,Exact
+C-1,"inflation, b, column 2",-0.822,-0.8221141206230458,3,Exact
+C-1,"inflation, b, column 3",-0.828,-0.8279276900880768,3,Exact
+C-1,"inflation, b, column 4",-0.828,-0.8281979054743323,3,Exact
+C-1,"inflation, se, column 1",0.29,0.2903452477679196,3,Exact
+C-1,"inflation, se, column 2",0.379,0.3789469556729736,3,Exact
+C-1,"inflation, se, column 3",0.326,0.3255542296850121,3,Exact
+C-1,"inflation, se, column 4",0.349,0.3489753805749999,3,Exact
+C-1,"sd of inflation, b, column 1",1.073,1.0727906226643495,3,Exact
+C-1,"sd of inflation, b, column 2",1.054,1.0535483331625406,3,Exact
+C-1,"sd of inflation, b, column 3",2.784,2.7839182066757937,3,Exact
+C-1,"sd of inflation, b, column 4",0.06,0.05960875398359227,3,Exact
+C-1,"sd of inflation, se, column 1",0.792,0.7917187536038716,3,Exact
+C-1,"sd of inflation, se, column 2",0.979,0.9787261792466854,3,Exact
+C-1,"sd of inflation, se, column 3",0.898,0.897730149817608,3,Exact
+C-1,"sd of inflation, se, column 4",0.996,0.996432609986831,3,Exact
+C-1,"unemployment, b, column 1",-0.761,-0.7607200793716233,3,Exact
+C-1,"unemployment, b, column 2",-0.639,-0.639458795424233,3,Exact
+C-1,"unemployment, b, column 3",-0.924,-0.9240218501789145,3,Exact
+C-1,"unemployment, b, column 4",-0.352,-0.3524300141641829,3,Exact
+C-1,"unemployment, se, column 1",0.343,0.3427803759073726,3,Exact
+C-1,"unemployment, se, column 2",0.352,0.3517988597567511,3,Exact
+C-1,"unemployment, se, column 3",0.368,0.36799059291166036,3,Exact
+C-1,"unemployment, se, column 4",0.338,0.33791813412388255,3,Exact
+C-1,"constant, b, column 1",17.249,17.249001639257234,3,Exact
+C-1,"constant, b, column 2",16.18,16.18047520569334,3,Exact
+C-1,"constant, b, column 3",17.375,17.375252054503477,3,Exact
+C-1,"constant, b, column 4",14.698,14.698129227796203,3,Exact
+C-1,"constant, se, column 1",2.113,2.1130888561145436,3,Exact
+C-1,"constant, se, column 2",2.308,2.3076463347112854,3,Exact
+C-1,"constant, se, column 3",2.362,2.361851937756691,3,Exact
+C-1,"constant, se, column 4",2.128,2.1279243083385184,3,Exact
+C-1,"adjusted R-squared, column 1",0.11,0.1073816435810041,2,Exact
+C-1,"adjusted R-squared, column 2",0.05,0.053182324437924255,2,Exact
+C-1,"adjusted R-squared, column 3",0.05,0.05375503314791974,2,Exact
+C-1,"adjusted R-squared, column 4",0.03,0.025925742466203716,2,Exact
+C-1,"observations, column 1",411.0,411.0,0,Exact
+C-1,"observations, column 2",432.0,432.0,0,Exact
+C-1,"observations, column 3",477.0,477.0,0,Exact
+C-1,"observations, column 4",477.0,477.0,0,Exact
+C-2,"lagged error, b, column 1",0.509,0.5089326303028712,3,Exact
+C-2,"lagged error, b, column 2",0.417,0.41661259330032846,3,Exact
+C-2,"lagged error, b, column 3",0.192,0.19247441273876126,3,Exact
+C-2,"lagged error, b, column 4",0.633,0.6333929270238025,3,Exact
+C-2,"lagged error, se, column 1",0.114,0.11439912989504042,3,Exact
+C-2,"lagged error, se, column 2",0.098,0.09798294472688178,3,Exact
+C-2,"lagged error, se, column 3",0.163,0.16271662640465842,3,Exact
+C-2,"lagged error, se, column 4",0.113,0.11330156516542587,3,Exact
+C-2,"inflation x lagged error, b, column 1",-0.032,-0.03159547373803876,3,Exact
+C-2,"inflation x lagged error, b, column 2",-0.031,-0.031155858283648332,3,Exact
+C-2,"inflation x lagged error, b, column 3",-0.031,-0.03084355774138532,3,Exact
+C-2,"inflation x lagged error, b, column 4",-0.052,-0.05232845746500948,3,Exact
+C-2,"inflation x lagged error, se, column 1",0.015,0.015072091721526876,3,Exact
+C-2,"inflation x lagged error, se, column 2",0.015,0.015078315240231512,3,Exact
+C-2,"inflation x lagged error, se, column 3",0.018,0.018062211503375586,3,Exact
+C-2,"inflation x lagged error, se, column 4",0.013,0.012540078443890707,3,Exact
+C-2,"sd x lagged error, b, column 1",0.105,0.10452617481651263,3,Exact
+C-2,"sd x lagged error, b, column 2",0.112,0.11168644437481512,3,Exact
+C-2,"sd x lagged error, b, column 3",0.1,0.1003075573233217,3,Exact
+C-2,"sd x lagged error, b, column 4",0.139,0.13920990684199447,3,Exact
+C-2,"sd x lagged error, se, column 1",0.041,0.04063635595140089,3,Exact
+C-2,"sd x lagged error, se, column 2",0.039,0.038542463676884194,3,Exact
+C-2,"sd x lagged error, se, column 3",0.04,0.040392494180117804,3,Exact
+C-2,"sd x lagged error, se, column 4",0.045,0.04531058776121692,3,Exact
+C-2,"unemployment x lagged error, b, column 1",-0.031,-0.03065777344854549,3,Exact
+C-2,"unemployment x lagged error, b, column 2",-0.013,-0.012873290701250678,3,Exact
+C-2,"unemployment x lagged error, b, column 3",0.0,0.00019270944894918336,3,Exact
+C-2,"unemployment x lagged error, b, column 4",-0.045,-0.044626968460891474,3,Exact
+C-2,"unemployment x lagged error, se, column 1",0.018,0.017962540861168812,3,Exact
+C-2,"unemployment x lagged error, se, column 2",0.015,0.01521883216491852,3,Exact
+C-2,"unemployment x lagged error, se, column 3",0.025,0.02510122932659836,3,Exact
+C-2,"unemployment x lagged error, se, column 4",0.019,0.018523325200904477,3,Exact
+C-2,"inflation, b, column 1",-0.47,-0.4704377566602647,3,Exact
+C-2,"inflation, b, column 2",-0.445,-0.4448232432712549,3,Exact
+C-2,"inflation, b, column 3",-0.551,-0.5511336150754833,3,Exact
+C-2,"inflation, b, column 4",-0.416,-0.4156786809113888,3,Exact
+C-2,"inflation, b, column 5",0.189,0.1893447592466587,3,Exact
+C-2,"inflation, b, column 6",0.073,0.07347694894537346,3,Exact
+C-2,"inflation, b, column 7",0.087,0.08740578526800934,3,Exact
+C-2,"inflation, b, column 8",0.206,0.20608532863812978,3,Exact
+C-2,"inflation, se, column 1",0.062,0.06202287914160069,3,Exact
+C-2,"inflation, se, column 2",0.051,0.051028131989549926,3,Exact
+C-2,"inflation, se, column 3",0.056,0.05579085376804722,3,Exact
+C-2,"inflation, se, column 4",0.04,0.039698620038289424,3,Exact
+C-2,"inflation, se, column 5",0.066,0.06571315021469314,3,Exact
+C-2,"inflation, se, column 6",0.069,0.06863168613490252,3,Exact
+C-2,"inflation, se, column 7",0.043,0.04262926847457192,3,Exact
+C-2,"inflation, se, column 8",0.06,0.06015820633824823,3,Exact
+C-2,"sd of inflation, b, column 1",-0.102,-0.10195776173467536,3,Exact
+C-2,"sd of inflation, b, column 2",-0.295,-0.29509347387172874,3,Exact
+C-2,"sd of inflation, b, column 3",-0.021,-0.021458277651047606,3,Exact
+C-2,"sd of inflation, b, column 4",-0.332,-0.33219170049973584,3,Exact
+C-2,"sd of inflation, b, column 5",0.654,0.6540579446461088,3,Exact
+C-2,"sd of inflation, b, column 6",0.294,0.294201451680675,3,Exact
+C-2,"sd of inflation, b, column 7",0.527,0.5274052882257244,3,Exact
+C-2,"sd of inflation, b, column 8",0.377,0.37665003583980017,3,Exact
+C-2,"sd of inflation, se, column 1",0.168,0.16818898417915262,3,Exact
+C-2,"sd of inflation, se, column 2",0.11,0.11009141800240449,3,Exact
+C-2,"sd of inflation, se, column 3",0.168,0.16819039692482865,3,Exact
+C-2,"sd of inflation, se, column 4",0.156,0.15613183708976378,3,Exact
+C-2,"sd of inflation, se, column 5",0.269,0.2693709720176536,3,Exact
+C-2,"sd of inflation, se, column 6",0.236,0.23574500222318195,3,Exact
+C-2,"sd of inflation, se, column 7",0.146,0.14555684126609628,3,Exact
+C-2,"sd of inflation, se, column 8",0.2,0.199797960716815,3,Exact
+C-2,"unemployment, b, column 1",0.107,0.10732412927558133,3,Exact
+C-2,"unemployment, b, column 2",0.087,0.08721724856780035,3,Exact
+C-2,"unemployment, b, column 3",0.095,0.09492927766626531,3,Exact
+C-2,"unemployment, b, column 4",0.144,0.1439869738822665,3,Exact
+C-2,"unemployment, b, column 5",0.059,0.05894617078809668,3,Exact
+C-2,"unemployment, b, column 6",0.081,0.08146459102071778,3,Exact
+C-2,"unemployment, b, column 7",0.023,0.022548541890535203,3,Exact
+C-2,"unemployment, b, column 8",0.168,0.16810240319928252,3,Exact
+C-2,"unemployment, se, column 1",0.033,0.03277082122413228,3,Exact
+C-2,"unemployment, se, column 2",0.029,0.029220365674888994,3,Exact
+C-2,"unemployment, se, column 3",0.041,0.040813396139748825,3,Exact
+C-2,"unemployment, se, column 4",0.037,0.03652651684108947,3,Exact
+C-2,"unemployment, se, column 5",0.057,0.05735071621116419,3,Exact
+C-2,"unemployment, se, column 6",0.044,0.04387169629094725,3,Exact
+C-2,"unemployment, se, column 7",0.033,0.03316555192489425,3,Exact
+C-2,"unemployment, se, column 8",0.056,0.05636890122526782,3,Exact
+C-2,"constant, b, column 1",0.852,0.8523802735194572,3,Exact
+C-2,"constant, b, column 2",0.946,0.9463530260820701,3,Exact
+C-2,"constant, b, column 3",1.099,1.0987334635344745,3,Exact
+C-2,"constant, b, column 4",0.649,0.648658920833172,3,Exact
+C-2,"constant, b, column 5",-2.876,-2.8760545632957624,3,Exact
+C-2,"constant, b, column 6",-2.54,-2.5401331585145415,3,Exact
+C-2,"constant, b, column 7",-1.979,-1.978730040674237,3,Exact
+C-2,"constant, b, column 8",-3.064,-3.0639984254688573,3,Exact
+C-2,"constant, se, column 1",0.173,0.17272015836114626,3,Exact
+C-2,"constant, se, column 2",0.167,0.16668522730505997,3,Exact
+C-2,"constant, se, column 3",0.221,0.22107738390760903,3,Exact
+C-2,"constant, se, column 4",0.207,0.20716336455826004,3,Exact
+C-2,"constant, se, column 5",0.361,0.36104691309799286,3,Exact
+C-2,"constant, se, column 6",0.314,0.3144441862288309,3,Exact
+C-2,"constant, se, column 7",0.225,0.22480902921104906,3,Exact
+C-2,"constant, se, column 8",0.402,0.4020821452623535,3,Exact
+C-2,"adjusted R-squared, column 1",0.85,0.8514976998132159,2,Exact
+C-2,"adjusted R-squared, column 2",0.85,0.8536484983371737,2,Exact
+C-2,"adjusted R-squared, column 3",0.78,0.7795705271768403,2,Exact
+C-2,"adjusted R-squared, column 4",0.75,0.7519732661876751,2,Exact
+C-2,"adjusted R-squared, column 5",0.08,0.07785076361816579,2,Exact
+C-2,"adjusted R-squared, column 6",0.03,0.028588549968605603,2,Exact
+C-2,"adjusted R-squared, column 7",0.04,0.039918008939247906,2,Exact
+C-2,"adjusted R-squared, column 8",0.12,0.11664205044352094,2,Exact
+C-2,"observations, column 1",402.0,402.0,0,Exact
+C-2,"observations, column 2",429.0,429.0,0,Exact
+C-2,"observations, column 3",465.0,465.0,0,Exact
+C-2,"observations, column 4",465.0,465.0,0,Exact
+C-2,"observations, column 5",402.0,402.0,0,Exact
+C-2,"observations, column 6",429.0,429.0,0,Exact
+C-2,"observations, column 7",465.0,465.0,0,Exact
+C-2,"observations, column 8",465.0,465.0,0,Exact

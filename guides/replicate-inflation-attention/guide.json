@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-inflation-attention",
+  "title": "How to test a link between two slow series: inflation and attention",
+  "short": "Two slow series",
+  "facts": "Five steps, one small file, one short script",
+  "main_trap": "Two series that change slowly can look linked, even if they do not move together from month to month.",
+  "summary": "Rebuild one number of Bracha and Tang (2025) on your own computer, then test if the link holds once you allow for slow change. You need a download of 59 MB (megabytes) and about 40 lines of Python.",
+  "data_url": "https://doi.org/10.5281/zenodo.10652207",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

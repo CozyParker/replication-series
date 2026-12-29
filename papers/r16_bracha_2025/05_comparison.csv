@@ -1,0 +1,251 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,"share who cannot name the inflation rate, one more point of inflation",-0.958,0.265,477,-0.9578,0.2653,477,True,True,1.0,Exact,"Table 2, column 1",raw survey file and own code; judged at three decimals
+P1,"age, same rate",45.959,,,45.9589,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"age, others",49.15,,,49.1503,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"age, p",0.0,,,0.0,,,True,,,Exact,Table 1,judged at the printed digits
+P1,"age, se, same rate",0.107,,,0.1068,,,True,,0.998,Exact,Table 1,judged at the printed digits
+P1,"age, se, others",0.041,,,0.0406,,,True,,0.989,Exact,Table 1,judged at the printed digits
+P1,"household income, same rate",62600.062,,,62600.062,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"household income, others",57006.375,,,57006.3752,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"household income, p",0.0,,,0.0,,,True,,,Exact,Table 1,judged at the printed digits
+P1,"household income, se, same rate",405.21,,,405.2099,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"household income, se, others",141.291,,,141.2908,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"woman, same rate",0.523,,,0.523,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"woman, others",0.535,,,0.5352,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"woman, p",0.0,,,0.0002,,,True,,,Exact,Table 1,judged at the printed digits
+P1,"woman, se, same rate",0.003,,,0.0031,,,True,,1.024,Exact,Table 1,judged at the printed digits
+P1,"woman, se, others",0.001,,,0.0011,,,True,,1.146,Exact,Table 1,judged at the printed digits
+P1,"college, same rate",0.468,,,0.4682,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"college, others",0.407,,,0.4069,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"college, p",0.0,,,0.0,,,True,,,Exact,Table 1,judged at the printed digits
+P1,"college, se, same rate",0.003,,,0.0031,,,True,,1.025,Exact,Table 1,judged at the printed digits
+P1,"college, se, others",0.001,,,0.0011,,,True,,1.126,Exact,Table 1,judged at the printed digits
+P1,"error, same rate",1.049,,,1.0489,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"error, others",1.028,,,1.0283,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"error, p",0.508,,,0.5084,,,True,,1.001,Exact,Table 1,judged at the printed digits
+P1,"error, se, same rate",0.028,,,0.0279,,,True,,0.998,Exact,Table 1,judged at the printed digits
+P1,"error, se, others",0.014,,,0.0139,,,True,,0.99,Exact,Table 1,judged at the printed digits
+P1,"absolute error, same rate",2.357,,,2.3574,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"absolute error, others",3.503,,,3.5033,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"absolute error, p",0.0,,,0.0,,,True,,,Exact,Table 1,judged at the printed digits
+P1,"absolute error, se, same rate",0.024,,,0.0241,,,True,,1.006,Exact,Table 1,judged at the printed digits
+P1,"absolute error, se, others",0.011,,,0.0112,,,True,,1.017,Exact,Table 1,judged at the printed digits
+P1,"observations, same rate",31879.0,,,31879.0,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"observations, others",226326.0,,,226326.0,,,True,,1.0,Exact,Table 1,judged at the printed digits
+P1,"inflation, b, column 2",-1.231,,,-1.2312,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"inflation, b, column 3",-0.35,,,-0.3501,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"inflation, b, column 4",-0.224,,,-0.2243,,,True,,1.001,Exact,Table 2,judged at the printed digits
+P1,"inflation, se, column 2",0.286,,,0.2862,,,True,,1.001,Exact,Table 2,judged at the printed digits
+P1,"inflation, se, column 3",0.054,,,0.0538,,,True,,0.997,Exact,Table 2,judged at the printed digits
+P1,"inflation, se, column 4",0.062,,,0.0618,,,True,,0.997,Exact,Table 2,judged at the printed digits
+P1,"sd of inflation, b, column 1",1.075,,,1.0747,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"sd of inflation, b, column 2",1.053,,,1.0528,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"sd of inflation, b, column 3",0.228,,,0.2284,,,True,,1.002,Exact,Table 2,judged at the printed digits
+P1,"sd of inflation, b, column 4",0.291,,,0.2908,,,True,,0.999,Exact,Table 2,judged at the printed digits
+P1,"sd of inflation, se, column 1",0.769,,,0.7691,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"sd of inflation, se, column 2",0.976,,,0.9764,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"sd of inflation, se, column 3",0.332,,,0.3324,,,True,,1.001,Exact,Table 2,judged at the printed digits
+P1,"sd of inflation, se, column 4",0.204,,,0.2041,,,True,,1.001,Exact,Table 2,judged at the printed digits
+P1,"unemployment, b, column 1",-0.629,,,-0.6285,,,True,,0.999,Exact,Table 2,judged at the printed digits
+P1,"unemployment, b, column 2",-0.825,,,-0.8252,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"unemployment, b, column 3",0.06,,,0.0599,,,True,,0.998,Exact,Table 2,judged at the printed digits
+P1,"unemployment, b, column 4",-0.065,,,-0.0655,,,True,,1.007,Exact,Table 2,judged at the printed digits
+P1,"unemployment, se, column 1",0.329,,,0.3285,,,True,,0.999,Exact,Table 2,judged at the printed digits
+P1,"unemployment, se, column 2",0.365,,,0.3654,,,True,,1.001,Exact,Table 2,judged at the printed digits
+P1,"unemployment, se, column 3",0.046,,,0.0463,,,True,,1.006,Exact,Table 2,judged at the printed digits
+P1,"unemployment, se, column 4",0.023,,,0.0229,,,True,,0.995,Exact,Table 2,judged at the printed digits
+P1,"constant, b, column 1",16.502,,,16.5024,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"constant, b, column 2",17.326,,,17.3258,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"constant, b, column 3",1.54,,,1.5397,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"constant, b, column 4",1.437,,,1.4371,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"constant, se, column 1",2.028,,,2.0283,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"constant, se, column 2",1.981,,,1.9815,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"constant, se, column 3",0.521,,,0.5212,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"constant, se, column 4",0.185,,,0.1848,,,True,,0.999,Exact,Table 2,judged at the printed digits
+P1,"adjusted R-squared, column 1",0.08,,,0.0825,,,True,,1.031,Exact,Table 2,judged at the printed digits
+P1,"adjusted R-squared, column 2",0.03,,,0.0258,,,True,,0.861,Exact,Table 2,judged at the printed digits
+P1,"adjusted R-squared, column 3",0.42,,,0.4165,,,True,,0.992,Exact,Table 2,judged at the printed digits
+P1,"adjusted R-squared, column 4",0.32,,,0.3161,,,True,,0.988,Exact,Table 2,judged at the printed digits
+P1,"observations, column 2",28324.0,,,28324.0,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"observations, column 3",284.0,,,284.0,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"observations, column 4",5047.0,,,5047.0,,,True,,1.0,Exact,Table 2,judged at the printed digits
+P1,"lagged error, b, column 1",0.457,,,0.457,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,"lagged error, se, column 1",0.104,,,0.104,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,"inflation x lagged error, b, column 1",-0.029,,,-0.0288,,,True,,0.993,Exact,Table 3,judged at the printed digits
+P1,"inflation x lagged error, se, column 1",0.014,,,0.0139,,,True,,0.991,Exact,Table 3,judged at the printed digits
+P1,"sd x lagged error, b, column 1",0.123,,,0.1227,,,True,,0.998,Exact,Table 3,judged at the printed digits
+P1,"sd x lagged error, se, column 1",0.042,,,0.0419,,,True,,0.997,Exact,Table 3,judged at the printed digits
+P1,"unemployment x lagged error, b, column 1",-0.025,,,-0.0254,,,True,,1.014,Exact,Table 3,judged at the printed digits
+P1,"unemployment x lagged error, se, column 1",0.018,,,0.0183,,,True,,1.019,Exact,Table 3,judged at the printed digits
+P1,"inflation, b, column 1",-0.463,,,-0.4632,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,"inflation, b, column 2",0.134,,,0.1337,,,True,,0.998,Exact,Table 3,judged at the printed digits
+P1,"inflation, se, column 1",0.052,,,0.0518,,,True,,0.996,Exact,Table 3,judged at the printed digits
+P1,"inflation, se, column 2",0.057,,,0.0574,,,True,,1.007,Exact,Table 3,judged at the printed digits
+P1,"sd of inflation, b, column 1",-0.129,,,-0.1292,,,True,,1.002,Exact,Table 3,judged at the printed digits
+P1,"sd of inflation, b, column 2",0.524,,,0.5244,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,"sd of inflation, se, column 1",0.156,,,0.156,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,"sd of inflation, se, column 2",0.231,,,0.2313,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,"unemployment, b, column 1",0.093,,,0.0927,,,True,,0.997,Exact,Table 3,judged at the printed digits
+P1,"unemployment, b, column 2",0.077,,,0.0765,,,True,,0.994,Exact,Table 3,judged at the printed digits
+P1,"unemployment, se, column 1",0.032,,,0.032,,,True,,0.999,Exact,Table 3,judged at the printed digits
+P1,"unemployment, se, column 2",0.047,,,0.0474,,,True,,1.008,Exact,Table 3,judged at the printed digits
+P1,"constant, b, column 1",0.922,,,0.9218,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,"constant, b, column 2",-2.758,,,-2.7585,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,"constant, se, column 1",0.171,,,0.1708,,,True,,0.999,Exact,Table 3,judged at the printed digits
+P1,"constant, se, column 2",0.327,,,0.3267,,,True,,0.999,Exact,Table 3,judged at the printed digits
+P1,"adjusted R-squared, column 1",0.85,,,0.8533,,,True,,1.004,Exact,Table 3,judged at the printed digits
+P1,"adjusted R-squared, column 2",0.07,,,0.0659,,,True,,0.942,Exact,Table 3,judged at the printed digits
+P1,"observations, column 1",465.0,,,465.0,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,"observations, column 2",465.0,,,465.0,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,"inflation, b, column 1",-0.998,,,-0.9981,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"inflation, b, column 2",-0.822,,,-0.8221,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"inflation, b, column 3",-0.828,,,-0.8279,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"inflation, b, column 4",-0.828,,,-0.8282,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"inflation, se, column 1",0.29,,,0.2903,,,True,,1.001,Exact,Table C.1,judged at the printed digits
+P1,"inflation, se, column 2",0.379,,,0.3789,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"inflation, se, column 3",0.326,,,0.3256,,,True,,0.999,Exact,Table C.1,judged at the printed digits
+P1,"inflation, se, column 4",0.349,,,0.349,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"sd of inflation, b, column 1",1.073,,,1.0728,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"sd of inflation, b, column 2",1.054,,,1.0535,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"sd of inflation, b, column 3",2.784,,,2.7839,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"sd of inflation, b, column 4",0.06,,,0.0596,,,True,,0.993,Exact,Table C.1,judged at the printed digits
+P1,"sd of inflation, se, column 1",0.792,,,0.7917,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"sd of inflation, se, column 2",0.979,,,0.9787,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"sd of inflation, se, column 3",0.898,,,0.8977,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"sd of inflation, se, column 4",0.996,,,0.9964,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"unemployment, b, column 1",-0.761,,,-0.7607,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"unemployment, b, column 2",-0.639,,,-0.6395,,,True,,1.001,Exact,Table C.1,judged at the printed digits
+P1,"unemployment, b, column 3",-0.924,,,-0.924,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"unemployment, b, column 4",-0.352,,,-0.3524,,,True,,1.001,Exact,Table C.1,judged at the printed digits
+P1,"unemployment, se, column 1",0.343,,,0.3428,,,True,,0.999,Exact,Table C.1,judged at the printed digits
+P1,"unemployment, se, column 2",0.352,,,0.3518,,,True,,0.999,Exact,Table C.1,judged at the printed digits
+P1,"unemployment, se, column 3",0.368,,,0.368,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"unemployment, se, column 4",0.338,,,0.3379,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"constant, b, column 1",17.249,,,17.249,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"constant, b, column 2",16.18,,,16.1805,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"constant, b, column 3",17.375,,,17.3753,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"constant, b, column 4",14.698,,,14.6981,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"constant, se, column 1",2.113,,,2.1131,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"constant, se, column 2",2.308,,,2.3076,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"constant, se, column 3",2.362,,,2.3619,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"constant, se, column 4",2.128,,,2.1279,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"adjusted R-squared, column 1",0.11,,,0.1074,,,True,,0.976,Exact,Table C.1,judged at the printed digits
+P1,"adjusted R-squared, column 2",0.05,,,0.0532,,,True,,1.064,Exact,Table C.1,judged at the printed digits
+P1,"adjusted R-squared, column 3",0.05,,,0.0538,,,True,,1.075,Exact,Table C.1,judged at the printed digits
+P1,"adjusted R-squared, column 4",0.03,,,0.0259,,,True,,0.864,Exact,Table C.1,judged at the printed digits
+P1,"observations, column 1",411.0,,,411.0,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"observations, column 2",432.0,,,432.0,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"observations, column 3",477.0,,,477.0,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"observations, column 4",477.0,,,477.0,,,True,,1.0,Exact,Table C.1,judged at the printed digits
+P1,"lagged error, b, column 1",0.509,,,0.5089,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"lagged error, b, column 2",0.417,,,0.4166,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"lagged error, b, column 3",0.192,,,0.1925,,,True,,1.002,Exact,Table C.2,judged at the printed digits
+P1,"lagged error, b, column 4",0.633,,,0.6334,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"lagged error, se, column 1",0.114,,,0.1144,,,True,,1.004,Exact,Table C.2,judged at the printed digits
+P1,"lagged error, se, column 2",0.098,,,0.098,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"lagged error, se, column 3",0.163,,,0.1627,,,True,,0.998,Exact,Table C.2,judged at the printed digits
+P1,"lagged error, se, column 4",0.113,,,0.1133,,,True,,1.003,Exact,Table C.2,judged at the printed digits
+P1,"inflation x lagged error, b, column 1",-0.032,,,-0.0316,,,True,,0.987,Exact,Table C.2,judged at the printed digits
+P1,"inflation x lagged error, b, column 2",-0.031,,,-0.0312,,,True,,1.005,Exact,Table C.2,judged at the printed digits
+P1,"inflation x lagged error, b, column 3",-0.031,,,-0.0308,,,True,,0.995,Exact,Table C.2,judged at the printed digits
+P1,"inflation x lagged error, b, column 4",-0.052,,,-0.0523,,,True,,1.006,Exact,Table C.2,judged at the printed digits
+P1,"inflation x lagged error, se, column 1",0.015,,,0.0151,,,True,,1.005,Exact,Table C.2,judged at the printed digits
+P1,"inflation x lagged error, se, column 2",0.015,,,0.0151,,,True,,1.005,Exact,Table C.2,judged at the printed digits
+P1,"inflation x lagged error, se, column 3",0.018,,,0.0181,,,True,,1.003,Exact,Table C.2,judged at the printed digits
+P1,"inflation x lagged error, se, column 4",0.013,,,0.0125,,,True,,0.965,Exact,Table C.2,judged at the printed digits
+P1,"sd x lagged error, b, column 1",0.105,,,0.1045,,,True,,0.995,Exact,Table C.2,judged at the printed digits
+P1,"sd x lagged error, b, column 2",0.112,,,0.1117,,,True,,0.997,Exact,Table C.2,judged at the printed digits
+P1,"sd x lagged error, b, column 3",0.1,,,0.1003,,,True,,1.003,Exact,Table C.2,judged at the printed digits
+P1,"sd x lagged error, b, column 4",0.139,,,0.1392,,,True,,1.002,Exact,Table C.2,judged at the printed digits
+P1,"sd x lagged error, se, column 1",0.041,,,0.0406,,,True,,0.991,Exact,Table C.2,judged at the printed digits
+P1,"sd x lagged error, se, column 2",0.039,,,0.0385,,,True,,0.988,Exact,Table C.2,judged at the printed digits
+P1,"sd x lagged error, se, column 3",0.04,,,0.0404,,,True,,1.01,Exact,Table C.2,judged at the printed digits
+P1,"sd x lagged error, se, column 4",0.045,,,0.0453,,,True,,1.007,Exact,Table C.2,judged at the printed digits
+P1,"unemployment x lagged error, b, column 1",-0.031,,,-0.0307,,,True,,0.989,Exact,Table C.2,judged at the printed digits
+P1,"unemployment x lagged error, b, column 2",-0.013,,,-0.0129,,,True,,0.99,Exact,Table C.2,judged at the printed digits
+P1,"unemployment x lagged error, b, column 3",0.0,,,0.0002,,,True,,,Exact,Table C.2,judged at the printed digits
+P1,"unemployment x lagged error, b, column 4",-0.045,,,-0.0446,,,True,,0.992,Exact,Table C.2,judged at the printed digits
+P1,"unemployment x lagged error, se, column 1",0.018,,,0.018,,,True,,0.998,Exact,Table C.2,judged at the printed digits
+P1,"unemployment x lagged error, se, column 2",0.015,,,0.0152,,,True,,1.015,Exact,Table C.2,judged at the printed digits
+P1,"unemployment x lagged error, se, column 3",0.025,,,0.0251,,,True,,1.004,Exact,Table C.2,judged at the printed digits
+P1,"unemployment x lagged error, se, column 4",0.019,,,0.0185,,,True,,0.975,Exact,Table C.2,judged at the printed digits
+P1,"inflation, b, column 1",-0.47,,,-0.4704,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"inflation, b, column 2",-0.445,,,-0.4448,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"inflation, b, column 3",-0.551,,,-0.5511,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"inflation, b, column 4",-0.416,,,-0.4157,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"inflation, b, column 5",0.189,,,0.1893,,,True,,1.002,Exact,Table C.2,judged at the printed digits
+P1,"inflation, b, column 6",0.073,,,0.0735,,,True,,1.007,Exact,Table C.2,judged at the printed digits
+P1,"inflation, b, column 7",0.087,,,0.0874,,,True,,1.005,Exact,Table C.2,judged at the printed digits
+P1,"inflation, b, column 8",0.206,,,0.2061,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"inflation, se, column 1",0.062,,,0.062,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"inflation, se, column 2",0.051,,,0.051,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"inflation, se, column 3",0.056,,,0.0558,,,True,,0.996,Exact,Table C.2,judged at the printed digits
+P1,"inflation, se, column 4",0.04,,,0.0397,,,True,,0.992,Exact,Table C.2,judged at the printed digits
+P1,"inflation, se, column 5",0.066,,,0.0657,,,True,,0.996,Exact,Table C.2,judged at the printed digits
+P1,"inflation, se, column 6",0.069,,,0.0686,,,True,,0.995,Exact,Table C.2,judged at the printed digits
+P1,"inflation, se, column 7",0.043,,,0.0426,,,True,,0.991,Exact,Table C.2,judged at the printed digits
+P1,"inflation, se, column 8",0.06,,,0.0602,,,True,,1.003,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, b, column 1",-0.102,,,-0.102,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, b, column 2",-0.295,,,-0.2951,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, b, column 3",-0.021,,,-0.0215,,,True,,1.022,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, b, column 4",-0.332,,,-0.3322,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, b, column 5",0.654,,,0.6541,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, b, column 6",0.294,,,0.2942,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, b, column 7",0.527,,,0.5274,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, b, column 8",0.377,,,0.3767,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, se, column 1",0.168,,,0.1682,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, se, column 2",0.11,,,0.1101,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, se, column 3",0.168,,,0.1682,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, se, column 4",0.156,,,0.1561,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, se, column 5",0.269,,,0.2694,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, se, column 6",0.236,,,0.2357,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, se, column 7",0.146,,,0.1456,,,True,,0.997,Exact,Table C.2,judged at the printed digits
+P1,"sd of inflation, se, column 8",0.2,,,0.1998,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, b, column 1",0.107,,,0.1073,,,True,,1.003,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, b, column 2",0.087,,,0.0872,,,True,,1.002,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, b, column 3",0.095,,,0.0949,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, b, column 4",0.144,,,0.144,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, b, column 5",0.059,,,0.0589,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, b, column 6",0.081,,,0.0815,,,True,,1.006,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, b, column 7",0.023,,,0.0225,,,True,,0.98,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, b, column 8",0.168,,,0.1681,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, se, column 1",0.033,,,0.0328,,,True,,0.993,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, se, column 2",0.029,,,0.0292,,,True,,1.008,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, se, column 3",0.041,,,0.0408,,,True,,0.995,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, se, column 4",0.037,,,0.0365,,,True,,0.987,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, se, column 5",0.057,,,0.0574,,,True,,1.006,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, se, column 6",0.044,,,0.0439,,,True,,0.997,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, se, column 7",0.033,,,0.0332,,,True,,1.005,Exact,Table C.2,judged at the printed digits
+P1,"unemployment, se, column 8",0.056,,,0.0564,,,True,,1.007,Exact,Table C.2,judged at the printed digits
+P1,"constant, b, column 1",0.852,,,0.8524,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, b, column 2",0.946,,,0.9464,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, b, column 3",1.099,,,1.0987,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, b, column 4",0.649,,,0.6487,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"constant, b, column 5",-2.876,,,-2.8761,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, b, column 6",-2.54,,,-2.5401,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, b, column 7",-1.979,,,-1.9787,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, b, column 8",-3.064,,,-3.064,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, se, column 1",0.173,,,0.1727,,,True,,0.998,Exact,Table C.2,judged at the printed digits
+P1,"constant, se, column 2",0.167,,,0.1667,,,True,,0.998,Exact,Table C.2,judged at the printed digits
+P1,"constant, se, column 3",0.221,,,0.2211,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, se, column 4",0.207,,,0.2072,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"constant, se, column 5",0.361,,,0.361,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"constant, se, column 6",0.314,,,0.3144,,,True,,1.001,Exact,Table C.2,judged at the printed digits
+P1,"constant, se, column 7",0.225,,,0.2248,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"constant, se, column 8",0.402,,,0.4021,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"adjusted R-squared, column 1",0.85,,,0.8515,,,True,,1.002,Exact,Table C.2,judged at the printed digits
+P1,"adjusted R-squared, column 2",0.85,,,0.8536,,,True,,1.004,Exact,Table C.2,judged at the printed digits
+P1,"adjusted R-squared, column 3",0.78,,,0.7796,,,True,,0.999,Exact,Table C.2,judged at the printed digits
+P1,"adjusted R-squared, column 4",0.75,,,0.752,,,True,,1.003,Exact,Table C.2,judged at the printed digits
+P1,"adjusted R-squared, column 5",0.08,,,0.0779,,,True,,0.973,Exact,Table C.2,judged at the printed digits
+P1,"adjusted R-squared, column 6",0.03,,,0.0286,,,True,,0.953,Exact,Table C.2,judged at the printed digits
+P1,"adjusted R-squared, column 7",0.04,,,0.0399,,,True,,0.998,Exact,Table C.2,judged at the printed digits
+P1,"adjusted R-squared, column 8",0.12,,,0.1166,,,True,,0.972,Exact,Table C.2,judged at the printed digits
+P1,"observations, column 1",402.0,,,402.0,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"observations, column 2",429.0,,,429.0,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"observations, column 3",465.0,,,465.0,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"observations, column 4",465.0,,,465.0,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"observations, column 5",402.0,,,402.0,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"observations, column 6",429.0,,,429.0,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"observations, column 7",465.0,,,465.0,,,True,,1.0,Exact,Table C.2,judged at the printed digits
+P1,"observations, column 8",465.0,,,465.0,,,True,,1.0,Exact,Table C.2,judged at the printed digits

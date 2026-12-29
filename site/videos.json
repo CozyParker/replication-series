@@ -1,5 +1,29 @@
 [
   {
+    "slug": "know-the-inflation-rate",
+    "short": "Prices up. By how much?",
+    "youtube": "",
+    "title": "Do people know the inflation rate when it is high? A study, checked",
+    "published_date": "2026-12-30",
+    "seconds": 82,
+    "image": "video-know-the-inflation-rate.webp",
+    "text": "We rebuilt a 2025 result on who can name the inflation rate, then tested what the link rests on.",
+    "paper": "attention-to-inflation",
+    "transcript": "How fast are prices rising right now? Could you name the number? And when inflation is high, do more people know it? Each month, a survey in the United States asks how prices will change. Some people say: at the same rate as now. But they cannot name that rate. A study from 2025 compares this share with inflation, over 477 months. One more point of inflation goes with about one point fewer who cannot name the rate. We rebuilt it. All 252 numbers we checked match. Then we looked at the years. In the nineteen eighties, inflation was high, and few could not name the rate. Later it was low, and more could not. Take out this slow change, and in the American data we see no clear link. But that is a strict test, because inflation itself fell slowly. In the euro area, the link holds better, in tests that we added later. Who can name the rate? We compared people in the same month. Those who had lived through more inflation could name it more often. But this result is fragile. In our harder tests, added later, it is not clear. None of this shows that the paper is wrong. The authors do not claim a cause. And the data end in November 2021, just as prices took off. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "two-slow-lines",
+    "short": "Two lines. Linked?",
+    "youtube": "",
+    "title": "Two slow lines: are they linked? How to test it in five steps",
+    "published_date": "2026-12-30",
+    "seconds": 75,
+    "image": "video-two-slow-lines.webp",
+    "text": "Match a published number, then test if the link holds once slow change is taken out.",
+    "guide": "replicate-inflation-attention",
+    "transcript": "One line falls for twenty years. Another one rises. Are they linked? Five short steps, with the authors' own file. Step one. Get the paper and the data. Each month, how many people cannot name the inflation rate? The study finds fewer of them when inflation is high. Step two. Match the number. The paper says minus zero point nine six. We get the same. Step three. Look at both lines. From the nineteen eighties to the two thousands, inflation fell, and the share rose. One slow change like this can make the whole link. Step four. Take out the slow change. With a straight trend, the link is half as large, and not clear. With a curve, or in changes over twelve months, nothing is left. Step five. Move one line along the other, so that the months no longer fit. In twelve percent of these shifts, the link looks as strong. In a clear result, this should be rare. This does not show that the paper is wrong. Inflation fell slowly too, so a trend can take away a real effect. The authors do not claim a cause. And in the euro area, the link holds better. But when two lines move slowly, test the link this way. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "first-job-from-home",
     "short": "First from home. And then?",
     "youtube": "",

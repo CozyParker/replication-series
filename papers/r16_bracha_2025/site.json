@@ -1,0 +1,117 @@
+{
+  "published": false,
+  "slug": "attention-to-inflation",
+  "short_cite": "Bracha and Tang (2025)",
+  "paper_title": "Inflation Levels and (In)Attention",
+  "journal": "Review of Economic Studies 92(3), 1564-1594",
+  "paper_url": "https://doi.org/10.1093/restud/rdae063",
+  "theme": "Monetary policy",
+  "unit": "months",
+  "question": "Do more people know the inflation rate when it is high?",
+  "main_limit": "In the American data, the link rests on one slow change since the 1980s. With a trend over time, in 12-month changes, before 1993 alone or from 2002, we see no clear link. This is a strict test, the authors do not claim a cause, and in the euro area the link holds better.",
+  "guide": "replicate-inflation-attention",
+  "one": "Among people in the United States who say that prices will rise at the same rate as now, some cannot name that rate. One more point of inflation goes with about one point fewer of them. All 252 numbers we checked match. But the link rests on one slow change since the 1980s. In the euro area it holds better.",
+  "landing": {
+    "big": "252 of 252",
+    "text": "A study finds that more people can name the inflation rate when it is high. All 252 numbers we checked match. In the American data the link rests on one slow change over 40 years. In the euro area it holds better."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "When prices rise faster, do people start to watch them?",
+      "A survey asks people in the United States each month how prices will change. Some say “at the same rate as now”, but cannot name the rate.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "−0.96",
+      "points: change in the share who cannot name the rate, for one more point of inflation.",
+      "477 months, from March 1982 to November 2021. The authors do not claim a cause.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "−0.96",
+      "Our own code gives the same number from the raw survey file.",
+      "All 252 numbers we checked match, for the United States and the euro area.",
+      "gn"
+    ],
+    [
+      "A closer look",
+      "0.0",
+      "is what is left in the American data once we allow for a slow, curved change over time.",
+      "With a straight trend about half is left (−0.44), and it is not clear. Both are strict tests, because inflation itself fell slowly. In the euro area −0.14 is left with the curve, and it is clear. We added that test later.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "In the 1980s inflation was high, and few could not name the rate. Later it was low, and more could not.",
+      "The American data mainly show a difference between two times. The authors describe this difference too.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "In the American data, the link rests on a slow change",
+    "subtitle": "Change in the share who cannot name the inflation rate, in points, for one more point of inflation.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "inflation",
+    "se_column": "se",
+    "axis": [
+      -1.7,
+      1.4
+    ],
+    "ticks": [
+      -1,
+      0,
+      1
+    ],
+    "headline_check": "Headline",
+    "headline_label": "United States, as in the paper",
+    "rows": [
+      {
+        "check": "Trend",
+        "label": "With a straight trend over time"
+      },
+      {
+        "check": "Curve",
+        "label": "With a curved trend"
+      },
+      {
+        "check": "Changes",
+        "label": "Changes over 12 months"
+      },
+      {
+        "check": "Before 1993",
+        "label": "March 1982 to 1992 only"
+      },
+      {
+        "check": "From 2002",
+        "label": "2002 to 2021 only"
+      },
+      {
+        "check": "Euro area",
+        "label": "Euro area, as in the paper"
+      },
+      {
+        "check": "Euro area, curve",
+        "label": "Euro area, with a curved trend (added later)"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. The share is among people who say that prices will rise at the same rate as now. The euro area uses another survey question, and its share is much smaller.",
+    "source": "Data: Bracha and Tang (2024), Zenodo 10652207, CC BY 4.0 (Creative Commons Attribution). Surveys of Consumers, University of Michigan."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "Each month a survey in the United States asks how prices will change. Some people say “at the same rate as now”, but cannot name that rate. A 2025 study finds that there are fewer of them when inflation is high.",
+    "We rebuilt this from the raw survey file, and all 252 numbers we checked match. Then we allowed for slow change over time. In the American data the link is then smaller and not clear with a straight trend, and gone with a curved one. This is a strict test, because inflation itself fell slowly. In the euro area the link holds better.",
+    "We also asked who can name the rate. In the same month, people who had lived through more inflation could name it more often. By our plan this supports a known theory. But the result is fragile: it does not survive our harder tests, which we added later."
+  ],
+  "visuals": {
+    "art": "prices"
+  }
+}

@@ -1,0 +1,9 @@
+check,variable,coef,se,p,N
+Headline,inflation,-0.9578,0.2653,0.0003,477
+Trend,inflation,-0.4414,0.2945,0.1346,477
+Curve,inflation,0.0066,0.2983,0.9823,477
+Changes,inflation,0.1656,0.222,0.4561,465
+From 2002,inflation,0.4321,0.3685,0.2422,239
+Before 1993,inflation,-0.2864,0.2114,0.1779,130
+Euro area,inflation,-0.3501,0.0538,0.0,284
+"Euro area, curve",inflation,-0.1373,0.0459,0.0031,284
