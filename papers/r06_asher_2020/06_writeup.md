@@ -45,7 +45,7 @@ They classify hired farm workers differently. Below the line, the shares of work
 | Hired farm work | 5% | 41% |
 | Manual labour, labelled as not farming | 45% | not a Census category |
 
-The cultivator shares agree. Census cultivators include tenants, so this is not only people who own their land. Hired farm work nearly disappears in the SECC file. The likely reason is that many people recorded only as "labourer" there work on farms. This is our inference. We have not asked the authors, who note that the SECC does not report manual labour in more detail (footnote 16). The occupation code for hired farm work is empty in 62% of the villages below the line, and in 98% of those in Odisha, which supports this reading. The two sources also differ on who counts as a worker, mainly for women. The Census covers all ages, against about 21 to 60 in the paper, and was taken about a year earlier. Among men only, the hired shares are 5% and 36%.
+The cultivator shares agree. Census cultivators include tenants, so this is not only people who own their land. Hired farm work nearly disappears in the SECC file. The likely reason is that many people recorded only as "labourer" there work on farms. This is our inference. We have not asked the authors, who note that the SECC does not report manual labour in more detail (footnote 16). They point to a national survey of 2011-12, in which construction is the most common sector for manual work outside farming, at about 60%. That describes work already classed as outside farming, so it does not settle our question. The occupation code for hired farm work is empty in 62% of the villages below the line, and in 98% of those in Odisha, which supports this reading. The two sources also differ on who counts as a worker, mainly for women. The Census covers all ages, against about 21 to 60 in the paper, and was taken about a year earlier. Among men only, the hired shares are 5% and 36%.
 
 If the inference is right, part of the paper's 9-point fall could be a move from cultivation to paid work that may still be on a farm. The Census does not show that move either: its estimates for cultivators (+5.0 points) and hired farm work (-6.2 points) have the opposite signs, and neither is significant. The question stays open.
 
@@ -54,7 +54,7 @@ If the inference is right, part of the paper's 9-point fall could be a move from
 - **States.** Without Odisha the effect is -4.7 points (p = 0.26). Without Madhya Pradesh it is -6.7 (p = 0.19). Without Rajasthan it is -20.3 (p = 0.01).
 - **Distance from the line.** With villages within 60 people instead of 84, it is -7.7 points (p = 0.11). A curved fit gives -5.7 (p = 0.32).
 - **Baseline roads.** 4,525 of the 11,432 villages have a paved road in 2001 in one of the file's two records. With only villages that have none in either, it is -7.2 points (p = 0.07).
-- **Planned checks.** The planned bandwidths above 84 people were not run, because the authors' full file was too large to transfer. The others found no problem:
+- **Planned checks.** The planned bandwidths above 84 people were not run, because the authors' full file was too large to transfer. These three found no problem:
   - Density: no jump in the number of villages at the line, within 84 people (-0.018, standard error 0.041, p = 0.66). A separate audit ran this one.
   - Balance: none of 11 checks on village features in 2001 is significant (lowest p = 0.14).
   - Anderson-Rubin interval, which allows for a weak link between the line and the roads: -17.5 to -1.0 points.
