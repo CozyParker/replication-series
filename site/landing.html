@@ -54,6 +54,10 @@ input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff
 .vids img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:var(--navy)}
 .vids b{display:block;margin-top:10px;line-height:1.25}.vids small{color:var(--mut)}
 
+.turn{display:flex;align-items:center;gap:12px}.turn h2{flex:1}.turn button{display:none;width:52px;height:52px;padding:0;border:0;border-radius:50%;background:var(--blue);color:#fff;cursor:pointer}.turn button:hover{background:var(--navy)}.turn button:disabled{background:#dbe3eb;color:#7b8896;cursor:default}
+.turn svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:700px),(hover:hover){.turn button{display:grid;place-items:center;flex:none}}
+
 /* check */
 .check{background:var(--night);color:#fff}.check dl{margin-top:22px;display:grid;gap:26px}
 .check dt{font-size:24px;font-weight:750;line-height:1.15;letter-spacing:-.02em}.check dd{margin-top:6px;color:var(--pale)}.check dd a{color:#fff;display:table;padding:8px 0}
@@ -105,7 +109,7 @@ footer{background:var(--ink);color:#c4d0dc;padding-block:26px 34px!important}foo
 <a href="{{url:development-banks-project-size}}"><span class="art">{{art-bridge}}</span><div><strong>24% larger</strong><h3>Are projects backed by development banks larger?</h3><p>Yes in our data, and in the paper. Without Brazil, the gap is no longer statistically significant.</p><u>Read the study</u></div></a>
 </div></section>
 <section class="band figs"><div class="in"><div><h2>India's economy in five figures</h2><p style="margin-top:12px">Each one comes from the official release, with its date and source.</p></div><ul>{{figs}}</ul></div></section>
-<section class="band"><h2>One idea, under two minutes</h2><div class="vids" id="vids" tabindex="0" role="group" aria-label="Videos">{{vids}}</div></section>
+<section class="band"><div class="turn"><h2>One idea, under two minutes</h2><button type="button" id="back" aria-label="Previous videos" aria-controls="vids"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><button type="button" id="on" aria-label="More videos" aria-controls="vids"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div><div class="vids" id="vids" tabindex="0" role="group" aria-label="Videos">{{vids}}</div></section>
 </main>
 <section class="band check" id="check"><h2>Do not take our word for it</h2><dl>
 <div><dt>Run it yourself</dt><dd>The data is public and the code is open. <a href="{{repo}}" target="_blank" rel="noopener">Get the code</a></dd></div>
@@ -144,6 +148,11 @@ const sc=$('scene'),hit=e=>{const b=sc.getBoundingClientRect(),c=Math.max(0,Math
 sc.addEventListener('pointerdown',hit);sc.addEventListener('pointermove',e=>{if(e.pointerType!=='touch'||e.buttons)hit(e)});
 show(1);
 
+// The arrows move the video row by as many whole videos as fit. On a phone the row is swiped.
+const row=$('vids'),ends=()=>{$('back').disabled=row.scrollLeft<4;$('on').disabled=row.scrollLeft>row.scrollWidth-row.clientWidth-4};
+const turn=way=>{const w=row.children[1].offsetLeft-row.children[0].offsetLeft;row.scrollBy({left:way*w*Math.max(1,Math.floor(row.clientWidth/w)),behavior:calm?'auto':'smooth'})};
+$('back').addEventListener('click',()=>turn(-1));$('on').addEventListener('click',()=>turn(1));
+row.addEventListener('scroll',ends,{passive:true});addEventListener('resize',ends);ends();
 [...root.querySelectorAll('.next')].forEach((li,i,a)=>{const n=new Date(),d=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;li.hidden=li.dataset.until<d||a.slice(0,i).some(q=>q.dataset.until>=d)});
 }
 </script>
