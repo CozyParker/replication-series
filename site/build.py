@@ -121,7 +121,8 @@ def load_posts():
             sys.exit(f"{f.name}: the text must open with 'Name: value period.' and end with a Source line")
         m["value"] = (lead[2] + " " if lead[2] else "") + lead[3] + (lead[4] or "")
         m["when"] = lead[5]
-        m["paras"], (m["source"], m["disclaimer"]) = paras[:-1], paras[-1].split("\n")
+        # Lines between the source and the disclaimer point LinkedIn readers to this site; not shown here.
+        m["paras"], (m["source"], *_, m["disclaimer"]) = paras[:-1], paras[-1].split("\n")
         m["info"], m["rows"], m["key"] = known[m["indicator_id"]], rows_of(f.with_suffix(".csv")), f.stem.replace("_", "-")
         posts.append(m)
     return sorted(posts, key=lambda m: (m["release_date"], m["key"]), reverse=True), list(known.values())
