@@ -1,0 +1,11 @@
+<svg class="scene" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of a paved road running past fields to a village"><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a9cdf5"/><stop offset=".8" stop-color="#eef6ff"/></linearGradient><linearGradient id="fld" x2="0" y2="1"><stop stop-color="#7fd3a8"/><stop offset="1" stop-color="#1a9e5c"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h1200v500H0z"/><circle cx="930" cy="110" r="86" fill="#fff" opacity=".35"/><circle cx="930" cy="110" r="52" fill="#fff"/>
+<path fill="#fff" opacity=".8" d="M200 96c6-22 40-26 52-8 14-14 44-8 46 12 24-4 40 20 22 32H186c-22-8-14-36 14-36z"/>
+<path fill="#9fc3ee" d="M0 260c140-60 260-60 400-14 150 40 260-30 400-20 150 10 260 60 400 20v254H0z"/>
+<path fill="url(#fld)" d="M0 300c200-34 420-26 620-10 200 14 400 6 580-14v224H0z"/>
+<g stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".45" fill="none"><path d="M30 350q200-22 400-14M20 390q190-22 370-12M20 432q170-20 330-12M20 474q140-16 280-10M860 352q160-4 310-18M900 392q140-2 270-16M950 434q110-2 220-14M1000 474q90 0 170-10"/></g>
+<path fill="#33475c" d="M640 290h26c40 50 130 130 250 210H380c140-70 240-150 260-210z"/><path stroke="#fff" stroke-width="7" stroke-dasharray="34 26" fill="none" d="M653 300c-2 60-6 120-10 200"/>
+<g><path fill="#fff" d="M700 236h70v50h-70zM790 246h58v42h-58zM560 246h54v42h-54z"/><path fill="#123f7d" d="M690 238l45-38 45 38zM782 248l37-32 37 32zM552 248l35-30 35 30z"/><path fill="#1d5fb3" d="M726 258h18v28h-18zM812 264h14v24h-14zM580 264h14v24h-14z"/></g>
+<g fill="#0f7043"><circle cx="500" cy="250" r="26"/><circle cx="880" cy="256" r="22"/></g><g fill="#0b4a2d"><path d="M496 268h8v26h-8zM877 272h6v20h-6z"/></g>
+<g fill="#fff"><circle cx="560" cy="386" r="9"/><path d="M550 398q10-6 20 0l3 24h-6l-2 26h-10l-2-26h-6z"/><circle cx="700" cy="366" r="8"/><path d="M691 377q9-5 18 0l3 21h-6l-2 23h-8l-2-23h-6z"/></g></svg>

@@ -1,0 +1,105 @@
+{
+  "published": true,
+  "slug": "rural-roads-farm-work",
+  "short_cite": "Asher and Novosad (2020)",
+  "paper_title": "Rural Roads and Local Economic Development",
+  "journal": "American Economic Review 110(3), 797-823",
+  "paper_url": "https://doi.org/10.1257/aer.20180268",
+  "theme": "Development economics",
+  "unit": "villages",
+  "question": "Do new village roads move workers out of farming?",
+  "main_limit": "The 2011 Population Census does not confirm the fall on the same villages: 1.2 points, with a range from a fall of 7.3 to a rise of 4.9. The gap between the two sources is not significant (p = 0.09).",
+  "one": "The published fall of 9.2 points replicates exactly. A second official count of the same villages does not confirm it.",
+  "cards": [
+    [
+      "The question",
+      "",
+      "India built paved roads to villages that had none. Did workers there leave farming?",
+      "",
+      ""
+    ],
+    [
+      "What the paper found",
+      "9 in 100",
+      "After a new road, 9 in every 100 workers leave farm work.",
+      "The published estimate is a fall of 9.2 percentage points.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "9 in 100",
+      "Our own code gives the same number from the authors' data.",
+      "11,432 villages in six states, the same as the paper.",
+      "gn"
+    ],
+    [
+      "Where it breaks",
+      "1 in 100",
+      "The 2011 Population Census shows a much smaller fall on the same villages, and it could be zero.",
+      "95% range: from a fall of 7 to a rise of 5.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "The two sources count very different numbers of hired farm workers. The result is neither confirmed nor ruled out by the second count.",
+      "",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "The study's fall in farm work, and what the Census shows",
+    "subtitle": "Effect of a new road on the share of workers in farm work. -0.1 means 10 fewer in every 100 workers.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "road",
+    "se_column": "se",
+    "axis": [
+      -0.25,
+      0.15
+    ],
+    "ticks": [
+      -0.2,
+      -0.1,
+      0,
+      0.1
+    ],
+    "headline_check": "Headline",
+    "headline_label": "Our code, authors' data",
+    "rows": [
+      {
+        "check": "Census, all workers",
+        "label": "Census 2011, all workers"
+      },
+      {
+        "check": "Census, main workers",
+        "label": "Census 2011, main workers only"
+      },
+      {
+        "check": "Clustered by district",
+        "label": "Authors' data, allowing for links within districts"
+      },
+      {
+        "check": "Without Odisha",
+        "label": "Authors' data, without Odisha"
+      },
+      {
+        "check": "Within 60 people",
+        "label": "Authors' data, villages within 60 people of the line"
+      }
+    ],
+    "note": "Dots are estimates; lines are 95% confidence intervals. A line that crosses zero means not significant at the 5% level.",
+    "source": "Data: Asher and Novosad (2020), openICPSR 109703; SHRUG 2.2, Development Data Lab. Chart licence: CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike)."
+  },
+  "published_date": "2026-12-29",
+  "updated_date": "2026-12-29",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A 2020 study found that new village roads in India move workers out of farming: a fall of 9.2 percentage points.",
+    "We ran our own code on the authors' data and got the same number.",
+    "The 2011 Population Census shows a fall of only 1.2 points on the same villages, and it could be zero. It does not confirm the result, and it does not rule it out."
+  ],
+  "visuals": {
+    "art": "road"
+  }
+}

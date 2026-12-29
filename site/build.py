@@ -108,6 +108,7 @@ def load_papers():
         p["points"] = [("Published in the paper", int(k["paper_n"]), float(k["paper_coef"]), float(k["paper_se"]), "theirs"),
                        ours(c["headline_check"], c.get("headline_label", "Our rebuild"))] + [ours(r["check"], r["label"]) for r in c["rows"]]
         papers.append(p)
+    papers.sort(key=lambda p: p["published_date"], reverse=True)
     return papers
 
 
@@ -219,7 +220,7 @@ def chart(p, short=False):
         a, z = b - 1.96 * se, b + 1.96 * se
         if a < lo or z > hi:
             sys.exit(f"{p['slug']}: the interval of {label!r} leaves the chart axis")
-        out.append(f'<li class="{who}"><div class="lab">{e(label)}<small>{n:,} records</small></div>'
+        out.append(f'<li class="{who}"><div class="lab">{e(label)}<small>{n:,} {c.get("unit") or p.get("unit", "records")}</small></div>'
                    f'<div class="track">{grid}<span class="ci" style="left:{x(a)};width:{(z - a) / (hi - lo) * 100:.2f}%"></span>'
                    f'<span class="dot" style="left:{x(b)}"></span><b style="left:{x(b)}">{b:.3f}</b></div></li>')
     ticks = "".join(f'<span style="left:{x(t)}">{t:.1f}</span>' for t in c["ticks"])
