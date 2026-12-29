@@ -34,6 +34,15 @@ The result replicates exactly. One step up the scale goes with about 43% more pr
 
 **5. Project capacity is not always recorded in megawatts.** With only projects recorded in megawatts, the estimate is 0.288 and not significant (p = 0.11). We planned this check before the run. It was added here on 28 December 2026, after publication.
 
+**6. The link is with project size, not with the private share.** The paper's outcome is total investment multiplied by the private share. We planned to test the two parts separately. One step up the scale goes with higher total investment (0.343, p = 0.015). The private share shows no clear change (0.016, p = 0.21). Limit 1 applies here too, because Brazil is included.
+
+### Other planned checks
+Limit 6 and the checks in this section were planned before the run and left out of the first version of this page. They were added on 29 December 2026, after publication.
+- **Country fixed effects.** Comparing projects only within the same country, the estimate is 0.369 (p = 0.015). A bootstrap, a stricter test for uneven country groups, gives p = 0.038.
+- **Rare contract types.** Without the 22 projects on steps 2 to 4, the estimate is 0.514 (p = 0.002). Without lease contracts only, it is 0.401 (p = 0.009).
+- **World Bank support.** In the paper's Model 13, support from any listed bank goes with more private investment (0.342, p = 0.02). Counting only the 190 projects that name a World Bank Group lender, it is 0.183 (p = 0.002).
+- **Not testable here.** Large investors may negotiate for contracts that give them ownership, so the link could run the other way.
+
 ### Differences in data and specification
 - The World Bank has revised its renewable energy series since the paper. The average is 31.7 against 32.3. The main model does not use this variable.
 - The paper's World Bank support variable matches the data only when any listed bank is counted: 1,157 projects. A World Bank Group lender is named in 190.

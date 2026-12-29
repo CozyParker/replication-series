@@ -56,9 +56,10 @@
     "source": "Data: Fernández-Olmos et al. (2025), Zenodo 14786273, CC BY 4.0; Cruz, Keefer and Scartascini (2021), CC BY-NC-ND 3.0 IGO; World Bank, World Development Indicators, CC BY 4.0."
   },
   "published_date": "2026-12-27",
-  "updated_date": "2026-12-28",
+  "updated_date": "2026-12-29",
   "corrections": [
-    {"date": "2026-12-28", "text": "Added a planned check that the write-up had left out. With only projects recorded in megawatts, the estimate is 0.288 and not significant (p = 0.11)."}
+    {"date": "2026-12-28", "text": "Added a planned check that the write-up had left out. With only projects recorded in megawatts, the estimate is 0.288 and not significant (p = 0.11)."},
+    {"date": "2026-12-29", "text": "Added the other planned checks that the write-up had left out. The link is with total investment (0.343, p = 0.015). The private share of it shows no clear change (0.016, p = 0.21). Results within countries, without rare contract types and with a narrower World Bank measure are also added."}
   ],
   "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:share:7542874322869071872/",
   "summary": [
