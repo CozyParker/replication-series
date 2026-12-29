@@ -30,30 +30,34 @@ The paper's farm-work share comes from the SECC (Socioeconomic and Caste Census)
 
 | Source | Effect on the farm-work share | 95% interval |
 |---|---|---|
-| SECC 2012, the paper's measure | -9.2 percentage points | -17.6 to -0.8 |
-| Census 2011, all workers | -1.2 percentage points | -7.3 to 4.9 |
-| Census 2011, main workers only | -2.5 percentage points | -10.0 to 5.0 |
+| SECC 2012, the paper's measure | -9.2 percentage points | -17.6 to -0.7 |
+| Census 2011, all workers | -1.2 percentage points | -7.2 to 4.9 |
+| Census 2011, main workers only | -2.5 percentage points | -9.9 to 4.9 |
 
-The Census does not confirm the fall. It does not refute it: the gap between the first two rows is 8.0 points with a p-value of 0.09, so the two could still be the same effect.
+The Census does not confirm the fall. It does not refute it: the gap between the first two rows is 8.0 points with a p-value of 0.09, so the two could still be the same effect. The Census range alone leaves out 9.2, but the test of the gap is the correct comparison.
 
 ### Why the two sources may differ
 They classify hired farm workers differently. Below the line, the shares of workers are:
 
 | Work | SECC file | Census 2011 |
 |---|---|---|
-| Own farm | 43% | 43% |
+| Cultivators (in the SECC file, skilled farm workers) | 43% | 43% |
 | Hired farm work | 5% | 41% |
 | Manual labour, labelled as not farming | 45% | not a Census category |
 
-Own-farm shares agree. Hired farm work nearly disappears in the SECC file. The likely reason is that many people recorded only as "labourer" there work on farms. This is our inference. We have not asked the authors, who note that SECC gives no further detail on manual labour. The Census also covers all ages, against 21 to 60 in the paper, and was taken about a year earlier.
+The cultivator shares agree. Census cultivators include tenants, so this is not only people who own their land. Hired farm work nearly disappears in the SECC file. The likely reason is that many people recorded only as "labourer" there work on farms. This is our inference. We have not asked the authors, who note that the SECC does not report manual labour in more detail (footnote 16). The occupation code for hired farm work is empty in 62% of the villages below the line, and in 98% of those in Odisha, which supports this reading. The two sources also differ on who counts as a worker, mainly for women. The Census covers all ages, against about 21 to 60 in the paper, and was taken about a year earlier. Among men only, the hired shares are 5% and 36%.
 
-If the inference is right, part of the paper's 9-point fall could be a move from one's own farm to paid work that may still be on a farm. The Census does not show that move either: its estimates for own-farm work (+5.0 points) and hired farm work (-6.2 points) have the opposite signs, and neither is significant. The question stays open.
+If the inference is right, part of the paper's 9-point fall could be a move from cultivation to paid work that may still be on a farm. The Census does not show that move either: its estimates for cultivators (+5.0 points) and hired farm work (-6.2 points) have the opposite signs, and neither is significant. The question stays open.
 
 ### Limits of the headline
 - **Standard errors.** Allowing villages in one district to move together, the p-value is 0.07 instead of 0.03.
 - **States.** Without Odisha the effect is -4.7 points (p = 0.26). Without Madhya Pradesh it is -6.7 (p = 0.19). Without Rajasthan it is -20.3 (p = 0.01).
 - **Distance from the line.** With villages within 60 people instead of 84, it is -7.7 points (p = 0.11). A curved fit gives -5.7 (p = 0.32).
 - **Baseline roads.** 4,525 of the 11,432 villages have a paved road in 2001 in one of the file's two records. With only villages that have none in either, it is -7.2 points (p = 0.07).
+- **Planned checks.** The planned bandwidths above 84 people were not run, because the authors' full file was too large to transfer. The others found no problem:
+  - Density: no jump in the number of villages at the line, within 84 people (-0.018, standard error 0.041, p = 0.66). A separate audit ran this one.
+  - Balance: none of 11 checks on village features in 2001 is significant (lowest p = 0.14).
+  - Anderson-Rubin interval, which allows for a weak link between the line and the roads: -17.5 to -1.0 points.
 
 The sign is negative in every one of these runs. The precision is what fails.
 
@@ -64,7 +68,7 @@ We asked whether roads matter more near towns, where commuting is easier. We fix
 The published result replicates exactly from the authors' file. It is a real pattern in that data, but a fragile one, and a second official source does not confirm it. We would not quote 9 points as a settled figure.
 
 ### How this was made
-Claude, an AI (artificial intelligence) model, wrote the code and drafted the identification, theory and write-up files. Varun Singoor chose the paper and ratified the identification file and the test plan before estimation. The headline was cross-checked with a second software package. The first Census test used a wider sample and gave +3.7 points (-3.0 to 10.3); the version above, on the paper's own villages, was added after it.
+Claude, an AI (artificial intelligence) model, wrote the code and drafted the identification, theory and write-up files. Varun Singoor chose the paper and ratified the identification file and the test plan before estimation. The headline was cross-checked with a second software package, and a separate AI audit reproduced the main results with its own code. The first Census test used a wider sample and gave +3.7 points (-3.0 to 10.3); the version above, on the paper's own villages, was added after it.
 
 Code: https://github.com/CozyParker/replication-series
 

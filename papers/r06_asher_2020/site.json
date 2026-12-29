@@ -8,7 +8,7 @@
   "theme": "Development economics",
   "unit": "villages",
   "question": "Do new village roads move workers out of farming?",
-  "main_limit": "The 2011 Population Census does not confirm the fall on the same villages: 1.2 points, with a range from a fall of 7.3 to a rise of 4.9. The gap between the two sources is not significant (p = 0.09).",
+  "main_limit": "The 2011 Population Census does not confirm the fall on the same villages: 1.2 points, with a range from a fall of 7.2 to a rise of 4.9. The gap between the two sources is not significant (p = 0.09).",
   "one": "The published fall of 9.2 points replicates exactly. A second official count of the same villages does not confirm it.",
   "cards": [
     [
