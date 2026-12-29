@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-first-job-paper",
+  "title": "How to find where a change happens: first jobs for women in India",
+  "short": "Split the outcome into steps",
+  "facts": "Five steps, six files, one short script",
+  "main_trap": "One number for the whole outcome does not show at which step the change happens.",
+  "summary": "Rebuild one number of Ho, Jalota and Karandikar (2026) on your own computer, then split the outcome into saying yes and starting. You need a download of 285 MB (megabytes) and about 45 lines of Python.",
+  "data_url": "https://doi.org/10.7910/DVN/WWVKAE",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

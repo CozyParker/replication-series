@@ -1,0 +1,41 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,"started the second job, more flexible job first, never worked",0.09,0.04,1049,0.0858,0.0378,1049,True,True,0.953,Exact,"Table III, column 4","Table II in the package's text; text: 9 points, p = 0.02; standard error and number of women read in the journal version through a web tool"
+P1,women in the study,1670.0,,,1670.0,,,True,,1.0,Exact,Text,count; judged at the printed digits
+P1,answered the last survey,1525.0,,,1525.0,,,True,,1.0,Exact,Text,count; judged at the printed digits
+P1,women in round 2,1524.0,,,1524.0,,,True,,1.0,Exact,Appendix,count; judged at the printed digits
+P1,"never worked for pay, percent",69.0,,,68.8024,,,True,,0.997,Exact,Text,points; judged at the printed digits
+P1,"started round 1 job: Office, percent",14.4,,,14.4196,,,True,,1.001,Exact,"Table A7, column 1",points; judged at the printed digits
+P1,"started round 1 job: Timechild, percent",29.3,,,29.2916,,,True,,1.0,Exact,"Table A7, column 1",points; judged at the printed digits
+P1,"started round 1 job: Child, percent",28.6,,,28.627,,,True,,1.001,Exact,"Table A7, column 1",points; judged at the printed digits
+P1,"started round 1 job: Time, percent",46.0,,,45.9984,,,True,,1.0,Exact,"Table A7, column 1",points; judged at the printed digits
+P1,"started round 1 job: Flex, percent",48.0,,,48.0266,,,True,,1.001,Exact,"Table A7, column 1",points; judged at the printed digits
+P1,p: Flex against Time,0.69,,,0.694,,,True,,1.006,Exact,"Table A7, column 1",p; judged at the printed digits
+P1,p: Child against Timechild,0.91,,,0.9127,,,True,,1.003,Exact,"Table A7, column 1",p; judged at the printed digits
+P1,p: Time against Timechild,0.01,,,0.01,,,True,,1.0,Exact,"Table A7, column 1",p; judged at the printed digits
+P1,"started round 1 job: Timechild, percent",28.3,,,28.3019,,,True,,1.0,Exact,"Text, raw shares",points; judged at the printed digits
+P1,"started round 1 job: Office, percent",14.6,,,14.5631,,,True,,0.997,Exact,"Text, raw shares",points; judged at the printed digits
+P1,"started round 1 job: Flex, percent",47.9,,,47.9452,,,True,,1.001,Exact,"Text, raw shares",points; judged at the printed digits
+P1,"more flexible first, all women",4.0,,,4.0878,,,True,,1.022,Exact,Table III,points; judged at the printed digits
+P1,"p, never worked",0.02,,,0.0234,,,True,,1.171,Exact,Table III (headline),p; judged at the printed digits
+P1,"more flexible first, had worked",-2.0,,,-2.3119,,,True,,1.156,Exact,Table III,points; judged at the printed digits
+P1,"p, had worked",0.69,,,0.6892,,,True,,0.999,Exact,Table III,p; judged at the printed digits
+P1,"never, 1 kinds count as flexible: flexible first, percent",40.4,,,40.413,,,True,,1.0,Exact,Figure 3,points; judged at the printed digits
+P1,"never, 1 kinds count as flexible: no first offer, percent",30.8,,,30.7692,,,True,,0.999,Exact,Figure 3,points; judged at the printed digits
+P1,"never, 4 kinds count as flexible: flexible first, percent",23.7,,,23.6842,,,True,,0.999,Exact,Figure 3,points; judged at the printed digits
+P1,"never, 4 kinds count as flexible: inflexible first, percent",11.8,,,11.7647,,,True,,0.997,Exact,Figure 3,points; judged at the printed digits
+P1,"never, 4 kinds count as flexible: no first offer, percent",15.9,,,15.942,,,True,,1.003,Exact,Figure 3,points; judged at the printed digits
+P1,"worked, 1 kinds count as flexible: flexible first, percent",37.8,,,37.7778,,,True,,0.999,Exact,Figure 3,points; judged at the printed digits
+P1,"worked, 1 kinds count as flexible: inflexible first, percent",37.5,,,37.5,,,True,,1.0,Exact,Figure 3,points; judged at the printed digits
+P1,"worked, 1 kinds count as flexible: no first offer, percent",44.1,,,44.1176,,,True,,1.0,Exact,Figure 3,points; judged at the printed digits
+P1,"worked, 4 kinds count as flexible: flexible first, percent",26.5,,,26.506,,,True,,1.0,Exact,Figure 3,points; judged at the printed digits
+P1,"worked, 4 kinds count as flexible: inflexible first, percent",23.5,,,23.5294,,,True,,1.001,Exact,Figure 3,points; judged at the printed digits
+P1,"worked, 4 kinds count as flexible: no first offer, percent",23.8,,,23.8095,,,True,,1.0,Exact,Figure 3,points; judged at the printed digits
+P1,"never, 4 kinds: flexible minus inflexible",11.9,,,11.9195,,,True,,1.002,Exact,Text on Figure 3,points; judged at the printed digits
+P1,"never, 1 kinds: p_flex_none (authors' code)",0.045,,,0.0447,,,True,,0.994,Exact,Figure 3,p; judged at the printed digits
+P1,"never, 4 kinds: p_flex_none (authors' code)",0.18,,,0.1755,,,True,,0.975,Exact,Figure 3,p; judged at the printed digits
+P1,"never, 4 kinds: p_flex_inflex (authors' code)",0.049,,,0.0486,,,True,,0.992,Exact,Figure 3,p; judged at the printed digits
+P1,"ten step-down pairs, average",5.4,,,5.4386,,,True,,1.007,Exact,Text on Table A11,points; judged at the printed digits
+P1,"fifteen other pairs, average",-4.1,,,-4.1085,,,True,,1.002,Exact,Text on Table A11,points; judged at the printed digits
+P1,"all women, standard deviations",0.06,,,0.0569,,,True,,0.948,Exact,"Text, attitudes (authors' code)",sd; judged at the printed digits
+P1,"p, all women",0.02,,,0.0197,,,True,,0.986,Exact,"Text, attitudes (authors' code)",p; judged at the printed digits
+P1,"more traditional women, standard deviations",0.11,,,0.1077,,,True,,0.979,Exact,"Text, attitudes (authors' code)",sd; judged at the printed digits

@@ -1,5 +1,29 @@
 [
   {
+    "slug": "first-job-from-home",
+    "short": "First from home. And then?",
+    "youtube": "",
+    "title": "Can a job from home lead to a stricter one? A study in India, checked",
+    "published_date": "2026-12-30",
+    "seconds": 81,
+    "image": "video-first-job-from-home.webp",
+    "text": "We rebuilt a 2026 result on first jobs for women near Kolkata, then looked at saying yes and starting.",
+    "paper": "flexible-first-job",
+    "transcript": "You have never worked for pay. Would you start a job with strict rules? What if you could first try a flexible one, from home? A study near Kolkata used two lots. The first offered women a month of paid work, from fully flexible to strict. Or nothing. Two to three months later, a second lot offered them another job. Among women who had never worked for pay, a more flexible first job raised the share who started a stricter one by nine points. We rebuilt it. All forty numbers we checked match. Then we looked at two steps. First a woman says yes. Then she starts. We see no clear change in how many said yes. But more of them started. So a first job seems to help women go through with it. That is our reading. But women with another first job also dropped away less, though less clearly. So this may not be special to a flexible one. We added part of this check after we had seen the results. How sure is the main result? For all women together, it is not clear. And we cannot prove that the two groups of women differ. And it leans on one kind of second job. Our reading does not go against the paper, which looks at starting. The authors name a change in attitudes as the main reason. And this was one city region, with jobs of one month. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "split-an-outcome",
+    "short": "+9 points. But where?",
+    "youtube": "",
+    "title": "Where does an effect happen? How to split an outcome into steps",
+    "published_date": "2026-12-30",
+    "seconds": 67,
+    "image": "video-split-an-outcome.webp",
+    "text": "Match a published number, then split the outcome into saying yes and starting.",
+    "guide": "replicate-first-job-paper",
+    "transcript": "A study finds that more women start a job. But where does the change happen? Five short steps, with the authors' own files. Step one. Get the paper and the data. Women near Kolkata were offered two jobs, one after the other, each by lot. Did a flexible first job help with a stricter second one? The number to match is nine points. Step two. One row for each woman. Add both lots, and what she did. Step three. Match the number. The paper says nine points. We get nine points. Step four. Split the outcome. Before a woman starts, she has to say yes. So run it again, for saying yes. Here the change is about one point, and not clear. What changes is that fewer women say yes and then do not start. Step five. Check who is missing. More than one in three women have no record of an answer. We count them as no. And women with another first job also drop away less, though less clearly. So where the change happens is our reading, not a proof. When an outcome has steps, look at each one. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "bank-account-steady-food",
     "short": "Can an account keep food steady?",
     "youtube": "",

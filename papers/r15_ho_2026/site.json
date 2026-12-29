@@ -1,0 +1,109 @@
+{
+  "published": false,
+  "slug": "flexible-first-job",
+  "short_cite": "Ho, Jalota and Karandikar (2026)",
+  "paper_title": "Bringing Work Home: Flexible Work Arrangements as Gateway Jobs for Women in West Bengal",
+  "journal": "Quarterly Journal of Economics 141(4), 3037-3094",
+  "paper_url": "https://doi.org/10.1093/qje/qjag045",
+  "theme": "Gender studies",
+  "unit": "women",
+  "question": "Can a job from home open the door to a stricter one?",
+  "main_limit": "For all women together the effect is not clear. It is clear only among women who had never worked for pay, and it leans on one kind of second job. We cannot prove that the two groups of women differ.",
+  "guide": "replicate-first-job-paper",
+  "one": "Women who had never worked for pay were 9 points more likely to start a stricter job if they were first offered a more flexible one. All 40 numbers we checked match. Against no first offer, the gain seems to come after they say yes, but other first jobs show that too.",
+  "landing": {
+    "big": "40 of 40",
+    "text": "A study near Kolkata finds that a flexible first job helps women into a stricter one. All 40 numbers we checked match. The effect is not clear for all women together."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Many women who would like paid work cannot take a job with fixed hours away from home. Can a flexible first job lead them there?",
+      "1,670 women near Kolkata. The first and the second job offer were both drawn by lot.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "+9",
+      "points: how many more women started a stricter job after a more flexible first offer.",
+      "This holds for women who had never worked for pay. For all women it is +4, and not significant.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "+9",
+      "Our own code gives the same number from the authors' files.",
+      "All 40 numbers we checked match. Six of them come from the authors' code, run by us.",
+      "gn"
+    ],
+    [
+      "A closer look",
+      "45%",
+      "said yes to a stricter second job, with a more flexible first offer and with none.",
+      "But 39% against 31% then started. We added part of this check after we had seen the results.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "A first job seems to help women go through with the next one, more than to say yes to it.",
+      "This is our reading. Women with another first job also drop away less, though less clearly. So it is not shown to be special to a flexible one.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "The change is in starting the job, not clearly in saying yes",
+    "subtitle": "Women who had never worked for pay: change in the share after a more flexible first offer, against no first offer. 0.1 means 10 points.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "difference",
+    "se_column": "se",
+    "axis": [
+      -0.15,
+      0.2
+    ],
+    "ticks": [
+      -0.1,
+      0,
+      0.1
+    ],
+    "headline_check": "Headline",
+    "headline_label": "Started the second job (our code, authors' data)",
+    "rows": [
+      {
+        "check": "Said yes",
+        "label": "Said yes to the second job"
+      },
+      {
+        "check": "Fell away",
+        "label": "Said yes, but did not start (added later)"
+      },
+      {
+        "check": "Fell away, other first jobs",
+        "label": "The same, after another first job (added later)"
+      },
+      {
+        "check": "Without no-children jobs",
+        "label": "Started, without one kind of second job"
+      },
+      {
+        "check": "All women",
+        "label": "Started, all women"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. All rows compare women with the same kind of second job, in the same area and group. The row on saying yes was planned; the two rows on not starting were added after we had seen the results. Another first job means one that was as strict as the second, or stricter. The one kind of second job left out is work from home without children beside her.",
+    "source": "Data: Ho, Jalota and Karandikar (2026), Harvard Dataverse WWVKAE, CC BY 4.0 (Creative Commons Attribution)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A 2026 study offered women near Kolkata a month of paid work, by lot, from fully flexible to strict. Two to three months later it offered them another job, again by lot.",
+    "Among women who had never worked for pay, a more flexible first offer raised the share who started a stricter second job by 9 points. All 40 numbers we checked match. For all women together the effect is not clear.",
+    "We then split the outcome. We see no clear change in how many women said yes. Fewer said yes and then did not start. So a first job seems to help women go through with the next one. That is our reading. Other first jobs show it too, though less clearly, so it is not shown to be special to a flexible one. The authors name a change in attitudes as the main reason."
+  ],
+  "visuals": {
+    "art": "firstjob"
+  }
+}

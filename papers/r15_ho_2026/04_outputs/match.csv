@@ -1,0 +1,41 @@
+where,what,printed,ours,digits,unit,match
+Text,women in the study,1670.0,1670.0,0,count,Exact
+Text,answered the last survey,1525.0,1525.0,0,count,Exact
+Appendix,women in round 2,1524.0,1524.0,0,count,Exact
+Text,"never worked for pay, percent",69.0,68.80239520958084,0,points,Exact
+"Table A7, column 1","started round 1 job: Office, percent",14.4,14.419554523870945,1,points,Exact
+"Table A7, column 1","started round 1 job: Timechild, percent",29.3,29.291608760313487,1,points,Exact
+"Table A7, column 1","started round 1 job: Child, percent",28.6,28.62695622104058,1,points,Exact
+"Table A7, column 1","started round 1 job: Time, percent",46.0,45.99842233225347,1,points,Exact
+"Table A7, column 1","started round 1 job: Flex, percent",48.0,48.02664418418029,1,points,Exact
+"Table A7, column 1",p: Flex against Time,0.69,0.6939903829072304,2,p,Exact
+"Table A7, column 1",p: Child against Timechild,0.91,0.9127184846318785,2,p,Exact
+"Table A7, column 1",p: Time against Timechild,0.01,0.010001935956611231,2,p,Exact
+"Text, raw shares","started round 1 job: Timechild, percent",28.3,28.30188679245283,1,points,Exact
+"Text, raw shares","started round 1 job: Office, percent",14.6,14.563106796116504,1,points,Exact
+"Text, raw shares","started round 1 job: Flex, percent",47.9,47.94520547945205,1,points,Exact
+Table II,"more flexible first, all women",4.0,4.087814115740998,0,points,Exact
+Table II (headline),"more flexible first, never worked",9.0,8.581294396272154,0,points,Exact
+Table II (headline),"p, never worked",0.02,0.023423080367276437,2,p,Exact
+Table II,"more flexible first, had worked",-2.0,-2.3118902095353673,0,points,Exact
+Table II,"p, had worked",0.69,0.6891899645197442,2,p,Exact
+Figure 3,"never, 1 kinds count as flexible: flexible first, percent",40.4,40.41297935103245,1,points,Exact
+Figure 3,"never, 1 kinds count as flexible: no first offer, percent",30.8,30.76923076923077,1,points,Exact
+Figure 3,"never, 4 kinds count as flexible: flexible first, percent",23.7,23.684210526315788,1,points,Exact
+Figure 3,"never, 4 kinds count as flexible: inflexible first, percent",11.8,11.76470588235294,1,points,Exact
+Figure 3,"never, 4 kinds count as flexible: no first offer, percent",15.9,15.942028985507244,1,points,Exact
+Figure 3,"worked, 1 kinds count as flexible: flexible first, percent",37.8,37.77777777777778,1,points,Exact
+Figure 3,"worked, 1 kinds count as flexible: inflexible first, percent",37.5,37.5,1,points,Exact
+Figure 3,"worked, 1 kinds count as flexible: no first offer, percent",44.1,44.11764705882353,1,points,Exact
+Figure 3,"worked, 4 kinds count as flexible: flexible first, percent",26.5,26.506024096385545,1,points,Exact
+Figure 3,"worked, 4 kinds count as flexible: inflexible first, percent",23.5,23.52941176470588,1,points,Exact
+Figure 3,"worked, 4 kinds count as flexible: no first offer, percent",23.8,23.809523809523807,1,points,Exact
+Text on Figure 3,"never, 4 kinds: flexible minus inflexible",11.9,11.919504643962847,1,points,Exact
+Figure 3,"never, 1 kinds: p_flex_none (authors' code)",0.045,0.0447299085679136,3,p,Exact
+Figure 3,"never, 4 kinds: p_flex_none (authors' code)",0.18,0.1755350036670491,2,p,Exact
+Figure 3,"never, 4 kinds: p_flex_inflex (authors' code)",0.049,0.0486085560792679,3,p,Exact
+Text on Table A11,"ten step-down pairs, average",5.4,5.43857712590682,1,points,Exact
+Text on Table A11,"fifteen other pairs, average",-4.1,-4.108521495453341,1,points,Exact
+"Text, attitudes (authors' code)","all women, standard deviations",0.06,0.0568776220807422,2,sd,Exact
+"Text, attitudes (authors' code)","p, all women",0.02,0.0197297092513245,2,p,Exact
+"Text, attitudes (authors' code)","more traditional women, standard deviations",0.11,0.1077062602273308,2,sd,Exact

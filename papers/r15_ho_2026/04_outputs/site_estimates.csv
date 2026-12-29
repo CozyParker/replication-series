@@ -1,0 +1,9 @@
+check,variable,coef,se,p,N
+Headline,difference,0.085813,0.037804,0.0234,1049
+Said yes,difference,0.010238,0.039285,0.7944,1049
+Fell away,difference,-0.075575,0.026565,0.0045,1049
+"Fell away, other first jobs",difference,-0.05691,0.02983,0.0567,1049
+Had worked,difference,-0.023119,0.057766,0.6892,475
+All women,difference,0.040878,0.031071,0.1885,1524
+Other first jobs,difference,-0.010336,0.041673,0.8042,1049
+Without no-children jobs,difference,0.052636,0.041371,0.2036,899
