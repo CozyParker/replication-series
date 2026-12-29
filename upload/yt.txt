@@ -1,0 +1,34 @@
+We rebuilt a well-known study of new village roads in India. Then we kept a list of every mistake we found in our own work. Most were fixed before we published. Two were not. This video shows what went wrong, and which of the two matters.
+
+THE STUDY
+A published paper found that new village roads move workers out of farming. We ran its main test again with our own code and got the same number. Then we looked at a second official count, which shows a much smaller fall.
+
+HOW THE WORK WAS CHECKED
+AI (artificial intelligence) wrote the analysis code and the drafts. A separate session of the same AI then checked them. It ran everything again and wrote its own version of the main test. The main number held.
+
+WHAT KIND OF MISTAKES
+Most were in the words, not in the results. We called a gap a disagreement when it could be chance. We described tenants as people who farm their own land. We quoted half of a footnote. We prepared an old version of the files. The checker also got a number wrong, and corrected itself.
+
+THE TWO THAT GOT OUT
+One is small. A note in a public table rounds a number wrongly, and it does not change the result.
+
+The other matters. Before we saw any result, we wrote down the checks we would run. One was to leave out the villages closest to the population line, which decides who gets a road first. We ran that check. It makes the result less certain. The numbers were in our public table, but we did not mention them in the write-up. The checker missed this. We found it while making this log.
+
+WHY IT MATTERS
+A check that weakens a result is the one readers most need to see. If it is left out, the result looks stronger than it is.
+
+WHAT WE DID ABOUT IT
+We added the missing checks to the write-up and corrected the note. The page shows the date of the change.
+
+THE LIMITS OF THIS LOG
+A list like this shows only the mistakes that someone found. The same AI did the work and most of the checking, so it can miss the same thing twice. We approved the method and the result, but we have no record of a person rechecking the numbers. A different AI, an outside economist and the authors of the paper have not checked them yet.
+
+TELL US
+There may be a thirteenth mistake. If you find it, write it in the comments. We will check it and add it to the log.
+
+ABOUT US
+India Evidence Desk rebuilds published economics papers, tracks Indian economic data and writes guides. Our website, IED Research, holds the code, the sources and the limits. The links are in our posts on LinkedIn, on the India Evidence Desk page.
+
+CREDITS
+Paper: Asher and Novosad (2020), "Rural Roads and Local Economic Development", American Economic Review 110(3), pages 797 to 823.
+Data: the authors' replication files, openICPSR 109703, version 2; SHRUG 2.2 (Socioeconomic High-resolution Rural-Urban Geographic Platform for India), Development Data Lab, CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike). The charts in this video carry the same licence.

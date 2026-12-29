@@ -1,0 +1,175 @@
+1
+00:00:00,500 --> 00:00:01,660
+We found 12 mistakes
+
+2
+00:00:01,660 --> 00:00:02,700
+in our own study.
+
+3
+00:00:02,700 --> 00:00:04,860
+We fixed 10 before we published it.
+
+4
+00:00:04,860 --> 00:00:05,936
+2 got out.
+
+5
+00:00:06,056 --> 00:00:07,296
+One of those 2 matters.
+
+6
+00:00:07,296 --> 00:00:08,429
+We will come to it.
+
+7
+00:00:08,849 --> 00:00:10,809
+The study asks if new village roads
+
+8
+00:00:10,809 --> 00:00:12,489
+take workers off the farm.
+
+9
+00:00:12,489 --> 00:00:14,889
+AI wrote the code and the drafts.
+
+10
+00:00:14,889 --> 00:00:17,129
+Then a separate session of the same AI
+
+11
+00:00:17,129 --> 00:00:17,984
+checked them.
+
+12
+00:00:18,304 --> 00:00:19,864
+The checker wrote its own code.
+
+13
+00:00:19,864 --> 00:00:21,544
+It got the same main number.
+
+14
+00:00:21,544 --> 00:00:22,584
+9.2.
+
+15
+00:00:22,584 --> 00:00:23,586
+So that held.
+
+16
+00:00:23,906 --> 00:00:24,906
+Most of the mistakes were
+
+17
+00:00:24,906 --> 00:00:27,017
+in what we said, or did not say.
+
+18
+00:00:27,337 --> 00:00:29,537
+We wrote that two censuses disagree.
+
+19
+00:00:29,537 --> 00:00:31,394
+But the gap could still be chance.
+
+20
+00:00:31,614 --> 00:00:33,894
+We wrote that 43 in 100 workers
+
+21
+00:00:33,894 --> 00:00:35,414
+farm their own land.
+
+22
+00:00:35,414 --> 00:00:37,482
+But that count includes tenants.
+
+23
+00:00:37,702 --> 00:00:39,422
+Even the checker got a number wrong.
+
+24
+00:00:39,422 --> 00:00:40,942
+It said 11 percent.
+
+25
+00:00:40,942 --> 00:00:42,347
+The answer was 6.
+
+26
+00:00:42,767 --> 00:00:44,167
+Now, the 2 that got out.
+
+27
+00:00:44,167 --> 00:00:45,287
+One is small.
+
+28
+00:00:45,287 --> 00:00:46,167
+A note in a table
+
+29
+00:00:46,167 --> 00:00:47,581
+rounds a number wrongly.
+
+30
+00:00:47,801 --> 00:00:49,041
+The other is not.
+
+31
+00:00:49,041 --> 00:00:50,961
+We had promised to run the test again,
+
+32
+00:00:50,961 --> 00:00:52,321
+without the villages closest
+
+33
+00:00:52,321 --> 00:00:53,921
+to the population line.
+
+34
+00:00:53,921 --> 00:00:54,801
+We ran it.
+
+35
+00:00:54,801 --> 00:00:56,398
+We left it out of the write-up.
+
+36
+00:00:56,618 --> 00:00:57,778
+The fall is still there,
+
+37
+00:00:57,778 --> 00:00:59,538
+at about 10 in 100.
+
+38
+00:00:59,538 --> 00:01:01,354
+But now, it could be zero.
+
+39
+00:01:01,774 --> 00:01:03,094
+The checker missed that.
+
+40
+00:01:03,094 --> 00:01:04,854
+We found it while making this log.
+
+41
+00:01:04,854 --> 00:01:06,374
+And no outside economist
+
+42
+00:01:06,374 --> 00:01:07,855
+has checked this work yet.
+
+43
+00:01:08,175 --> 00:01:09,575
+So there may be a thirteenth.
+
+44
+00:01:09,575 --> 00:01:11,080
+If you find it, tell us.

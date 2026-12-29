@@ -1,0 +1,9 @@
+We found 12 mistakes in our own study. We fixed 10 before publishing.
+
+2 got out. One of them matters.
+
+The video shows which one, and who has not checked our work yet.
+
+Our website holds our replications of published economics papers, our tracker of Indian economic data and our guides, with sources and limits.
+IED Research: https://cozyparker.github.io/replication-series/
+The corrected write-up: https://cozyparker.github.io/replication-series/rural-roads-farm-work/

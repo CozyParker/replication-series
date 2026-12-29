@@ -1,0 +1,31 @@
+We found 12 mistakes in our own study. We fixed 10 before publishing. 2 got out.
+
+The study is our replication of Asher and Novosad (2020), on whether new village roads in India move workers out of farming. AI (artificial intelligence) wrote the code and the drafts. A separate session of the same AI then checked them. This is the log.
+
+The main number held. The checker wrote its own code and got the same fall in farm work: 9.2 percentage points.
+
+The 2 that got out:
+1. We left out planned checks that weaken the result. Without the villages closest to the population line (within 10 people), the fall is 10.4 points, but it is no longer statistically significant (p = 0.10). With only villages within 40 or 50 people of the line, it is 5.8 and 6.7 points, also not significant. The numbers were in our public table, but not in the write-up. The checker missed this. We found it while making this log.
+2. A note in a public table rounds a number wrongly. The checker saw it, and we did not fix it.
+Both are now corrected, with the date.
+
+The 10 we fixed before publishing:
+3. Three ranges were off by 0.1 points at one end.
+4. The post gave a range for one estimate and not for the other.
+5. We said workers "farm their own land". The count includes tenants.
+6. We said two counts should show the same fall. They need not.
+7. A title said that two censuses disagree. The gap could be chance.
+8. The write-up did not mention four other planned checks.
+9. We quoted half of a footnote and left out the authors' answer.
+10. A heading said the result breaks. It is not ruled out.
+11. The files prepared for publishing were an old version.
+12. The checker gave a share as 11%. It is 6%.
+
+What this log cannot show: we approved the method and the result, but we have no record of a person rechecking the numbers. A different AI, an outside economist and the paper's authors have not checked them yet. There may be a 13th mistake. If you find it, tell us.
+
+Our website holds our replications of published economics papers, our tracker of Indian economic data and our guides, with sources and limits.
+IED Research: https://cozyparker.github.io/replication-series/
+The corrected write-up: https://cozyparker.github.io/replication-series/rural-roads-farm-work/
+
+Paper: https://doi.org/10.1257/aer.20180268
+Data: openICPSR 109703; SHRUG 2.2 (Socioeconomic High-resolution Rural-Urban Geographic Platform for India), Development Data Lab, CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike)
