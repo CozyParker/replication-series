@@ -1,0 +1,9 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,Perceived most influential,-0.105,,320,-0.1049,0.0315,320,True,True,0.999,Exact,Table F.1,"paper interval -0.167 to -0.043, ours -0.167 to -0.043; authors' data, own code"
+P1,Nominated to speak to BDO,-0.104,,320,-0.1035,0.0286,320,True,True,0.995,Exact,Table F.1,"paper interval -0.160 to -0.047, ours -0.160 to -0.047; authors' data, own code"
+P1,Perceived works independently,-0.271,,320,-0.2711,0.0467,320,True,True,1.0,Exact,Table F.1,"paper interval -0.363 to -0.179, ours -0.363 to -0.179; authors' data, own code"
+P1,Self-perception most influential,-0.103,,320,-0.1027,0.0447,315,True,True,0.997,Exact,Table F.1,"paper interval -0.191 to -0.015, ours -0.191 to -0.015; authors' data, own code"
+P1,Most influential in discussion,-0.189,,320,-0.1887,0.0451,320,True,True,0.998,Exact,Table F.1,"paper interval -0.277 to -0.100, ours -0.277 to -0.100; authors' data, own code"
+P1,Proportion spoken discussion,-0.101,,320,-0.1006,0.0176,319,True,True,0.996,Exact,Table F.1,"paper interval -0.135 to -0.066, ours -0.135 to -0.066; authors' data, own code"
+P1,Responded to village prompt,-0.238,,320,-0.2385,0.049,320,True,True,1.002,Exact,Table F.1,"paper interval -0.335 to -0.142, ours -0.335 to -0.142; authors' data, own code"
+P1,Responded first to responsibilities,-0.143,,320,-0.1433,0.0469,320,True,True,1.002,Exact,Table F.1,"paper interval -0.236 to -0.051, ours -0.236 to -0.051; authors' data, own code"

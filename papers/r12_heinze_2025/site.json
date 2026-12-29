@@ -1,0 +1,105 @@
+{
+  "published": false,
+  "slug": "women-village-presidents-quota",
+  "short_cite": "Heinze et al. (2025)",
+  "paper_title": "Who Actually Governs? Gender Inequality and Political Representation in Rural India",
+  "journal": "The Journal of Politics 87(2), 819-822",
+  "paper_url": "https://doi.org/10.1086/730746",
+  "theme": "Gender studies",
+  "unit": "village councils",
+  "question": "Who runs the village when the seat is reserved for women?",
+  "main_limit": "The gap compares women elected on a quota with all other presidents, mostly men. It is not the effect of being a woman, and it does not show that quotas fail. The study covers three districts of one state.",
+  "guide": "replicate-village-quota-paper",
+  "one": "Women on reserved seats have less say in their councils. All eight published numbers replicate exactly. The few women who won without a quota have about as little say.",
+  "landing": {
+    "big": "8 of 8",
+    "text": "Women who hold a reserved seat as village president have less say than other presidents. All eight published numbers replicate exactly. This does not show that quotas fail."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Do women on reserved seats have as much say as other village presidents?",
+      "320 village councils in Maharashtra. Half of all seats are reserved for women, by lot.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "-0.105",
+      "Prominent villagers name the president as most influential less often: 63% against 73%.",
+      "Reserved for a woman against not reserved for a woman.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "-0.105",
+      "Our own code gives the same number from the authors' files.",
+      "All eight measures of say match.",
+      "gn"
+    ],
+    [
+      "Women without a quota",
+      "60%",
+      "are named as most influential, close to the 63% of women on reserved seats. Men: 77%.",
+      "Only 39 women won without a quota, so this is a hint.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "The gap is unlikely to be luck, and it may not be special to quotas.",
+      "It does not show that quotas fail. Without one, 23% of presidents are women.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "The gap stays below zero, and shrinks at equal background",
+    "subtitle": "Gap in the share of prominent villagers who name the president as most influential, reserved minus not reserved.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "gap",
+    "se_column": "se",
+    "axis": [
+      -0.2,
+      0.08
+    ],
+    "ticks": [-0.2, -0.1, 0],
+    "headline_check": "Headline",
+    "headline_label": "Our code, authors' data",
+    "rows": [
+      {
+        "check": "Blocks",
+        "label": "Compared inside administrative blocks"
+      },
+      {
+        "check": "Earlier quota",
+        "label": "Equal quota in the previous term"
+      },
+      {
+        "check": "Past terms",
+        "label": "Equal village traits and past women's terms"
+      },
+      {
+        "check": "Background",
+        "label": "President of equal age, schooling and experience"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. The row on village traits and past women's terms was added after the audit. The last row is a description: the quota changes who is elected, so background is part of its effect.",
+    "source": "Data: Heinze, Brulé and Chauchard (2024), Harvard Dataverse HOTD5N, CC0 1.0 (Creative Commons Zero, no rights reserved).",
+    "paper_interval": [
+      -0.167,
+      -0.043
+    ]
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A 2025 study finds that women elected as village president on a reserved seat have less say in their council than other presidents, on all eight measures.",
+    "We ran our own code on the authors' data and got the same eight numbers. The gap stays in every check that keeps the paper's comparison.",
+    "Over all eight measures together, about half of it goes with age, schooling and experience. For the measure in the chart, what remains is too uncertain to size. The 39 women who won without a quota have about as little say. None of this shows that quotas fail."
+  ],
+  "visuals": {
+    "art": "council"
+  }
+}

@@ -1,0 +1,30 @@
+N 320 notables 1956 missing {'sarpanch_nominate_BDO': 0, 'sarpanch_most_influence_gp': 0, 'gs_sarpanch_works_independently': 0, 'self_perception_most_influence': 5, 'most_influential_gd': 0, 'prop_speakingtime_sarpanch': 1, 'sarpanch_spoke_villageneeds': 0, 'sarpanch_spoke_first_responsibilities': 0, 'res_women_2010': 0}
+res_women_2010            0   1
+reservation_women_admin        
+0                        76  97
+1                        98  49
+sarpanch_female            0    1
+reservation_women_admin          
+0                        134   39
+1                          0  147
+blocks 19 {1: 115, 2: 105, 3: 100}
+block  11  12  13  14  15  21  22  23  24  25  31  32  33  34  35  36  37  38  39
+size   23  22  22  23  25  24  25  25  11  20  13  12  10  15   8   9  10   4  19
+sum    11  12  11  12  11  11  12  11   4  10   5   6   4   7   2   6   4   1   7
+councils where current+previous quota exceed reported terms 5 | same if terms exclude the current one 0
+P7 and T5 with the current term taken out
+   sarpanch_nominate_BDO -0.0926 p 0.0024 319
+   sarpanch_most_influence_gp -0.0670 p 0.0490 319
+   gs_sarpanch_works_independentl -0.2592 p 0.0000 319
+   self_perception_most_influence -0.0984 p 0.0434 314
+   most_influential_gd -0.1608 p 0.0015 319
+   prop_speakingtime_sarpanch -0.0859 p 0.0000 318
+   sarpanch_spoke_villageneeds -0.2066 p 0.0001 319
+   sarpanch_spoke_first_responsib -0.1075 p 0.0359 319
+   idx -0.4396 p 0.0000 319
+T5 (array([-0.42500073,  0.0123866 , -0.04165075]), array([0.10001798, 0.03354166, 0.05868189]), array([2.87164420e-05, 7.12173783e-01, 4.78400722e-01]), 320)
+share left, 95%% bootstrap interval sarpanch_most_influence_gp no blocks [-1.09  0.16  0.6 ]
+share left, 95%% bootstrap interval sarpanch_most_influence_gp blocks [-0.32  0.52  0.86]
+share left, 95%% bootstrap interval idx no blocks [0.31 0.54 0.73]
+share left, 95%% bootstrap interval idx blocks [0.44 0.65 0.81]
+women presidents through a quota 0.7903225806451613

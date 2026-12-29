@@ -106,7 +106,9 @@ def load_papers():
             r = res[check]
             return label, int(float(r["N"])), float(r["coef"]), float(r[c["se_column"]]), "ours"
         k = p["cmp"]
-        p["points"] = [("Published in the paper", int(k["paper_n"]), float(k["paper_coef"]), float(k["paper_se"]), "theirs"),
+        # A paper that prints a 95% interval in place of a standard error gives it as `paper_interval` in site.json.
+        se = float(k["paper_se"]) if k["paper_se"] else (c["paper_interval"][1] - c["paper_interval"][0]) / 2 / 1.96
+        p["points"] = [("Published in the paper", int(k["paper_n"]), float(k["paper_coef"]), se, "theirs"),
                        ours(c["headline_check"], c.get("headline_label", "Our rebuild"))] + [ours(r["check"], r["label"]) for r in c["rows"]]
         papers.append(p)
     papers.sort(key=lambda p: p["published_date"], reverse=True)

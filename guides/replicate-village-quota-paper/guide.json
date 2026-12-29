@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-village-quota-paper",
+  "title": "How to test a gap by drawing the lot again: women village presidents in India",
+  "short": "Test a gap with a new draw",
+  "facts": "Five steps, two small files, one short script",
+  "main_trap": "Six people from one village are not six separate villages. Average them first.",
+  "summary": "Rebuild one number of Heinze, Brulé and Chauchard (2025) on your own computer, then test it by drawing the lot again 10,000 times. You need a download of less than 1 MB (megabyte) and about 30 lines of Python.",
+  "data_url": "https://doi.org/10.7910/DVN/HOTD5N",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

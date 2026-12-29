@@ -1,5 +1,29 @@
 [
   {
+    "slug": "village-presidents-chair-say",
+    "short": "She has the chair. The say?",
+    "youtube": "",
+    "title": "She has the chair. Who has the say? Women village presidents in India, checked",
+    "published_date": "2026-12-30",
+    "seconds": 70,
+    "image": "video-village-presidents-chair-say.webp",
+    "text": "We rebuilt a 2025 result on women village presidents, then asked whether luck or the quota could explain it.",
+    "paper": "women-village-presidents-quota",
+    "transcript": "In half of Maharashtra's village councils, the president must be a woman. She has the chair. But does she have the say? A study from 2025 asked in 320 villages. Which seats are reserved is decided by lot. So the two kinds of council can be compared. It measured each president's influence in eight ways. On reserved seats, all eight are lower. We ran it with our own code, and all eight numbers match. Prominent villagers call the president the most influential person less often. 63% against 73%. Could that be luck? We drew the lot again, ten thousand times. A gap this large came up in fewer than one in a thousand. But is it the quota? Thirty nine women won without one. Their say is about as low. It is a small group, so this is a hint, not a proof. About half of the gap goes with age, schooling and experience. The other half does not. This does not show that quotas fail. Without a quota, only about one president in four is a woman. And it is not the effect of being a woman. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "test-gap-draw-lot-again",
+    "short": "Is a gap real or luck?",
+    "youtube": "",
+    "title": "Is a gap real or luck? Test it by drawing the lot again",
+    "published_date": "2026-12-30",
+    "seconds": 65,
+    "image": "video-test-gap-draw-lot-again.webp",
+    "text": "Match a published gap with two small files, then draw the lot again 10,000 times.",
+    "guide": "replicate-village-quota-paper",
+    "transcript": "You find a gap between two groups. Could it be luck? Here is a test you can do yourself. Five short steps, with two small files. Step one. Get the paper and the data. The study asks if women on reserved seats have less say in their village council. The number to match is minus 0.105. Step two. One number per village. About six people answered in each. They judge the same president, so average them first. Step three. Match the number. The paper says minus 0.105. We get minus 0.105. Step four. Draw the lot again. Shuffle which villages have the reserved seat, and measure the gap. Do it ten thousand times. Only two draws were as large as the real gap. So luck is a poor explanation. Step five. Ask who is being compared. Women who won without a quota get about the same score as women on reserved seats. So luck is unlikely. But that does not tell you the real cause. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "old-battles-random-maps",
     "short": "Which map of India is real?",
     "youtube": "",

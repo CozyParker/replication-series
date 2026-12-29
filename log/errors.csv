@@ -79,3 +79,14 @@ r11-10,r11,2026-12-29,before,Wrong statement,"Said that the paper's land tax res
 r11-11,r11,2026-12-29,before,Credit missing,Presented the test without each state as our addition. The authors ran it themselves.,audit,Fixed before publication.
 r11-12,r11,2026-12-29,before,Limit left out,"The texts for the guide video did not say that the link misses the strictest test by state, and did not name the earlier replication.",audit,Fixed before publication.
 r11-13,r11,2026-12-29,before,No public code,The figures for randomly placed battles had no code in the public files.,audit,Fixed before publication.
+r12-01,r12,2026-12-29,before,Wrong count,The draft said that the survey staff judged three of the eight measures. They judged four.,self,Fixed before publication.
+r12-02,r12,2026-12-29,before,Wrong variable,"Called a count of women's terms ""earlier"". It almost certainly includes the current term, so one check held equal a part of the quota itself.",audit,Fixed before publication.
+r12-03,r12,2026-12-29,before,Wrong statement,Said that the gap is not smaller for presidents with political experience. That fails for one of eight measures. The authors' closest table on this (G.13) was left out.,audit,Fixed before publication.
+r12-04,r12,2026-12-29,before,Overstated,Said that for the headline measure most of the gap goes with background. The interval still allows most of the gap to remain.,audit,Fixed before publication.
+r12-05,r12,2026-12-29,before,Conflict not stated,"Did not say that the paper describes the draw as made with replacement, which the file does not fit.",audit,Fixed before publication.
+r12-06,r12,2026-12-29,before,Limit left out,Did not say that three parts of the authors' appendix could not be read.,audit,Fixed before publication.
+r12-07,r12,2026-12-29,before,Wrong statement,Quoted the paper as saying that almost all women presidents come through quotas. It says the vast majority; in the file it is 79%.,audit,Fixed before publication.
+r12-08,r12,2026-12-29,before,Misleading wording,"Used ""open seats"" for seats not reserved for women. In India the word also stands for a caste category.",audit,Fixed before publication.
+r12-09,r12,2026-12-29,before,Rule missed,One look added after the results was not named in the write-up.,audit,Fixed before publication.
+r12-10,r12,2026-12-29,before,Wrong statement,The guide draft said that luck explains a gap if many new draws are as large. It only could explain it.,audit,Fixed before publication.
+r12-11,r12,2026-12-29,before,Misleading wording,"The post and the page did not say that ""about half of the gap goes with background"" is for all eight measures together, not for the headline measure.",audit,Fixed before publication.
