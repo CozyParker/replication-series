@@ -1,0 +1,187 @@
+1
+00:00:00,500 --> 00:00:03,340
+India built roads to thousands of villages.
+
+2
+00:00:03,340 --> 00:00:04,700
+A well-known study says
+
+3
+00:00:04,700 --> 00:00:06,860
+9 in every 100 workers
+
+4
+00:00:06,860 --> 00:00:08,316
+then left farm work.
+
+5
+00:00:08,486 --> 00:00:10,046
+We checked a second census.
+
+6
+00:00:10,046 --> 00:00:12,126
+Same villages. Same roads.
+
+7
+00:00:12,126 --> 00:00:13,006
+It says 1.
+
+8
+00:00:13,006 --> 00:00:14,610
+So where did the other 8 go?
+
+9
+00:00:15,130 --> 00:00:16,370
+First, how do you measure
+
+10
+00:00:16,370 --> 00:00:17,490
+what a road does?
+
+11
+00:00:17,490 --> 00:00:19,010
+The programme gave priority
+
+12
+00:00:19,010 --> 00:00:21,438
+to villages above a population line.
+
+13
+00:00:21,558 --> 00:00:23,598
+So compare villages just above the line
+
+14
+00:00:23,598 --> 00:00:25,438
+with villages just below.
+
+15
+00:00:25,438 --> 00:00:27,038
+Nearly the same village.
+
+16
+00:00:27,038 --> 00:00:28,729
+Very different odds of a road.
+
+17
+00:00:29,149 --> 00:00:31,349
+We ran that test on the study's own data,
+
+18
+00:00:31,349 --> 00:00:32,709
+with our own code.
+
+19
+00:00:32,709 --> 00:00:35,589
+11,432 villages.
+
+20
+00:00:35,589 --> 00:00:37,749
+The study says 9.2.
+
+21
+00:00:37,749 --> 00:00:39,312
+We get 9.2.
+
+22
+00:00:39,632 --> 00:00:41,192
+Then we changed one thing.
+
+23
+00:00:41,192 --> 00:00:42,712
+We counted the farm workers
+
+24
+00:00:42,712 --> 00:00:46,072
+with the 2011 Population Census instead.
+
+25
+00:00:46,072 --> 00:00:47,992
+The fall is 1.2.
+
+26
+00:00:47,992 --> 00:00:49,368
+And it could be zero.
+
+27
+00:00:49,788 --> 00:00:50,868
+Here is the clue.
+
+28
+00:00:50,868 --> 00:00:52,468
+Take 100 workers.
+
+29
+00:00:52,468 --> 00:00:53,428
+In both sources,
+
+30
+00:00:53,428 --> 00:00:55,433
+about 43 are cultivators.
+
+31
+00:00:55,603 --> 00:00:57,483
+Now look at hired farm workers.
+
+32
+00:00:57,483 --> 00:00:59,323
+The Census finds 41.
+
+33
+00:00:59,323 --> 00:01:01,233
+The study's data has 5.
+
+34
+00:01:01,553 --> 00:01:03,273
+Many of them may be in that data,
+
+35
+00:01:03,273 --> 00:01:05,113
+listed only as labourers.
+
+36
+00:01:05,113 --> 00:01:06,153
+That is our reading.
+
+37
+00:01:06,153 --> 00:01:07,859
+We have not asked the authors.
+
+38
+00:01:08,279 --> 00:01:09,599
+So is the study wrong?
+
+39
+00:01:09,599 --> 00:01:10,879
+We cannot say that.
+
+40
+00:01:10,879 --> 00:01:12,319
+The gap between the two answers
+
+41
+00:01:12,319 --> 00:01:13,669
+could still be chance.
+
+42
+00:01:13,989 --> 00:01:15,389
+What we can say is this.
+
+43
+00:01:15,389 --> 00:01:17,069
+One count shows a clear fall.
+
+44
+00:01:17,069 --> 00:01:18,238
+The other does not.
+
+45
+00:01:18,758 --> 00:01:20,318
+The full write-up, the code,
+
+46
+00:01:20,318 --> 00:01:21,118
+and every limit
+
+47
+00:01:21,118 --> 00:01:22,308
+are on our website.
