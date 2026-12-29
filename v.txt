@@ -1,0 +1,9 @@
+A well-known study says 9 in every 100 workers left farm work after their village got a road.
+
+We counted again with a second census, in the same villages. The answer was 1, and it could be zero.
+
+So where did the other 8 go? The video follows the numbers.
+
+Our website holds our replications of published economics papers, our tracker of Indian economic data and our guides, with sources and limits.
+IED Research: https://cozyparker.github.io/replication-series/
+Full write-up of this paper: https://cozyparker.github.io/replication-series/rural-roads-farm-work/
