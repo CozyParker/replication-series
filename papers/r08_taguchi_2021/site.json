@@ -9,6 +9,7 @@
   "question": "Are projects backed by development banks larger?",
   "main_limit": "It is an association: banks may pick projects that are already large. In dollars, the gap is at the edge of the 5% significance level (p = 0.050), and without Brazil it is not significant (p = 0.16).",
   "one": "Backed projects are larger. How much depends on the scale used. Without Brazil the gap is not significant.",
+  "landing": {"big": "24% larger", "text": "Yes in our data, and in the paper. Without Brazil, the gap is no longer statistically significant."},
   "cards": [
     ["The question", "", "Development banks back some infrastructure projects. Are those projects larger than the rest?", "", ""],
     ["What the paper found", "17%", "Backed projects are about 17% larger.", "That is the usual reading of the published estimate, 0.157.", "dk"],

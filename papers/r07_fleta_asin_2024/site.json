@@ -9,6 +9,7 @@
   "question": "Does more risk for the company bring more private money?",
   "main_limit": "The link depends on Brazil. Without it the estimate falls to 0.067 and is not significant at the 5% level (p = 0.08).",
   "one": "The published number is rebuilt exactly. Nine Brazilian utilities carry it.",
+  "landing": {"big": "Exact match", "text": "We got the published number, 0.359. It rests mainly on nine Brazilian power companies."},
   "cards": [
     ["The question", "", "Governments sign green energy contracts with private companies. Some contracts hand the company more of the risk. Does more private money follow?", "", ""],
     ["What the paper found", "0.359", "Yes: contracts with more risk for the company go with more private investment.", "This is the estimated link for one step up a 10-step risk scale.", "dk"],

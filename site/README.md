@@ -28,6 +28,7 @@ After the video is public on YouTube, add an entry at the top of `site/videos.js
 `app.css` and `app.js` add the bottom tabs, the Today and Saved pages, study cards, saving, following, sharing and offline reading (`sw.js`). `landing.html` is the main address; the app opens on `/today/`. Saved items stay in the reader's browser.
 
 - A new replication needs `one` (one line with the main limit) and `cards` (five: heading, large figure, sentence, small line, colour `dk`, `gn` or empty) in its `site.json`. Check each card against the result tables. The first paper whose `visuals.dots` has a `headline` opens Today.
+- The landing page fills itself on every build: the three newest replications, the latest figures, every video, up to four guides and a link to the newest correction. A new replication needs `landing` in its `site.json`: `big` (two to four words) and `text` (the result and its main limit). The build stops without it.
 - After each macro post, set the next expected date in `macro/releases.json`. A past date is hidden from readers.
 - A new video needs a `short` title in `videos.json`.
 - `goatcounter` in `site.json` is the GoatCounter code. Empty means no visits are counted. Before setting it, say so on the About page.

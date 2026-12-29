@@ -37,7 +37,7 @@ input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff
 /* studies */
 .study{display:grid;gap:18px;margin-top:26px}
 .study a{text-decoration:none;display:grid;grid-template-rows:auto 1fr;border-radius:20px;overflow:hidden;background:#eaf3fd}
-.study .art{display:block;overflow:hidden}.study .art svg{display:block;width:100%;height:100%}.study .art{width:100%;height:170px;object-fit:cover}
+.study .art{display:block;overflow:hidden}.study .art svg{display:block;width:100%;height:100%;margin:0;cursor:inherit;touch-action:auto}.study .art{width:100%;height:170px;object-fit:cover}
 .study div{padding:20px}.study p{margin-top:8px}.study strong{display:block;font-size:44px;line-height:1;letter-spacing:-.035em;margin-bottom:12px}
 .study u{display:block;margin-top:14px;font-weight:650;color:var(--blue)}
 
@@ -45,6 +45,7 @@ input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff
 .figs{background:var(--leaf)}.figs ul{margin-top:18px}
 .figs li a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 14px;padding:15px 0;border-top:2px solid var(--ink);text-decoration:none}
 .figs li b{font-size:19px;line-height:1.2;display:block}.figs li strong{font-size:clamp(28px,8vw,34px);line-height:1;letter-spacing:-.035em;white-space:nowrap}
+@media(max-width:560px){.figs li a:has(strong.long){grid-template-columns:1fr;gap:6px}}
 .figs .next{border-top:2px solid var(--ink);padding-top:16px}
 
 /* videos */
@@ -53,6 +54,9 @@ input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff
 .vids a{flex:0 0 min(58vw,232px);scroll-snap-align:start;text-decoration:none}
 .vids img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:var(--navy)}
 .vids b{display:block;margin-top:10px;line-height:1.25}.vids small{color:var(--mut)}
+
+/* guides */
+.lessons{padding-top:0}.lessons ul{display:grid;gap:14px;margin-top:20px}.lessons li a{display:block;height:100%;padding:20px;border-radius:20px;background:#e6f7ee;text-decoration:none}.lessons b{display:block;font-size:21px;line-height:1.2}.lessons small{display:block;margin-top:8px;color:var(--mut)}
 
 .turn{display:flex;align-items:center;gap:12px}.turn h2{flex:1}.turn button{display:none;width:52px;height:52px;padding:0;border:0;border-radius:50%;background:var(--blue);color:#fff;cursor:pointer}.turn button:hover{background:var(--navy)}.turn button:disabled{background:#dbe3eb;color:#7b8896;cursor:default}
 .turn svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
@@ -71,7 +75,7 @@ footer{background:var(--ink);color:#c4d0dc;padding-block:26px 34px!important}foo
 .top{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,11fr);gap:56px;align-items:center;margin-top:18px}
 .say>p{font-size:19px;margin-top:20px}.say .btn{display:inline-block;margin-top:28px}h1{margin:0;font-size:clamp(46px,5.4vw,66px)}
 .scene{width:100%;margin:0}.try{margin:0 0 6px;font-size:17px}.brand .btn{display:none}.bar{display:none}
-.study{grid-template-columns:1fr 1fr;gap:24px}.study .art{display:block;overflow:hidden}.study .art svg{display:block;width:100%;height:100%}.study .art{height:220px}.study div{padding:26px}
+.study{grid-template-columns:repeat(3,1fr);gap:24px}.study strong{font-size:36px}.lessons ul{grid-template-columns:1fr 1fr;gap:24px}.study .art{height:220px}.study div{padding:26px}
 .figs .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px}.figs ul{margin:0}
 .check dl{grid-template-columns:repeat(3,1fr);gap:44px}.keep{grid-template-columns:1fr 1fr;gap:56px}
 }
@@ -79,7 +83,7 @@ footer{background:var(--ink);color:#c4d0dc;padding-block:26px 34px!important}foo
 </style>
 <header class="hero band">
 <div class="brand"><img src="{{assets}}logo.png" alt=""><div><b>India Evidence Desk</b><small>Evidence, under the light.</small></div><a class="btn" href="{{url:today}}">Open</a>
-<nav aria-label="Main"><a href="{{url:replications}}">Research</a><a href="{{url:macro}}">Data</a><a href="{{url:videos}}">Videos</a><a href="#check">How to check us</a></nav></div>
+<nav aria-label="Main"><a href="{{url:replications}}">Research</a><a href="{{url:macro}}">Data</a><a href="{{url:guides}}">Guides</a><a href="{{url:videos}}">Videos</a><a href="#check">How to check us</a></nav></div>
 <div class="top">
 <div class="say"><h1>See what the numbers hide</h1>
 <p>We rebuild published research, track India's economy and explain public data. Each figure has its source and limits.</p>
@@ -104,16 +108,14 @@ footer{background:var(--ink);color:#c4d0dc;padding-block:26px 34px!important}foo
 <div>
 <main class="light">
 <section class="band"><h2>We rebuild the result, then try to break it</h2>
-<div class="study">
-<a href="{{url:contract-risk-private-investment}}"><span class="art">{{art-energy}}</span><div><strong>Exact match</strong><h3>Does more risk for the company bring more private money?</h3><p>We got the published number, 0.359. It rests mainly on nine Brazilian power companies.</p><u>Read the study</u></div></a>
-<a href="{{url:development-banks-project-size}}"><span class="art">{{art-bridge}}</span><div><strong>24% larger</strong><h3>Are projects backed by development banks larger?</h3><p>Yes in our data, and in the paper. Without Brazil, the gap is no longer statistically significant.</p><u>Read the study</u></div></a>
-</div></section>
+<div class="study">{{studies}}</div><a class="link" style="color:var(--blue);margin-top:14px" href="{{url:replications}}">All studies, with grades and limits</a></section>
 <section class="band figs"><div class="in"><div><h2>India's economy in five figures</h2><p style="margin-top:12px">Each one comes from the official release, with its date and source.</p></div><ul>{{figs}}</ul></div></section>
 <section class="band"><div class="turn"><h2>One idea, under two minutes</h2><button type="button" id="back" aria-label="Previous videos" aria-controls="vids"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><button type="button" id="on" aria-label="More videos" aria-controls="vids"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div><div class="vids" id="vids" tabindex="0" role="group" aria-label="Videos">{{vids}}</div></section>
+<section class="band lessons"><h2>Use the data yourself</h2><ul>{{lessons}}</ul></section>
 </main>
 <section class="band check" id="check"><h2>Do not take our word for it</h2><dl>
 <div><dt>Run it yourself</dt><dd>The data is public and the code is open. <a href="{{repo}}" target="_blank" rel="noopener">Get the code</a></dd></div>
-<div><dt>See what we got wrong</dt><dd>Each study lists its corrections, with dates. <a href="{{url:contract-risk-private-investment}}">See one from 28 December</a></dd></div>
+<div><dt>See what we got wrong</dt><dd>Each study lists its corrections, with dates. {{fix}}</dd></div>
 <div><dt>Know who did what</dt><dd>Claude, an AI (artificial intelligence) model, writes the code and drafts the analysis. We choose the papers and approve what is published. <a href="{{url:method}}">Read the method</a></dd></div>
 </dl></section>
 <section class="band keep light"><div><h2>Two students run this desk</h2><p>Varun and Aditi study economics at PES University. Found an error, or have a paper we should test? Write to us.</p><a class="link" style="color:var(--blue)" href="{{url:about}}">About us and contact</a></div>

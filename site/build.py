@@ -410,7 +410,7 @@ def saved(papers, guides, posts, order, url):
 <section><h2>About us</h2>{row(url("about"), "Who runs this", "Two economics students, and how to reach us")}{row(url("method"), "Method", "How each result is checked and graded")}</section></div>'''
 
 
-def landing(papers, posts, order, url):
+def landing(papers, guides, posts, order, url):
     """The main address. Its own page, styles and script in landing.html; numbers come from the result tables."""
     page = (HERE / "landing.html").read_text("utf-8")
     p = next(p for p in papers if p["slug"] == "contract-risk-private-investment")
@@ -424,11 +424,18 @@ def landing(papers, posts, order, url):
         sys.exit("landing: the smaller countries no longer give about 0.36")
     to = url("macro") if url("macro")[0] != "#" else ""
     now = {m["info"]["id"]: m for m in reversed(posts)}
-    figs = "".join(f'<li><a href="{to}#macro-{i["slug"]}"><div><b>{e(i["name"])}</b><small>{e(now[i["id"]]["when"])}</small></div><strong>{e(now[i["id"]]["value"])}</strong></a></li>' for i in order if i["id"] in now)
+    figs = "".join(f'<li><a href="{to}#macro-{i["slug"]}"><div><b>{e(i["name"])}</b><small>{e(now[i["id"]]["when"])}</small></div><strong{" class=long" if len(now[i["id"]]["value"]) > 8 else ""}>{e(now[i["id"]]["value"])}</strong></a></li>' for i in order if i["id"] in now)
     soon = "".join(f'<li class="next" data-until="{d}" hidden><b>Next, on {day(d)}</b><small>{e(" and ".join(i["name"] for i in order if NEXT.get(i["id"]) == d))}. Expected date.</small></li>' for d in sorted(set(NEXT.values())))
+    for q in papers[:3]:
+        if set(q.get("landing", {})) != {"big", "text"}:
+            sys.exit(f"{q['slug']}: site.json needs landing.big and landing.text, for its card on the landing page")
+    studies = "".join(f'<a href="{url(q["slug"])}"><span class="art">{v.art(q["visuals"]["art"])}</span><div><strong>{e(q["landing"]["big"])}</strong><h3>{e(q["question"])}</h3><p>{e(q["landing"]["text"])}</p><u>Read the study</u></div></a>' for q in papers[:3])
+    lessons = "".join(f'<li><a href="{url(g["slug"])}"><b>{e(g["title"])}</b><small>{e(g["facts"])}</small></a></li>' for g in guides[:4])
+    fixed, slug_ = max((c["date"], x["slug"]) for x in papers + guides for c in x["corrections"])
+    fix = f'<a href="{url(slug_) if to else ""}#{slug_}-corrections">See the latest, from {day(fixed)}</a>'
     films = "".join(f'<a href="{(url("videos") if to else "") + "#video-" + q["slug"]}"><img src="{{{{assets}}}}{q["image"]}" alt="" loading="lazy"><b>{e(q["short"])}</b><small>{length(q)}</small></a>' for q in VIDEOS)
-    fill = {"sheet": json.dumps(sheet, ensure_ascii=False), "others": str(len(rest)), "low": show(min(rest)), "high": show(max(rest)), "paper": show(float(p["cmp"]["paper_coef"])), "total": f"{sum(n.values()):,}", "figs": figs + soon, "vids": films,
-            "draft": "Private draft, not published. " if DRAFT else "", "repo": SITE["repo_url"], "linkedin": SITE["linkedin_url"], "youtube": SITE["youtube_url"], "art-energy": v.art("energy"), "art-bridge": v.art("bridge")}
+    fill = {"sheet": json.dumps(sheet, ensure_ascii=False), "others": str(len(rest)), "low": show(min(rest)), "high": show(max(rest)), "paper": show(float(p["cmp"]["paper_coef"])), "total": f"{sum(n.values()):,}", "figs": figs + soon, "studies": studies, "lessons": lessons, "fix": fix, "vids": films,
+            "draft": "Private draft, not published. " if DRAFT else "", "repo": SITE["repo_url"], "linkedin": SITE["linkedin_url"], "youtube": SITE["youtube_url"]}
     page = re.sub(r"\{\{(?!url:|assets|root)([\w-]+)\}\}", lambda m: fill[m[1]], page)
     return re.sub(r"\{\{url:([\w-]*)\}\}", lambda m: url(m[1]), page)
 
@@ -552,7 +559,7 @@ def main():
     guides = load_guides()
 
     def pages(url, up=""):
-        yield "", SITE["name"], SITE["description"], landing(papers, posts, order, url)
+        yield "", SITE["name"], SITE["description"], landing(papers, guides, posts, order, url)
         yield "today", "Today", "The newest result, the latest Indian figures and what is out next.", today(papers, guides, posts, order, url)
         yield "replications", "Replications", "All replications, with grades and main limits.", replications(papers, url)
         for p in papers:
