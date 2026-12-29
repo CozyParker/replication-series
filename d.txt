@@ -1,0 +1,32 @@
+You can rebuild a result from a top economics journal on your own computer, and match it exactly. Then you can test it with one more file, and see a very different answer. This video shows how, using a study from 2020 on new village roads in India.
+
+THE QUESTION
+India built paved roads to thousands of villages that had none. The study asks whether workers then left farm work. We rebuild its main number, step by step, and then count the farm workers a second way.
+
+STEP ONE: GET THE PAPER AND THE DATA
+Find the exact number you want to match before you do anything else. Then download the authors' file. It is free, but you need an account on the openICPSR website. Write down what could be wrong before you see any result.
+
+STEP TWO: FIND THE FAIR COMPARISON
+The road programme gave priority to villages above a population line. A village just above the line and a village just below are much alike, but their chances of a road differ. So compare those two groups. Then check that the line really changed the chance of a road.
+
+STEP THREE: MATCH THE NUMBER
+Being above the line does not guarantee a road. So first use the line to predict who got a road. Then see how farm work changes with that prediction. Our number is the same as the paper's.
+
+STEP FOUR: STRESS IT
+Let villages in the same district move together, and see how much wider the range gets. Then leave out one state at a time. A result can match exactly and still be fragile, and you should say so.
+
+STEP FIVE: COUNT THE WORKERS AGAIN
+The 2011 Population Census also counts farm workers. Join it to the same villages and change nothing else. The fall is much smaller, and it could be zero.
+
+STEP SIX: SAY WHAT IT MEANS
+A match shows that the number follows from the data. It does not show that the number is right. The gap between the two counts could still be chance. So the result is not confirmed, and it is not ruled out.
+
+WHAT YOU NEED
+Python, with three free packages: pandas, numpy and scipy. You also need three data files. The script has about 40 lines and runs in about ten seconds. You can copy every line of it from the guide on our website. AI (artificial intelligence) wrote the code.
+
+ABOUT US
+India Evidence Desk rebuilds published economics papers, tracks Indian economic data and writes guides. Our website, IED Research, holds the full guide, with the code, the sources and the limits. The links are in our posts on LinkedIn, on the India Evidence Desk page.
+
+CREDITS
+Paper: Asher and Novosad (2020), "Rural Roads and Local Economic Development", American Economic Review 110(3), 797-823.
+Data: Asher and Novosad (2020), openICPSR 109703, version 2; SHRUG 2.2 (Socioeconomic High-resolution Rural-Urban Geographic Platform for India), Development Data Lab, CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike) licence.
