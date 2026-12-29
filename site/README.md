@@ -33,3 +33,7 @@ After the video is public on YouTube, add an entry at the top of `site/videos.js
 - A new video needs a `short` title in `videos.json`.
 - `goatcounter` in `site.json` is the GoatCounter code. Empty means no visits are counted. Before setting it, say so on the About page.
 - The build stops if the first view of a page is above 100 KB compressed.
+
+## Children's edition
+
+A paper can have a `children/` folder with `index.html` (two reading levels) and `facts.csv` (every number the level text may use, with its source). The build copies the page to `<slug>/children/` and links it from the paper's page. Run `python site/check_children.py papers/<paper>/children` first; it must print PASS. It tests English reading grade, length and numbers, not meaning. These pages load nothing from other sites and carry no login or visit counter. If a correction changes the paper's page, change the children's page too.

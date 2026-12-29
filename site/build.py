@@ -445,6 +445,8 @@ def links(p, url):
     out = f'<a href="{e(p["linkedin_url"])}">LinkedIn post</a>' if p["linkedin_url"] else ""
     if p.get("guide") in {g["slug"] for g in load_guides()}:
         out += f'<a href="{url(p["guide"])}">Replicate it yourself</a>'
+    if (p["dir"] / "children" / "index.html").exists():
+        out += f'<a href="{url(p["slug"] + "/children")}">Children\'s edition (draft)</a>'
     return out + (f'<a href="{url(p["story"]["slug"])}">How we chose it</a>' if "story" in p else "")
 
 
@@ -609,6 +611,11 @@ def main():
     for i in order:
         if i["id"] in NEXT:
             (out / "macro" / f'release-{i["slug"]}.ics').write_text(calendar(i), "utf-8", newline="")
+    for p in papers:                                        # a page of its own, with no site scripts and no visit counter
+        kids = p["dir"] / "children" / "index.html"
+        if kids.exists():
+            (out / p["slug"] / "children").mkdir()
+            shutil.copy(kids, out / p["slug"] / "children")
     icons = [{"src": f"assets/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": "any maskable"} for n in (192, 512)]
     (out / "site.webmanifest").write_text(json.dumps({"name": SITE["name"], "short_name": "Evidence Desk", "description": SITE["description"], "id": "./", "start_url": "./today/", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#123f7d", "icons": icons}), "utf-8")
     stamp = hashlib.sha256(b"".join(f.read_bytes() for f in sorted(out.rglob("*.html")))).hexdigest()[:12]
