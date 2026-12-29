@@ -1,0 +1,375 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,"night accidents a day, rotating checkpoints",-0.0116,0.0038,4724,-0.0116,0.0038,4724,True,True,1.0,Exact,"Table 4, column 3",raw daily and monthly files and own code; judged at four decimals
+P1,column 1: on b,-0.0023,,,-0.00227,,,True,,0.985,Exact,Table 3,judged at the printed digits
+P1,column 1: on se,0.0049,,,0.00495,,,True,,1.01,Exact,Table 3,judged at the printed digits
+P1,column 2: on b,-0.0049,,,-0.00493,,,True,,1.006,Exact,Table 3,judged at the printed digits
+P1,column 2: on se,0.0038,,,0.0038,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,column 3: on b,-0.0069,,,-0.0069,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 3: on se,0.0034,,,0.00341,,,True,,1.004,Exact,Table 3,judged at the printed digits
+P1,column 4: on b,-0.0045,,,-0.00451,,,True,,1.002,Exact,Table 3,judged at the printed digits
+P1,column 4: on se,0.0026,,,0.00255,,,True,,0.981,Exact,Table 3,judged at the printed digits
+P1,column 5: on b,0.0018,,,0.0018,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 5: on se,0.0045,,,0.00449,,,True,,0.998,Exact,Table 3,judged at the printed digits
+P1,column 6: on b,-0.0037,,,-0.0037,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,column 6: on se,0.0035,,,0.00352,,,True,,1.005,Exact,Table 3,judged at the printed digits
+P1,column 1: team_on b,-0.0002,,,-0.00021,,,True,,1.032,Exact,Table 3,judged at the printed digits
+P1,column 1: team_on se,0.0056,,,0.00556,,,True,,0.993,Exact,Table 3,judged at the printed digits
+P1,column 2: team_on b,0.003,,,0.003,,,True,,0.999,Exact,Table 3,judged at the printed digits
+P1,column 2: team_on se,0.0044,,,0.0044,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 3: team_on b,0.0029,,,0.0029,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 3: team_on se,0.0033,,,0.00326,,,True,,0.989,Exact,Table 3,judged at the printed digits
+P1,column 4: team_on b,0.0012,,,0.00119,,,True,,0.995,Exact,Table 3,judged at the printed digits
+P1,column 4: team_on se,0.0029,,,0.00285,,,True,,0.984,Exact,Table 3,judged at the printed digits
+P1,column 5: team_on b,-0.0008,,,-0.00083,,,True,,1.036,Exact,Table 3,judged at the printed digits
+P1,column 5: team_on se,0.0051,,,0.00512,,,True,,1.004,Exact,Table 3,judged at the printed digits
+P1,column 6: team_on b,0.0033,,,0.00328,,,True,,0.994,Exact,Table 3,judged at the printed digits
+P1,column 6: team_on se,0.004,,,0.004,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,"column 1: R-squared, adjusted",0.508,,,0.50837,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,"column 2: R-squared, adjusted",0.299,,,0.29854,,,True,,0.998,Exact,Table 3,judged at the printed digits
+P1,"column 3: R-squared, adjusted",0.329,,,0.32943,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,"column 4: R-squared, adjusted",0.194,,,0.19421,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,"column 5: R-squared, adjusted",0.402,,,0.40242,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,"column 6: R-squared, adjusted",0.194,,,0.19406,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 1: mean without checkpoints,0.118,,,0.11773,,,True,,0.998,Exact,Table 3,judged at the printed digits
+P1,column 2: mean without checkpoints,0.045,,,0.04538,,,True,,1.008,Exact,Table 3,judged at the printed digits
+P1,column 3: mean without checkpoints,0.033,,,0.03298,,,True,,0.999,Exact,Table 3,judged at the printed digits
+P1,column 4: mean without checkpoints,0.016,,,0.0165,,,True,,1.031,Exact,Table 3,judged at the printed digits
+P1,column 5: mean without checkpoints,0.085,,,0.08511,,,True,,1.001,Exact,Table 3,judged at the printed digits
+P1,column 6: mean without checkpoints,0.029,,,0.02933,,,True,,1.011,Exact,Table 3,judged at the printed digits
+P1,column 1: rows,5090.0,,,5090.0,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 2: rows,5090.0,,,5090.0,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 3: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 4: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 5: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 6: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 3,judged at the printed digits
+P1,column 1: fixed_on b,-0.0015,,,-0.0015,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,column 1: fixed_on se,0.0048,,,0.00475,,,True,,0.99,Exact,Table 4,judged at the printed digits
+P1,column 2: fixed_on b,-0.0053,,,-0.00528,,,True,,0.995,Exact,Table 4,judged at the printed digits
+P1,column 2: fixed_on se,0.0036,,,0.00365,,,True,,1.013,Exact,Table 4,judged at the printed digits
+P1,column 3: fixed_on b,-0.0027,,,-0.00272,,,True,,1.007,Exact,Table 4,judged at the printed digits
+P1,column 3: fixed_on se,0.0039,,,0.00387,,,True,,0.992,Exact,Table 4,judged at the printed digits
+P1,column 4: fixed_on b,-0.0035,,,-0.00347,,,True,,0.99,Exact,Table 4,judged at the printed digits
+P1,column 4: fixed_on se,0.0027,,,0.0027,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 5: fixed_on b,0.0008,,,0.00081,,,True,,1.008,Exact,Table 4,judged at the printed digits
+P1,column 5: fixed_on se,0.0048,,,0.00479,,,True,,0.999,Exact,Table 4,judged at the printed digits
+P1,column 6: fixed_on b,-0.0026,,,-0.00264,,,True,,1.016,Exact,Table 4,judged at the printed digits
+P1,column 6: fixed_on se,0.0031,,,0.00312,,,True,,1.007,Exact,Table 4,judged at the printed digits
+P1,column 7: fixed_on b,-0.001,,,-0.001,,,True,,1.003,Exact,Table 4,judged at the printed digits
+P1,column 7: fixed_on se,0.0032,,,0.00323,,,True,,1.011,Exact,Table 4,judged at the printed digits
+P1,column 1: rot_on b,0.0055,,,0.00554,,,True,,1.007,Exact,Table 4,judged at the printed digits
+P1,column 1: rot_on se,0.0057,,,0.00566,,,True,,0.994,Exact,Table 4,judged at the printed digits
+P1,column 2: rot_on b,-0.0019,,,-0.00192,,,True,,1.013,Exact,Table 4,judged at the printed digits
+P1,column 2: rot_on se,0.0044,,,0.00443,,,True,,1.007,Exact,Table 4,judged at the printed digits
+P1,column 4: rot_on b,-0.0057,,,-0.00569,,,True,,0.998,Exact,Table 4,judged at the printed digits
+P1,column 4: rot_on se,0.0032,,,0.00323,,,True,,1.009,Exact,Table 4,judged at the printed digits
+P1,column 5: rot_on b,-0.0115,,,-0.01151,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,column 5: rot_on se,0.0046,,,0.00465,,,True,,1.01,Exact,Table 4,judged at the printed digits
+P1,column 6: rot_on b,-0.0058,,,-0.00581,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,column 6: rot_on se,0.0037,,,0.0037,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,column 7: rot_on b,-0.0048,,,-0.00476,,,True,,0.991,Exact,Table 4,judged at the printed digits
+P1,column 7: rot_on se,0.0033,,,0.00327,,,True,,0.992,Exact,Table 4,judged at the printed digits
+P1,column 1: team_on b,-0.0014,,,-0.00137,,,True,,0.98,Exact,Table 4,judged at the printed digits
+P1,column 1: team_on se,0.0052,,,0.00522,,,True,,1.003,Exact,Table 4,judged at the printed digits
+P1,column 2: team_on b,0.003,,,0.00302,,,True,,1.007,Exact,Table 4,judged at the printed digits
+P1,column 2: team_on se,0.0041,,,0.00407,,,True,,0.992,Exact,Table 4,judged at the printed digits
+P1,column 3: team_on b,0.0036,,,0.00359,,,True,,0.997,Exact,Table 4,judged at the printed digits
+P1,column 3: team_on se,0.0032,,,0.00323,,,True,,1.008,Exact,Table 4,judged at the printed digits
+P1,column 4: team_on b,0.0014,,,0.00137,,,True,,0.976,Exact,Table 4,judged at the printed digits
+P1,column 4: team_on se,0.0029,,,0.00286,,,True,,0.985,Exact,Table 4,judged at the printed digits
+P1,column 5: team_on b,0.0035,,,0.00348,,,True,,0.995,Exact,Table 4,judged at the printed digits
+P1,column 5: team_on se,0.0032,,,0.0032,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 6: team_on b,0.0013,,,0.00134,,,True,,1.03,Exact,Table 4,judged at the printed digits
+P1,column 6: team_on se,0.0029,,,0.00286,,,True,,0.986,Exact,Table 4,judged at the printed digits
+P1,column 7: team_on b,0.001,,,0.00104,,,True,,1.038,Exact,Table 4,judged at the printed digits
+P1,column 7: team_on se,0.0026,,,0.0026,,,True,,0.999,Exact,Table 4,judged at the printed digits
+P1,column 5: fixed_after b,-0.0078,,,-0.00776,,,True,,0.994,Exact,Table 4,judged at the printed digits
+P1,column 5: fixed_after se,0.0059,,,0.00595,,,True,,1.008,Exact,Table 4,judged at the printed digits
+P1,column 6: fixed_after b,-0.0018,,,-0.00182,,,True,,1.012,Exact,Table 4,judged at the printed digits
+P1,column 6: fixed_after se,0.0033,,,0.00331,,,True,,1.002,Exact,Table 4,judged at the printed digits
+P1,column 7: fixed_after b,-0.0041,,,-0.00414,,,True,,1.011,Exact,Table 4,judged at the printed digits
+P1,column 7: fixed_after se,0.0035,,,0.00349,,,True,,0.998,Exact,Table 4,judged at the printed digits
+P1,column 5: rot_after b,0.0001,,,0.00013,,,True,,1.332,Exact,Table 4,judged at the printed digits
+P1,column 5: rot_after se,0.0058,,,0.00578,,,True,,0.996,Exact,Table 4,judged at the printed digits
+P1,column 6: rot_after b,0.0004,,,0.00036,,,True,,0.888,Exact,Table 4,judged at the printed digits
+P1,column 6: rot_after se,0.0045,,,0.0045,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 7: rot_after b,-0.0025,,,-0.0025,,,True,,1.002,Exact,Table 4,judged at the printed digits
+P1,column 7: rot_after se,0.004,,,0.00399,,,True,,0.997,Exact,Table 4,judged at the printed digits
+P1,"column 1: R-squared, adjusted",0.403,,,0.40253,,,True,,0.999,Exact,Table 4,judged at the printed digits
+P1,"column 2: R-squared, adjusted",0.194,,,0.19402,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,"column 3: R-squared, adjusted",0.33,,,0.33033,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,"column 4: R-squared, adjusted",0.194,,,0.19415,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,"column 5: R-squared, adjusted",0.33,,,0.33041,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,"column 6: R-squared, adjusted",0.194,,,0.19384,,,True,,0.999,Exact,Table 4,judged at the printed digits
+P1,"column 7: R-squared, adjusted",0.275,,,0.27506,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 1: mean without checkpoints,0.085,,,0.08511,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,column 2: mean without checkpoints,0.029,,,0.02933,,,True,,1.011,Exact,Table 4,judged at the printed digits
+P1,column 3: mean without checkpoints,0.033,,,0.03298,,,True,,0.999,Exact,Table 4,judged at the printed digits
+P1,column 4: mean without checkpoints,0.016,,,0.0165,,,True,,1.031,Exact,Table 4,judged at the printed digits
+P1,column 5: mean without checkpoints,0.033,,,0.03298,,,True,,0.999,Exact,Table 4,judged at the printed digits
+P1,column 6: mean without checkpoints,0.016,,,0.0165,,,True,,1.031,Exact,Table 4,judged at the printed digits
+P1,column 7: mean without checkpoints,0.018,,,0.0182,,,True,,1.011,Exact,Table 4,judged at the printed digits
+P1,"column 1: p, fixed against rotating",0.178,,,0.17842,,,True,,1.002,Exact,Table 4,judged at the printed digits
+P1,"column 2: p, fixed against rotating",0.388,,,0.38836,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,"column 3: p, fixed against rotating",0.01,,,0.01047,,,True,,1.047,Exact,Table 4,judged at the printed digits
+P1,"column 4: p, fixed against rotating",0.464,,,0.46442,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,"column 5: p, fixed against rotating",0.009,,,0.00914,,,True,,1.015,Exact,Table 4,judged at the printed digits
+P1,"column 6: p, fixed against rotating",0.376,,,0.37645,,,True,,1.001,Exact,Table 4,judged at the printed digits
+P1,"column 7: p, fixed against rotating",0.276,,,0.27596,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 1: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 2: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 4: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 5: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 6: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 7: rows,3324.0,,,3324.0,,,True,,1.0,Exact,Table 4,judged at the printed digits
+P1,column 1: rot1_on b,0.011,,,0.01099,,,True,,0.999,Exact,Table A2,judged at the printed digits
+P1,column 1: rot1_on se,0.01,,,0.01005,,,True,,1.005,Exact,Table A2,judged at the printed digits
+P1,column 2: rot1_on b,-0.0007,,,-0.00074,,,True,,1.058,Exact,Table A2,judged at the printed digits
+P1,column 2: rot1_on se,0.0083,,,0.00834,,,True,,1.004,Exact,Table A2,judged at the printed digits
+P1,column 3: rot1_on b,-0.0099,,,-0.00986,,,True,,0.996,Exact,Table A2,judged at the printed digits
+P1,column 3: rot1_on se,0.0064,,,0.00636,,,True,,0.994,Exact,Table A2,judged at the printed digits
+P1,column 4: rot1_on b,0.0035,,,0.00352,,,True,,1.006,Exact,Table A2,judged at the printed digits
+P1,column 4: rot1_on se,0.0055,,,0.00545,,,True,,0.991,Exact,Table A2,judged at the printed digits
+P1,column 1: rot2_on b,0.0025,,,0.00249,,,True,,0.996,Exact,Table A2,judged at the printed digits
+P1,column 1: rot2_on se,0.0071,,,0.00705,,,True,,0.993,Exact,Table A2,judged at the printed digits
+P1,column 2: rot2_on b,-0.0035,,,-0.00347,,,True,,0.991,Exact,Table A2,judged at the printed digits
+P1,column 2: rot2_on se,0.0044,,,0.00439,,,True,,0.999,Exact,Table A2,judged at the printed digits
+P1,column 3: rot2_on b,-0.0102,,,-0.01022,,,True,,1.002,Exact,Table A2,judged at the printed digits
+P1,column 3: rot2_on se,0.0043,,,0.00427,,,True,,0.993,Exact,Table A2,judged at the printed digits
+P1,column 4: rot2_on b,-0.0102,,,-0.01023,,,True,,1.003,Exact,Table A2,judged at the printed digits
+P1,column 4: rot2_on se,0.0043,,,0.00433,,,True,,1.006,Exact,Table A2,judged at the printed digits
+P1,column 1: rot3_on b,0.005,,,0.005,,,True,,0.999,Exact,Table A2,judged at the printed digits
+P1,column 1: rot3_on se,0.0069,,,0.00691,,,True,,1.002,Exact,Table A2,judged at the printed digits
+P1,column 2: rot3_on b,-0.0013,,,-0.00131,,,True,,1.007,Exact,Table A2,judged at the printed digits
+P1,column 2: rot3_on se,0.0066,,,0.00658,,,True,,0.997,Exact,Table A2,judged at the printed digits
+P1,column 3: rot3_on b,-0.0152,,,-0.01523,,,True,,1.002,Exact,Table A2,judged at the printed digits
+P1,column 3: rot3_on se,0.0048,,,0.0048,,,True,,0.999,Exact,Table A2,judged at the printed digits
+P1,column 4: rot3_on b,-0.0069,,,-0.00688,,,True,,0.997,Exact,Table A2,judged at the printed digits
+P1,column 4: rot3_on se,0.0034,,,0.00344,,,True,,1.013,Exact,Table A2,judged at the printed digits
+P1,column 1: fixed1_on b,-0.0058,,,-0.00585,,,True,,1.008,Exact,Table A2,judged at the printed digits
+P1,column 1: fixed1_on se,0.0067,,,0.00671,,,True,,1.001,Exact,Table A2,judged at the printed digits
+P1,column 2: fixed1_on b,-0.0036,,,-0.00356,,,True,,0.989,Exact,Table A2,judged at the printed digits
+P1,column 2: fixed1_on se,0.0057,,,0.00573,,,True,,1.006,Exact,Table A2,judged at the printed digits
+P1,column 3: fixed1_on b,-0.0034,,,-0.00345,,,True,,1.014,Exact,Table A2,judged at the printed digits
+P1,column 3: fixed1_on se,0.0045,,,0.00453,,,True,,1.007,Exact,Table A2,judged at the printed digits
+P1,column 4: fixed1_on b,-0.0032,,,-0.0032,,,True,,0.999,Exact,Table A2,judged at the printed digits
+P1,column 4: fixed1_on se,0.0031,,,0.0031,,,True,,0.999,Exact,Table A2,judged at the printed digits
+P1,column 1: fixed2_on b,0.001,,,0.00102,,,True,,1.018,Exact,Table A2,judged at the printed digits
+P1,column 1: fixed2_on se,0.0056,,,0.00561,,,True,,1.001,Exact,Table A2,judged at the printed digits
+P1,column 2: fixed2_on b,-0.0043,,,-0.00435,,,True,,1.011,Exact,Table A2,judged at the printed digits
+P1,column 2: fixed2_on se,0.0044,,,0.00435,,,True,,0.989,Exact,Table A2,judged at the printed digits
+P1,column 3: fixed2_on b,-0.0022,,,-0.0022,,,True,,1.001,Exact,Table A2,judged at the printed digits
+P1,column 3: fixed2_on se,0.0057,,,0.0057,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,column 4: fixed2_on b,-0.0025,,,-0.00251,,,True,,1.004,Exact,Table A2,judged at the printed digits
+P1,column 4: fixed2_on se,0.004,,,0.00398,,,True,,0.995,Exact,Table A2,judged at the printed digits
+P1,column 1: fixed3_on b,-0.0001,,,-7e-05,,,True,,0.701,Exact,Table A2,judged at the printed digits
+P1,column 1: fixed3_on se,0.0081,,,0.00807,,,True,,0.996,Exact,Table A2,judged at the printed digits
+P1,column 2: fixed3_on b,-0.0088,,,-0.0088,,,True,,0.999,Exact,Table A2,judged at the printed digits
+P1,column 2: fixed3_on se,0.0052,,,0.00515,,,True,,0.991,Exact,Table A2,judged at the printed digits
+P1,column 3: fixed3_on b,-0.0031,,,-0.00307,,,True,,0.989,Exact,Table A2,judged at the printed digits
+P1,column 3: fixed3_on se,0.0049,,,0.00485,,,True,,0.99,Exact,Table A2,judged at the printed digits
+P1,column 4: fixed3_on b,-0.0043,,,-0.00427,,,True,,0.993,Exact,Table A2,judged at the printed digits
+P1,column 4: fixed3_on se,0.0035,,,0.00351,,,True,,1.002,Exact,Table A2,judged at the printed digits
+P1,column 1: team_on b,-0.0013,,,-0.00127,,,True,,0.975,Exact,Table A2,judged at the printed digits
+P1,column 1: team_on se,0.0052,,,0.00524,,,True,,1.008,Exact,Table A2,judged at the printed digits
+P1,column 2: team_on b,0.0033,,,0.0033,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,column 2: team_on se,0.004,,,0.00404,,,True,,1.01,Exact,Table A2,judged at the printed digits
+P1,column 3: team_on b,0.0035,,,0.00352,,,True,,1.006,Exact,Table A2,judged at the printed digits
+P1,column 3: team_on se,0.0032,,,0.00317,,,True,,0.99,Exact,Table A2,judged at the printed digits
+P1,column 4: team_on b,0.0017,,,0.00172,,,True,,1.011,Exact,Table A2,judged at the printed digits
+P1,column 4: team_on se,0.0028,,,0.00279,,,True,,0.998,Exact,Table A2,judged at the printed digits
+P1,"column 1: R-squared, adjusted",0.402,,,0.4022,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,"column 2: R-squared, adjusted",0.193,,,0.19347,,,True,,1.002,Exact,Table A2,judged at the printed digits
+P1,"column 3: R-squared, adjusted",0.33,,,0.3299,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,"column 4: R-squared, adjusted",0.195,,,0.19495,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,column 1: mean without checkpoints,0.085,,,0.08511,,,True,,1.001,Exact,Table A2,judged at the printed digits
+P1,column 2: mean without checkpoints,0.029,,,0.02933,,,True,,1.011,Exact,Table A2,judged at the printed digits
+P1,column 3: mean without checkpoints,0.033,,,0.03298,,,True,,0.999,Exact,Table A2,judged at the printed digits
+P1,column 4: mean without checkpoints,0.016,,,0.0165,,,True,,1.031,Exact,Table A2,judged at the printed digits
+P1,column 1: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,column 2: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,column 3: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,column 4: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A2,judged at the printed digits
+P1,column 1: fixed_on b,-0.007,,,-0.00655,,,True,,0.936,Exact,Table A1 pilot,judged at the printed digits
+P1,column 1: fixed_on se,0.017,,,0.0169,,,True,,0.994,Exact,Table A1 pilot,judged at the printed digits
+P1,column 2: fixed_on b,0.018,,,0.0176,,,True,,0.978,Exact,Table A1 pilot,judged at the printed digits
+P1,column 2: fixed_on se,0.013,,,0.01252,,,True,,0.963,Exact,Table A1 pilot,judged at the printed digits
+P1,column 3: fixed_on b,-0.005,,,-0.0047,,,True,,0.939,Exact,Table A1 pilot,judged at the printed digits
+P1,column 3: fixed_on se,0.012,,,0.01207,,,True,,1.006,Exact,Table A1 pilot,judged at the printed digits
+P1,column 4: fixed_on b,-0.014,,,-0.01379,,,True,,0.985,Exact,Table A1 pilot,judged at the printed digits
+P1,column 4: fixed_on se,0.012,,,0.01156,,,True,,0.963,Exact,Table A1 pilot,judged at the printed digits
+P1,column 1: rot_on b,-0.008,,,-0.00834,,,True,,1.042,Exact,Table A1 pilot,judged at the printed digits
+P1,column 1: rot_on se,0.018,,,0.01753,,,True,,0.974,Exact,Table A1 pilot,judged at the printed digits
+P1,column 2: rot_on b,-0.0,,,-0.00046,,,True,,,Exact,Table A1 pilot,judged at the printed digits
+P1,column 2: rot_on se,0.013,,,0.0129,,,True,,0.992,Exact,Table A1 pilot,judged at the printed digits
+P1,column 3: rot_on b,-0.012,,,-0.01195,,,True,,0.996,Exact,Table A1 pilot,judged at the printed digits
+P1,column 3: rot_on se,0.01,,,0.00994,,,True,,0.994,Exact,Table A1 pilot,judged at the printed digits
+P1,column 4: rot_on b,-0.03,,,-0.02965,,,True,,0.988,Exact,Table A1 pilot,judged at the printed digits
+P1,column 4: rot_on se,0.023,,,0.02342,,,True,,1.018,Exact,Table A1 pilot,judged at the printed digits
+P1,column 1: team_on b,0.002,,,0.00185,,,True,,0.926,Exact,Table A1 pilot,judged at the printed digits
+P1,column 1: team_on se,0.02,,,0.02011,,,True,,1.006,Exact,Table A1 pilot,judged at the printed digits
+P1,column 2: team_on b,-0.005,,,-0.00482,,,True,,0.965,Exact,Table A1 pilot,judged at the printed digits
+P1,column 2: team_on se,0.013,,,0.01311,,,True,,1.008,Exact,Table A1 pilot,judged at the printed digits
+P1,column 3: team_on b,-0.003,,,-0.00305,,,True,,1.018,Exact,Table A1 pilot,judged at the printed digits
+P1,column 3: team_on se,0.012,,,0.01199,,,True,,1.0,Exact,Table A1 pilot,judged at the printed digits
+P1,column 4: team_on b,0.019,,,0.01873,,,True,,0.986,Exact,Table A1 pilot,judged at the printed digits
+P1,column 4: team_on se,0.017,,,0.01674,,,True,,0.985,Exact,Table A1 pilot,judged at the printed digits
+P1,"column 1: R-squared, adjusted",0.405,,,0.40503,,,True,,1.0,Exact,Table A1 pilot,judged at the printed digits
+P1,"column 2: R-squared, adjusted",0.238,,,0.23781,,,True,,0.999,Exact,Table A1 pilot,judged at the printed digits
+P1,"column 3: R-squared, adjusted",0.429,,,0.42927,,,True,,1.001,Exact,Table A1 pilot,judged at the printed digits
+P1,"column 4: R-squared, adjusted",0.212,,,0.212,,,True,,1.0,Exact,Table A1 pilot,judged at the printed digits
+P1,column 1: mean without checkpoints,0.082,,,0.08179,,,True,,0.997,Exact,Table A1 pilot,judged at the printed digits
+P1,column 2: mean without checkpoints,0.026,,,0.02559,,,True,,0.984,Exact,Table A1 pilot,judged at the printed digits
+P1,column 3: mean without checkpoints,0.036,,,0.0364,,,True,,1.011,Exact,Table A1 pilot,judged at the printed digits
+P1,column 4: mean without checkpoints,0.016,,,0.01614,,,True,,1.009,Exact,Table A1 pilot,judged at the printed digits
+P1,column 1: rows,1123.0,,,1123.0,,,True,,1.0,Exact,Table A1 pilot,judged at the printed digits
+P1,column 2: rows,1123.0,,,1123.0,,,True,,1.0,Exact,Table A1 pilot,judged at the printed digits
+P1,column 3: rows,1123.0,,,1123.0,,,True,,1.0,Exact,Table A1 pilot,judged at the printed digits
+P1,column 4: rows,1123.0,,,1123.0,,,True,,1.0,Exact,Table A1 pilot,judged at the printed digits
+P1,column 1: fixed_on b,-0.0,,,-0.00032,,,True,,,Exact,Table A1 main,judged at the printed digits
+P1,column 1: fixed_on se,0.006,,,0.00599,,,True,,0.998,Exact,Table A1 main,judged at the printed digits
+P1,column 2: fixed_on b,-0.006,,,-0.00558,,,True,,0.93,Exact,Table A1 main,judged at the printed digits
+P1,column 2: fixed_on se,0.004,,,0.00441,,,True,,1.103,Exact,Table A1 main,judged at the printed digits
+P1,column 3: fixed_on b,-0.002,,,-0.00221,,,True,,1.104,Exact,Table A1 main,judged at the printed digits
+P1,column 3: fixed_on se,0.005,,,0.00463,,,True,,0.925,Exact,Table A1 main,judged at the printed digits
+P1,column 4: fixed_on b,-0.0,,,-0.00015,,,True,,,Exact,Table A1 main,judged at the printed digits
+P1,column 4: fixed_on se,0.003,,,0.00329,,,True,,1.097,Exact,Table A1 main,judged at the printed digits
+P1,column 1: rot_on b,0.011,,,0.01063,,,True,,0.966,Exact,Table A1 main,judged at the printed digits
+P1,column 1: rot_on se,0.007,,,0.0069,,,True,,0.986,Exact,Table A1 main,judged at the printed digits
+P1,column 2: rot_on b,0.0,,,3e-05,,,True,,,Exact,Table A1 main,judged at the printed digits
+P1,column 2: rot_on se,0.005,,,0.00513,,,True,,1.025,Exact,Table A1 main,judged at the printed digits
+P1,column 3: rot_on b,-0.014,,,-0.01351,,,True,,0.965,Exact,Table A1 main,judged at the printed digits
+P1,column 3: rot_on se,0.005,,,0.00479,,,True,,0.957,Exact,Table A1 main,judged at the printed digits
+P1,column 4: rot_on b,-0.004,,,-0.00416,,,True,,1.04,Exact,Table A1 main,judged at the printed digits
+P1,column 4: rot_on se,0.003,,,0.00349,,,True,,1.162,Exact,Table A1 main,judged at the printed digits
+P1,column 1: team_on b,-0.005,,,-0.00505,,,True,,1.01,Exact,Table A1 main,judged at the printed digits
+P1,column 1: team_on se,0.006,,,0.00591,,,True,,0.985,Exact,Table A1 main,judged at the printed digits
+P1,column 2: team_on b,0.001,,,0.00145,,,True,,1.453,Exact,Table A1 main,judged at the printed digits
+P1,column 2: team_on se,0.004,,,0.00439,,,True,,1.098,Exact,Table A1 main,judged at the printed digits
+P1,column 3: team_on b,0.005,,,0.00504,,,True,,1.007,Exact,Table A1 main,judged at the printed digits
+P1,column 3: team_on se,0.004,,,0.00388,,,True,,0.97,Exact,Table A1 main,judged at the printed digits
+P1,column 4: team_on b,-0.0,,,-0.00036,,,True,,,Exact,Table A1 main,judged at the printed digits
+P1,column 4: team_on se,0.003,,,0.00318,,,True,,1.06,Exact,Table A1 main,judged at the printed digits
+P1,"column 1: R-squared, adjusted",0.407,,,0.40707,,,True,,1.0,Exact,Table A1 main,judged at the printed digits
+P1,"column 2: R-squared, adjusted",0.191,,,0.19129,,,True,,1.002,Exact,Table A1 main,judged at the printed digits
+P1,"column 3: R-squared, adjusted",0.31,,,0.30951,,,True,,0.998,Exact,Table A1 main,judged at the printed digits
+P1,"column 4: R-squared, adjusted",0.192,,,0.19229,,,True,,1.002,Exact,Table A1 main,judged at the printed digits
+P1,column 1: mean without checkpoints,0.086,,,0.08621,,,True,,1.002,Exact,Table A1 main,judged at the printed digits
+P1,column 2: mean without checkpoints,0.031,,,0.03057,,,True,,0.986,Exact,Table A1 main,judged at the printed digits
+P1,column 3: mean without checkpoints,0.032,,,0.03185,,,True,,0.995,Exact,Table A1 main,judged at the printed digits
+P1,column 4: mean without checkpoints,0.017,,,0.01662,,,True,,0.977,Exact,Table A1 main,judged at the printed digits
+P1,column 1: rows,3601.0,,,3601.0,,,True,,1.0,Exact,Table A1 main,judged at the printed digits
+P1,column 2: rows,3601.0,,,3601.0,,,True,,1.0,Exact,Table A1 main,judged at the printed digits
+P1,column 3: rows,3601.0,,,3601.0,,,True,,1.0,Exact,Table A1 main,judged at the printed digits
+P1,column 4: rows,3601.0,,,3601.0,,,True,,1.0,Exact,Table A1 main,judged at the printed digits
+P1,column 1: on b,0.0015,,,0.00153,,,True,,1.023,Exact,Table A5 all,judged at the printed digits
+P1,column 1: on se,0.0041,,,0.00407,,,True,,0.992,Exact,Table A5 all,judged at the printed digits
+P1,column 2: on b,-0.0022,,,-0.00216,,,True,,0.981,Exact,Table A5 all,judged at the printed digits
+P1,column 2: on se,0.0029,,,0.00294,,,True,,1.014,Exact,Table A5 all,judged at the printed digits
+P1,column 3: on b,-0.0057,,,-0.00567,,,True,,0.995,Exact,Table A5 all,judged at the printed digits
+P1,column 3: on se,0.0027,,,0.00274,,,True,,1.014,Exact,Table A5 all,judged at the printed digits
+P1,column 4: on b,-0.0039,,,-0.00394,,,True,,1.009,Exact,Table A5 all,judged at the printed digits
+P1,column 4: on se,0.0021,,,0.00213,,,True,,1.012,Exact,Table A5 all,judged at the printed digits
+P1,column 1: pool_in_10 b,0.0006,,,0.00064,,,True,,1.062,Exact,Table A5 all,judged at the printed digits
+P1,column 1: pool_in_10 se,0.0012,,,0.00117,,,True,,0.972,Exact,Table A5 all,judged at the printed digits
+P1,column 2: pool_in_10 b,0.0008,,,0.00079,,,True,,0.985,Exact,Table A5 all,judged at the printed digits
+P1,column 2: pool_in_10 se,0.0009,,,0.00094,,,True,,1.043,Exact,Table A5 all,judged at the printed digits
+P1,column 3: pool_in_10 b,0.0005,,,0.00053,,,True,,1.054,Exact,Table A5 all,judged at the printed digits
+P1,column 3: pool_in_10 se,0.001,,,0.00099,,,True,,0.995,Exact,Table A5 all,judged at the printed digits
+P1,column 4: pool_in_10 b,0.0,,,4e-05,,,True,,,Exact,Table A5 all,judged at the printed digits
+P1,column 4: pool_in_10 se,0.0007,,,0.00069,,,True,,0.979,Exact,Table A5 all,judged at the printed digits
+P1,column 1: pool_in_20 b,-0.0002,,,-0.00015,,,True,,0.76,Exact,Table A5 all,judged at the printed digits
+P1,column 1: pool_in_20 se,0.002,,,0.002,,,True,,0.998,Exact,Table A5 all,judged at the printed digits
+P1,column 2: pool_in_20 b,-0.0004,,,-0.00035,,,True,,0.878,Exact,Table A5 all,judged at the printed digits
+P1,column 2: pool_in_20 se,0.0015,,,0.00151,,,True,,1.008,Exact,Table A5 all,judged at the printed digits
+P1,column 3: pool_in_20 b,-0.0014,,,-0.00142,,,True,,1.015,Exact,Table A5 all,judged at the printed digits
+P1,column 3: pool_in_20 se,0.0017,,,0.00166,,,True,,0.977,Exact,Table A5 all,judged at the printed digits
+P1,column 4: pool_in_20 b,-0.0011,,,-0.00106,,,True,,0.966,Exact,Table A5 all,judged at the printed digits
+P1,column 4: pool_in_20 se,0.001,,,0.00104,,,True,,1.039,Exact,Table A5 all,judged at the printed digits
+P1,column 1: pool_in_40 b,-0.0008,,,-0.00081,,,True,,1.014,Exact,Table A5 all,judged at the printed digits
+P1,column 1: pool_in_40 se,0.0019,,,0.00189,,,True,,0.995,Exact,Table A5 all,judged at the printed digits
+P1,column 2: pool_in_40 b,-0.0007,,,-0.00073,,,True,,1.037,Exact,Table A5 all,judged at the printed digits
+P1,column 2: pool_in_40 se,0.0018,,,0.00178,,,True,,0.991,Exact,Table A5 all,judged at the printed digits
+P1,column 3: pool_in_40 b,0.0007,,,0.00073,,,True,,1.043,Exact,Table A5 all,judged at the printed digits
+P1,column 3: pool_in_40 se,0.0011,,,0.00106,,,True,,0.963,Exact,Table A5 all,judged at the printed digits
+P1,column 4: pool_in_40 b,-0.0007,,,-0.00074,,,True,,1.054,Exact,Table A5 all,judged at the printed digits
+P1,column 4: pool_in_40 se,0.001,,,0.00102,,,True,,1.021,Exact,Table A5 all,judged at the printed digits
+P1,"column 1: R-squared, adjusted",0.40222,,,0.40222,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,"column 2: R-squared, adjusted",0.19376,,,0.19376,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,"column 3: R-squared, adjusted",0.32925,,,0.32925,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,"column 4: R-squared, adjusted",0.19419,,,0.19419,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 1: mean without checkpoints,0.08511,,,0.08511,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 2: mean without checkpoints,0.02933,,,0.02933,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 3: mean without checkpoints,0.03298,,,0.03298,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 4: mean without checkpoints,0.0165,,,0.0165,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 1: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 2: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 3: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 4: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A5 all,judged at the printed digits
+P1,column 1: fixed_on b,-0.003,,,-0.00317,,,True,,1.057,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: fixed_on se,0.004,,,0.00435,,,True,,1.088,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: fixed_on b,-0.004,,,-0.00357,,,True,,0.893,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: fixed_on se,0.003,,,0.00309,,,True,,1.031,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: fixed_on b,0.003,,,0.00259,,,True,,0.862,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: fixed_on se,0.003,,,0.00312,,,True,,1.04,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: fixed_on b,-0.001,,,-0.00051,,,True,,0.512,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: fixed_on se,0.002,,,0.00229,,,True,,1.144,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_fix_in_10 b,0.006,,,0.00619,,,True,,1.032,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_fix_in_10 se,0.003,,,0.00258,,,True,,0.859,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_fix_in_10 b,0.001,,,0.00091,,,True,,0.908,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_fix_in_10 se,0.003,,,0.00255,,,True,,0.849,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_fix_in_10 b,-0.001,,,-0.00054,,,True,,0.539,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_fix_in_10 se,0.002,,,0.00239,,,True,,1.194,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_fix_in_10 b,0.001,,,0.00056,,,True,,0.565,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_fix_in_10 se,0.002,,,0.00164,,,True,,0.818,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_fix_in_20 b,0.001,,,0.00081,,,True,,0.812,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_fix_in_20 se,0.004,,,0.00352,,,True,,0.879,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_fix_in_20 b,-0.001,,,-0.00143,,,True,,1.43,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_fix_in_20 se,0.003,,,0.00269,,,True,,0.897,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_fix_in_20 b,-0.001,,,-0.00075,,,True,,0.753,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_fix_in_20 se,0.003,,,0.00256,,,True,,0.853,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_fix_in_20 b,-0.002,,,-0.0025,,,True,,1.25,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_fix_in_20 se,0.002,,,0.00152,,,True,,0.758,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_fix_in_40 b,0.001,,,0.00105,,,True,,1.047,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_fix_in_40 se,0.003,,,0.00315,,,True,,1.051,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_fix_in_40 b,0.0,,,0.00025,,,True,,,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_fix_in_40 se,0.003,,,0.00294,,,True,,0.981,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_fix_in_40 b,-0.001,,,-0.00054,,,True,,0.539,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_fix_in_40 se,0.002,,,0.00158,,,True,,0.788,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_fix_in_40 b,-0.001,,,-0.00128,,,True,,1.281,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_fix_in_40 se,0.001,,,0.00134,,,True,,1.34,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_surp_in_10 b,-0.005,,,-0.00501,,,True,,1.002,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_surp_in_10 se,0.003,,,0.00308,,,True,,1.026,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_surp_in_10 b,0.001,,,0.00066,,,True,,0.664,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_surp_in_10 se,0.003,,,0.00258,,,True,,0.862,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_surp_in_10 b,0.002,,,0.00168,,,True,,0.841,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_surp_in_10 se,0.002,,,0.00199,,,True,,0.993,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_surp_in_10 b,-0.0,,,-0.00026,,,True,,,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_surp_in_10 se,0.002,,,0.00179,,,True,,0.897,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_surp_in_20 b,-0.002,,,-0.00203,,,True,,1.017,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_surp_in_20 se,0.003,,,0.00329,,,True,,1.097,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_surp_in_20 b,0.001,,,0.0008,,,True,,0.799,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_surp_in_20 se,0.002,,,0.00248,,,True,,1.241,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_surp_in_20 b,-0.002,,,-0.00193,,,True,,0.965,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_surp_in_20 se,0.002,,,0.00215,,,True,,1.073,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_surp_in_20 b,0.001,,,0.00058,,,True,,0.579,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_surp_in_20 se,0.002,,,0.00164,,,True,,0.819,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_surp_in_40 b,-0.002,,,-0.00248,,,True,,1.241,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: pool_surp_in_40 se,0.003,,,0.00267,,,True,,0.889,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_surp_in_40 b,-0.002,,,-0.00156,,,True,,0.778,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: pool_surp_in_40 se,0.002,,,0.00221,,,True,,1.103,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_surp_in_40 b,0.002,,,0.00172,,,True,,0.859,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: pool_surp_in_40 se,0.002,,,0.00196,,,True,,0.978,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_surp_in_40 b,-0.0,,,-0.00034,,,True,,,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: pool_surp_in_40 se,0.001,,,0.00147,,,True,,1.471,Exact,Table A5 by kind,judged at the printed digits
+P1,"column 1: R-squared, adjusted",0.40243,,,0.40243,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,"column 2: R-squared, adjusted",0.19349,,,0.19349,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,"column 3: R-squared, adjusted",0.32841,,,0.32841,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,"column 4: R-squared, adjusted",0.19332,,,0.19332,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: mean without checkpoints,0.08511,,,0.08511,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: mean without checkpoints,0.02933,,,0.02933,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: mean without checkpoints,0.03298,,,0.03298,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: mean without checkpoints,0.0165,,,0.0165,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,column 1: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,column 2: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,column 3: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits
+P1,column 4: rows,4724.0,,,4724.0,,,True,,1.0,Exact,Table A5 by kind,judged at the printed digits

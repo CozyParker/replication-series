@@ -1,0 +1,12 @@
+check,variable,coef,se,p,N
+Headline,checkpoints,-0.01163,0.00382,0.0027,4724
+Fixed,checkpoints,-0.00272,0.00387,0.4831,4724
+Night deaths,checkpoints,-0.00569,0.00323,0.0796,4724
+Day accidents,checkpoints,0.00554,0.00566,0.3296,4724
+Few before,checkpoints,-0.00014,0.00451,0.9746,4724
+Middle,checkpoints,-0.01477,0.00564,0.0096,4724
+Many before,checkpoints,-0.02024,0.00723,0.0057,4724
+"Same months, mark",checkpoints,-0.01157,0.00354,0.0013,3324
+By the hour,checkpoints,-0.0073,0.00338,0.0324,3324
+Both teams,checkpoints,-0.00991,0.00316,0.002,4724
+Police lines,checkpoints,-0.00804,0.00321,0.0133,4724

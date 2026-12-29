@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-drawing-lots",
+  "title": "How to test if a result is luck: draw the lots again",
+  "short": "Draw the lots again",
+  "facts": "Five steps, one small file, one short script",
+  "main_trap": "Mix the groups only among stations that were in the same lot. If you mix all of them, you test another experiment.",
+  "summary": "Rebuild one number of a study on police checkpoints in India on your own computer. Then draw its lots again 5,000 times, and see how often luck alone gives a result as strong. You need a download of 19.8 MB (megabytes) and about 50 lines of Python.",
+  "data_url": "https://zenodo.org/records/20935306",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

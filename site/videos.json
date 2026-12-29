@@ -1,5 +1,29 @@
 [
   {
+    "slug": "checkpoints-stay-or-move",
+    "short": "Stay? Or move?",
+    "youtube": "",
+    "title": "Police checkpoints: stay, or keep moving? A study in India, checked",
+    "published_date": "2026-12-30",
+    "seconds": 79,
+    "image": "video-checkpoints-stay-or-move.webp",
+    "text": "We rebuilt a study on police checkpoints and accidents at night, then tested how sure it is.",
+    "paper": "police-checkpoints",
+    "transcript": "Police set up checkpoints to stop drunk drivers. Should they stay at the best place, or keep moving? In India, a lot decided, so that we can compare. A study in Rajasthan split 183 police stations by lot. In some, the checkpoint was always at the same place. In others, it rotated between three. And some got none. With rotating checkpoints run by a station's own staff, accidents at night fell by 35 percent. Over both kinds of teams, by 30 percent. With fixed ones, there is no clear change. We rebuilt it. All 376 numbers we checked match. Could it be luck? We drew the lots again, two thousand times. Only three draws gave an effect as large. But the size depends on what counts as night. The paper uses a mark in the police files. If we count by the hour written there, the fall looks smaller, about a fifth, but it is still clear. We added this look later. Where did it help most? Where many accidents had happened before. But mainly because there was more to prevent. In percent, we see no clear difference. Two limits. Fewer deaths are likely, but not certain. And for day and night together, we see no clear change. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "real-or-luck",
+    "short": "Real? Or luck?",
+    "youtube": "",
+    "title": "Real or luck? Draw the lots again, in five steps",
+    "published_date": "2026-12-30",
+    "seconds": 69,
+    "image": "video-real-or-luck.webp",
+    "text": "Match a published number, then draw the lots again to see what luck alone can do.",
+    "guide": "replicate-drawing-lots",
+    "transcript": "A lot decides who gets help. Then one group does better. Was it the help, or just luck? Draw the lots again, and you can find out. In five short steps. Step one. Get the paper and the data. In India, a lot gave police stations checkpoints that rotate, checkpoints that stay, or none. Step two. Match the number. Accidents at night, with rotating checkpoints. The paper and our code give the same change. Step three. Make one number for each station. Accidents at night after the start, minus accidents before. Step four. Draw the lots again. Mix the groups among similar stations, and compare them once more. Do it five thousand times. Now the groups mean nothing, so any difference is luck. Step five. Count. With rotating checkpoints, only two in a hundred draws look as strong. So luck is not likely. With fixed checkpoints, half of the draws do. So we cannot tell them from luck. This tests luck, and nothing else. It does not say if the accidents were recorded well, or if the effect lasts. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "know-the-inflation-rate",
     "short": "Prices up. By how much?",
     "youtube": "",

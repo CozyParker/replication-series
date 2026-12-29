@@ -1,0 +1,117 @@
+{
+  "published": false,
+  "slug": "police-checkpoints",
+  "short_cite": "Banerjee and others (2026)",
+  "paper_title": "The Efficient Deployment of Police Resources: Theory and New Evidence from a Randomized Drunk Driving Crackdown in India",
+  "journal": "Forthcoming in Econometrica",
+  "paper_url": "https://www.nber.org/papers/w26224",
+  "theme": "Development economics",
+  "unit": "station-months",
+  "question": "Do police checkpoints that move cut accidents at night?",
+  "main_limit": "The size depends on what counts as night. With the police files' night mark, as in the paper, accidents fall by about a third in stations whose own staff ran the checkpoints. If we count by the hour written there, the fall looks smaller, about a fifth, but it is still clear. We added this look later. Fewer deaths are likely but not certain, and for day and night together we see no clear change.",
+  "guide": "replicate-drawing-lots",
+  "one": "In Rajasthan, police checkpoints that rotate between places cut accidents at night by 35% where a station's own staff ran them, and by 30% over both kinds of teams. For fixed ones we see no clear change. All 376 numbers we checked match. If we count night by the hour, the fall looks smaller, about a fifth, but it is still clear.",
+  "landing": {
+    "big": "−35%",
+    "text": "accidents at night with police checkpoints that keep moving, run by the stations' own staff, in a study from Rajasthan. Over both kinds of teams it is 30%. All 376 numbers we checked match. If we count night by the hour, it looks smaller, about a fifth, but it is still clear. Fixed checkpoints show no clear change."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Should police checkpoints stay at the best place, or keep moving?",
+      "If they always stand at the same place, drivers may learn to go around them.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "−0.0116",
+      "night accidents a day for each police station, with checkpoints that rotate and a station's own staff. That is 35% fewer.",
+      "A lot split 183 stations in Rajasthan. Over both kinds of teams it is 30%. Fixed checkpoints show no clear change.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "−0.0116",
+      "Our own code gives the same number from the raw accident files.",
+      "All 376 numbers we checked match. In 2,000 new draws of the lot, only 3 gave an effect as large.",
+      "gn"
+    ],
+    [
+      "A closer look",
+      "−21%",
+      "is the fall if we count night by the hour, from 7 pm to 5 am. By the night mark in the police files it is 33% in the same months.",
+      "It looks smaller, but it is still clear. Both the mark and the hour have mistakes, so we cannot say which is better. We added this look later.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "Moving checkpoints cut night accidents. Most were avoided where many had happened before.",
+      "That is mainly because there was more to avoid there. In percent we see no clear difference. Fewer deaths are not certain.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "Moving checkpoints cut accidents at night",
+    "subtitle": "Change in night accidents a day for each police station, against stations without checkpoints.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "checkpoints",
+    "se_column": "se",
+    "digits": 4,
+    "tick_digits": 2,
+    "axis": [
+      -0.04,
+      0.02
+    ],
+    "ticks": [
+      -0.03,
+      -0.02,
+      -0.01,
+      0,
+      0.01
+    ],
+    "headline_check": "Headline",
+    "headline_label": "Rotating, as in the paper",
+    "rows": [
+      {
+        "check": "Fixed",
+        "label": "Fixed checkpoints"
+      },
+      {
+        "check": "By the hour",
+        "label": "Rotating, night by the hour (added later)"
+      },
+      {
+        "check": "Night deaths",
+        "label": "Rotating, deaths at night"
+      },
+      {
+        "check": "Few before",
+        "label": "Rotating, stations with few accidents before"
+      },
+      {
+        "check": "Middle",
+        "label": "Rotating, middle"
+      },
+      {
+        "check": "Many before",
+        "label": "Rotating, stations with many accidents before"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. Stations without checkpoints have about 0.033 night accidents a day: 0.015 where few happened before and 0.055 where many did. The row by the hour covers 2010 and 2011 only. All rows are for checkpoints run by the stations' own staff; over both kinds of teams the first row is -0.0099.",
+    "source": "Data: Banerjee and others (2026), Zenodo 20935306, treated as non-commercial."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "Should police checkpoints against drunk driving stay at the best place, or keep moving? In a study in Rajasthan, India, a lot split 183 police stations. With checkpoints that rotate between three places, accidents at night fell by 35% in stations whose own staff ran them, and by 30% over both kinds of teams. With fixed ones there was no clear change.",
+    "We rebuilt the study, and all 376 numbers we checked match. The main result holds in nearly every check that we had planned. In the pilot round alone it is not clear. Its size depends on what counts as night: by the hour written in the police files, the fall looks smaller, about a fifth, but it is still clear. We added this look later. Fewer deaths are likely but not certain. For day and night together we see no clear change.",
+    "We also asked where checkpoints help most. More accidents were avoided where many had happened before. That is mainly because there was more to avoid: in percent we see no clear difference."
+  ],
+  "visuals": {
+    "art": "checkpoint"
+  }
+}

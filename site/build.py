@@ -225,8 +225,8 @@ def chart(p, short=False):
             sys.exit(f"{p['slug']}: the interval of {label!r} leaves the chart axis")
         out.append(f'<li class="{who}"><div class="lab">{e(label)}<small>{n:,} {c.get("unit") or p.get("unit", "records")}</small></div>'
                    f'<div class="track">{grid}<span class="ci" style="left:{x(a)};width:{(z - a) / (hi - lo) * 100:.2f}%"></span>'
-                   f'<span class="dot" style="left:{x(b)}"></span><b style="left:{x(b)}">{b:.3f}</b></div></li>')
-    ticks = "".join(f'<span style="left:{x(t)}">{t:.1f}</span>' for t in c["ticks"])
+                   f'<span class="dot" style="left:{x(b)}"></span><b style="left:{x(b)}">{b:.{c.get("digits", 3)}f}</b></div></li>')
+    ticks = "".join(f'<span style="left:{x(t)}">{t:.{c.get("tick_digits", 1)}f}</span>' for t in c["ticks"])
     return f'<ul class="plot">{"".join(out)}</ul><div class="axis" aria-hidden="true"><div>{ticks}</div></div>'
 
 
