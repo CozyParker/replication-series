@@ -16,7 +16,7 @@ Claude, an AI (artificial intelligence) model, writes the code and drafts the an
 
 ## Corrections
 
-If you find an error, write to us or open an issue in the [code repository](https://github.com/CozyParker/replication-series/issues). Each replication page shows when it was last changed and lists its corrections.
+If you find an error, write to us or open an issue in the [code repository](https://github.com/CozyParker/replication-series/issues). Each replication page shows when it was last changed and lists its corrections. The [reliability log]({{url:reliability-log}}) lists every error we have recorded.
 
 ## Use
 

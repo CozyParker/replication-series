@@ -9,6 +9,7 @@ Macro posts come from macro/posts/, filled by import_macro.py.
 A paper appears once its folder has a site.json. Only that file, 05_comparison.csv,
 06_writeup.md and the chart's source file are read; nothing in 02_data/ is touched.
 A dataset guide is a folder in guides/ with guide.json and guide.md.
+The reliability log is log/errors.csv, filled by import_log.py, and log/pieces.json.
 """
 import base64, csv, gzip, hashlib, html, json, re, shutil, sys
 from datetime import date
@@ -261,7 +262,7 @@ def replications(papers, url):
     pick = ('<div class="pick" role="group" aria-label="Filter by theme">' + "".join(
         f'<button type="button" aria-pressed="{"true" if not t else "false"}" data-pick="{e(t)}">{e(t) or "All themes"}</button>' for t in [""] + themes) + "</div>") if len(papers) >= 5 else ""
     return f'''<header class="top plain"><h1>Replications</h1><p class="lead">Published studies in monetary policy, gender and development economics, rebuilt from public data. Newest first.</p>{switch(url, "replications")}</header>
-<section class="band{"" if pick else " sky"}">{pick + listing(papers, url) if pick else cards(papers, url) + key(url)}</section>'''
+<section class="band{"" if pick else " sky"}">{pick + listing(papers, url) if pick else cards(papers, url) + key(url)}<p class="note"><a href="{url("reliability-log")}">Reliability log</a>: every error we have recorded in these studies.</p></section>'''
 
 
 def people():
@@ -296,7 +297,7 @@ def videos(papers, guides, url, up):
     stories = {p["story"]["slug"] for p in papers if "story" in p}
     out = ""
     for q in VIDEOS:
-        more = f'<a href="{url(q["paper"])}">Full write-up</a>' if q.get("paper") in known[0] else f'<a href="{url(q["guide"])}">Full guide</a>' if q.get("guide") in known[1] else f'<a href="{url(q["story"])}">Full story</a>' if q.get("story") in stories else ""
+        more = f'<a href="{url(q["paper"])}">Full write-up</a>' if q.get("paper") in known[0] else f'<a href="{url(q["guide"])}">Full guide</a>' if q.get("guide") in known[1] else f'<a href="{url(q["story"])}">Full story</a>' if q.get("story") in stories else f'<a href="{url("reliability-log")}">Full log</a>' if q.get("log") else ""
         out += player(q, up, more)
     return f'''<header class="top plain"><h1>Videos</h1><p class="lead">Our results{" and guides" if guides else ""} in under two minutes.</p></header>
 <section class="band films">{out}<p class="note">{COOKIES} <a href="{e(SITE["youtube_url"])}">Our YouTube channel</a></p></section>'''
@@ -407,7 +408,7 @@ def saved(papers, guides, posts, order, url):
 <div class="duo-list band"><section><h2>Studies, guides and videos</h2><p class="tip" data-inapp hidden>You are inside another app. Its browser may not keep your list. Open this page in Chrome or Safari.</p>{kept}<p class="empty">Nothing saved yet. Tap Save on a study, a guide or a video. <a href="{url("replications")}">Find a study</a></p></section>
 <section><h2>Figures you follow</h2>{figs}<p class="empty">None yet. Tap Follow on a figure. <a href="{url("macro")}">See the five figures</a></p></section>
 <section><h2>Keep it on your phone</h2><p>It opens like an app, and pages you have opened work without a signal.</p><button type="button" class="btn" id="install" hidden>Add to Home screen</button><p><b>Android, in Chrome.</b> Open the menu, then tap Add to Home screen.</p><p><b>iPhone, in Safari.</b> Tap Share, then Add to Home Screen.</p></section>
-<section><h2>About us</h2>{row(url("about"), "Who runs this", "Two economics students, and how to reach us")}{row(url("method"), "Method", "How each result is checked and graded")}</section></div>'''
+<section><h2>About us</h2>{row(url("about"), "Who runs this", "Two economics students, and how to reach us")}{row(url("method"), "Method", "How each result is checked and graded")}{row(url("reliability-log"), "Reliability log", "Every error we have recorded in our studies")}</section></div>'''
 
 
 def landing(papers, guides, posts, order, url):
@@ -484,14 +485,14 @@ def paper(p, url):
 <p class="lead">{e(" ".join(p["summary"]))}</p></div>{f'<div class="pic">{v.art(p["visuals"]["art"])}</div>' if has else ""}</header>
 <section class="brief"><ol class="story" tabindex="0" aria-label="The study in {len(p["cards"])} cards">{cards}</ol><div class="pips">{pips}</div></section>
 <section class="band sum"><div class="do">{save(p["slug"])}{share(p["slug"], p["question"])}</div>{facts(k, p["main_limit"])}
-<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a>{links(p, url)}{film(p, url)}</p></section>
+<p class="acts"><a class="btn" href="{e(p["paper_url"])}">Original paper</a><a href="{e(code)}">Code and result tables</a>{links(p, url)}{film(p, url)}{log_link(p, url)}</p></section>
 <section class="band sky tabs"><nav class="pills" aria-label="Charts">{tabs}</nav>{panels}</section>
 <section class="band last"><article class="prose wide">{fold(body, KEEP_OPEN["paper"])}<p class="note">{e(byline)}</p></article></section>'''
 
 
 def simple(name, url):
     text = (HERE / "pages" / f"{name}.md").read_text("utf-8")
-    text = re.sub(r"\{\{url:(\w+)\}\}", lambda m: url(m[1]), text)
+    text = re.sub(r"\{\{url:([\w-]+)\}\}", lambda m: url(m[1]), text)
     title, body = re.match(r"# (.*?)\n(.*)", text, re.S).groups()
     body = md(body, name)
     ruler = ('<figure class="ruler" role="img" aria-label="Scale of the gap between our estimate and the paper: Exact up to 5%, Close up to 25%, Qualitative beyond 25%."><div><i>Exact</i><i>Close</i><i>Qualitative</i></div>'
@@ -499,6 +500,59 @@ def simple(name, url):
     grades = ruler + '<dl class="grades">' + "".join(f"<div><dt>{g}</dt><dd>{d}</dd></div>" for g, d in GRADES) + "</dl>"
     body = body.replace("<p>{{grades}}</p>", grades).replace("<p>{{people}}</p>", people())
     return f'<header class="top plain"><h1>{e(title)}</h1></header><section class="band last page-{name}"><article class="prose wide">{fold(body, KEEP_OPEN[name])}</article></section>'
+
+
+WHO = {"audit": "Same AI, separate audit", "self": "Same AI, while working", "person": "A person", "other_ai": "A different AI", "author": "The paper's authors"}
+ERRORS = rows_of(ROOT / "log" / "errors.csv")
+if any(r["found_by"] not in WHO or r["stage"] not in ("before", "after") for r in ERRORS):
+    sys.exit("log/errors.csv: unknown found_by or stage")
+
+
+def logged(p, stage=None):
+    return [r for r in ERRORS if r["piece"] == p["dir"].name.split("_")[0] and stage in (None, r["stage"])]
+
+
+def log_link(p, url):
+    """From a paper's page to its part of the log."""
+    to = f'{url("reliability-log") if url("reliability-log")[0] != "#" else ""}#log-{p["slug"]}'
+    return f'<a href="{to}">Reliability log ({len(logged(p))} errors)</a>' if logged(p) else ""
+
+
+def reliability(papers, url):
+    """Every recorded error in the published replications. Counts come from log/errors.csv."""
+    about = {q["slug"]: q for q in json.loads((ROOT / "log" / "pieces.json").read_text("utf-8"))}
+    shown = [p for p in papers if logged(p)]
+    if any(p["slug"] not in about for p in shown):
+        sys.exit("log/pieces.json: a paper with errors has no entry")
+    rows = [r for p in shown for r in logged(p)]
+    n = lambda **k: sum(all(r[a] == b for a, b in k.items()) for r in rows)
+    same = n(found_by="audit") + n(found_by="self")
+    dots = lambda rs: "".join(f'<i class="{r["found_by"]}"></i>' for r in sorted(rs, key=lambda r: list(WHO).index(r["found_by"])))
+    pic = "".join(f'<li><a href="#log-{p["slug"]}">{e(p["short_cite"])}</a>' + "".join(
+        f'<div class="{s}"><small>{len(logged(p, s))} {t}</small><p aria-hidden="true">{dots(logged(p, s))}</p></div>' for s, t in (("before", "caught before publication"), ("after", "reached readers"))) + "</li>" for p in shown)
+    legend = "".join(f'<li><i class="{k}" aria-hidden="true"></i>{e(t)}: {n(found_by=k)}</li>' for k, t in WHO.items())
+    items = lambda rs: '<ol class="errs">' + "".join(f'<li><p><b>{e(r["type"])}.</b> {e(r["what"])}</p><p class="note">Found by: {e(WHO[r["found_by"]].lower().replace("ai", "AI"))}. {e(r["outcome"])}</p></li>' for r in rs) + "</ol>"
+    ul = lambda x: "<ul>" + "".join(f"<li>{e(i)}</li>" for i in x) + "</ul>"
+    out = ""
+    for p in shown:
+        a, was, now = about[p["slug"]], logged(p, "before"), logged(p, "after")
+        clip = "".join(f'<a href="{url("videos")}{"" if url("videos")[0] == "#" else "#video-" + q["slug"]}">Watch the log in {length(q)}</a>' for q in VIDEOS if q.get("log") == a["id"])
+        fold_ = lambda t, body: f'<details class="fold"><summary><h3>{t}</h3></summary>{body}</details>'
+        checks = '<dl class="grades">' + "".join(f"<div><dt>{e(w)}</dt><dd>{e(c)}.{"" if r == "None" else f" <b>{e(r.rstrip('.'))}.</b>"}</dd></div>" for w, c, r in a["checks"]) + "</dl>"
+        out += (f'<section class="band" id="log-{p["slug"]}"><h2>{e(p["question"])}</h2><p class="note">{e(p["short_cite"])}. Published {day(p["published_date"])}.</p><p class="acts"><a href="{url(p["slug"])}">Read the study</a>{clip}</p>'
+                f'<h3 class="sub">Reached readers: {len(now)}</h3>{items(now) if now else "<p>None recorded.</p>"}'
+                + fold_(f"Caught before publication: {len(was)}", items(was)) + fold_("What AI did, and what a person did", "<h4>AI</h4>" + ul(a["ai"]) + "<h4>Person</h4>" + ul(a["human"]))
+                + fold_("Who checked it", checks) + fold_("What the records cannot show", ul(a["gaps"])) + "</section>")
+    return f'''<header class="top plain"><h1>Reliability log</h1><p class="lead">AI (artificial intelligence) does most of the work on our studies. This page lists every error we have recorded in it: {len(rows)} in {len(shown)} studies, {n(stage="before")} caught before publication and {n(stage="after")} that reached readers.</p></header>
+<section class="band sky"><h2>Who found them</h2><p>The same AI found {same} of the {len(rows)}. So this mostly shows AI checking itself, which is weak evidence.</p><ul class="errkey">{legend}</ul><ul class="errpic">{pic}</ul></section>
+{out}<section class="band sky"><h2>How to read this log</h2><ul class="how">
+<li><b>What counts.</b> A file, text, check or statement about the results that was wrong, misleading, incomplete or against our own rules. Matters of taste do not count.</li>
+<li><b>Errors are not equal.</b> A missing chart description and a wrong quote each count once.</li>
+<li><b>Few errors does not mean correct.</b> The list holds only what someone found.</li>
+<li><b>Approval is not a check.</b> It counts as a check of the numbers only when a record shows what was checked.</li>
+<li><b>Nothing is deleted.</b> When an error is fixed, the fix is added to its entry.</li>
+<li><b>What is covered.</b> The research, texts and charts, not how the videos were made. Entries come from audit reports, working notes and the public code history. The reports and notes are not public.</li>
+</ul><p>Found another one? <a href="mailto:{SITE["email"]}">Write to us</a>. <a href="{SITE["repo_url"]}/blob/main/log/errors.csv">The log as a data file</a></p></section>'''
 
 
 def gaps(body):
@@ -510,12 +564,12 @@ def gaps(body):
 NAV = (("today", "Today"), ("replications", "Research"), ("guides", "Guides"), ("macro", "Data"), ("videos", "Videos"), ("saved", "Saved"), ("method", "Method"), ("about", "About"))
 DOCK = (("today", "Today", "M4 11 12 4l8 7v9H4z"), ("replications", "Research", "M6 3h9l4 4v14H6zM9 12h7M9 16h7"), ("macro", "Data", "M4 20V4m0 16h16M8 15l4-5 3 3 5-7"),
         ("videos", "Watch", "M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM10.500 9l4 3-4 3z"), ("saved", "Saved", "M6 4h12v17l-6-4-6 4z"))
-OPENS = {"guides": "replications", "method": "saved", "about": "saved"}         # which bottom tab lights up for a page without one
+OPENS = {"guides": "replications", "reliability-log": "replications", "method": "saved", "about": "saved"}         # which bottom tab lights up for a page without one
 
 
 def section(here):
     guides = {g["slug"] for g in load_guides()}
-    return here if here in dict(NAV) else "guides" if here in guides else "" if here in ("", "404") else "replications"
+    return here if here in dict(NAV) else "guides" if here in guides else "" if here in ("", "404", "reliability-log") else "replications"
 
 
 def icon(d):
@@ -529,7 +583,7 @@ def shell(body, url, here, logo):
     draft = '<p class="draft">Private draft. Not published.</p>' if DRAFT else ""
     here_url = SITE["base_url"] + (here + "/" if here not in ("", "404") else "")
     return f'''<a class="skip" href="#main">Skip to content</a>{draft}<header class="bar"><a class="brand" href="{url("today")}"><img src="{logo}" width="56" height="56" alt=""><span>{e(SITE["name"])}<small>{e(SITE["tagline"])}</small></span></a><nav aria-label="Site">{nav}</nav><button type="button" class="send" data-share="{here_url}" data-title="{e(SITE["name"])}" aria-label="Share this page">{icon("M12 15V3m-4 4 4-4 4 4M5 12v8h14v-8")}</button></header>
-<main id="main" tabindex="-1">{body}</main><footer><div><p>{e(SITE["name"])}</p><p>{e(SITE["description"])}</p><p>Informational only. Not investment advice.</p></div><nav aria-label="Links"><a href="{url("method")}">Method</a><a href="{url("about")}">About</a><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><a href="{e(SITE["repo_url"])}">Code on GitHub</a><a href="{e(SITE["linkedin_url"])}">LinkedIn</a><a href="{e(SITE["youtube_url"])}">YouTube</a></nav></footer>
+<main id="main" tabindex="-1">{body}</main><footer><div><p>{e(SITE["name"])}</p><p>{e(SITE["description"])}</p><p>Informational only. Not investment advice.</p></div><nav aria-label="Links"><a href="{url("method")}">Method</a><a href="{url("reliability-log")}">Reliability log</a><a href="{url("about")}">About</a><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><a href="{e(SITE["repo_url"])}">Code on GitHub</a><a href="{e(SITE["linkedin_url"])}">LinkedIn</a><a href="{e(SITE["youtube_url"])}">YouTube</a></nav></footer>
 <nav class="dock" aria-label="Main sections">{dock}</nav><p class="toast" role="status" hidden></p>'''
 
 
@@ -574,6 +628,7 @@ def main():
         yield "videos", "Videos", "Short videos on our results.", videos(papers, guides, url, up)
         yield "saved", "Saved", "Studies, videos and figures kept in this browser.", saved(papers, guides, posts, order, url)
         yield "method", "Method", "How papers are chosen, rebuilt and graded, and how macro posts are checked.", simple("method", url)
+        yield "reliability-log", "Reliability log", "Every error we have recorded in our published studies, whether it reached readers and who found it.", reliability(papers, url)
         yield "about", "About", "Who runs India Evidence Desk, and how to reach us.", simple("about", url)
 
     out = ROOT / "_site"

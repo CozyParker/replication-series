@@ -40,6 +40,8 @@ A grade says whether the number can be rebuilt. It does not say that the paper's
 
 Claude, an AI (artificial intelligence) model, writes the code and drafts the identification, theory and write-up files. A person chooses or approves the paper, ratifies the identification and theory files, and confirms the grade.
 
+Every error we find in a study, by AI or a person, goes in the [reliability log]({{url:reliability-log}}), including errors found after publication.
+
 ## The macro tracker
 
 Each post covers the latest release of one Indian indicator. Figures come from the official release, a copy of which is saved with its address and date. Claude drafts the text and the chart. A separate check then traces every number back to the saved release, and Varun approves the post before it is published.

@@ -1,0 +1,172 @@
+[
+ {
+  "id": "r07",
+  "slug": "contract-risk-private-investment",
+  "ai": [
+   "Ranked the candidate papers and recommended this one.",
+   "Rebuilt the sample, wrote all the code and ran every estimate.",
+   "Drafted the identification file, theory file, write-up, post and charts.",
+   "Audited its own work in a separate session: 12 points, of which 10 were errors."
+  ],
+  "human": [
+   "Varun chose the paper.",
+   "Varun had the write-up put the paper's own theory at its centre.",
+   "Varun allowed the paper's published values to appear beside ours.",
+   "No record shows a person changing a number."
+  ],
+  "checks": [
+   [
+    "Same AI, separate audit",
+    "Full rerun from the raw files, every number in the post, chart and write-up, and the paper's tables",
+    "Numbers passed. Text passed on the second check."
+   ],
+   [
+    "Same AI, second software",
+    "The main and theory estimates, in R",
+    "Same results"
+   ],
+   [
+    "Same AI, no separate audit",
+    "Website charts, record counts and the 3% figure, added after the audit",
+    "No error recorded"
+   ],
+   [
+    "Varun",
+    "Approved the method, grade, theory file, post, chart and write-up",
+    "Approval. No record of which numbers were checked."
+   ],
+   [
+    "Any other person",
+    "No check recorded",
+    "None"
+   ],
+   [
+    "Different AI",
+    "Not done",
+    "None"
+   ],
+   [
+    "Original authors",
+    "Not contacted",
+    "None"
+   ]
+  ],
+  "gaps": [
+   "That the theory test was written before it was run. The repository shows both in a single commit.",
+   "Which version of the AI model carried out the audit."
+  ]
+ },
+ {
+  "id": "r08",
+  "slug": "development-banks-project-size",
+  "ai": [
+   "Wrote the four candidate theories, compared 15 papers and chose this one on scores.",
+   "Rebuilt the sample, wrote all the code and ran every estimate.",
+   "Drafted the identification file, theory file, write-up, story, guide, post and charts.",
+   "Audited its own work in a separate session: 14 points, of which 11 were errors, and one more error outside the list."
+  ],
+  "human": [
+   "Varun kept all four theories. AI had recommended one.",
+   "Varun chose the lower grade, Qualitative, which AI had recommended.",
+   "No record shows a person changing a number."
+  ],
+  "checks": [
+   [
+    "Same AI, separate audit",
+    "Full rerun from the raw files, all texts and the paper's tables, read from a stored copy of the publisher's page",
+    "Numbers passed. Text passed on the second check."
+   ],
+   [
+    "Same AI, working session",
+    "Three disputed points on the publisher's live page",
+    "Confirmed"
+   ],
+   [
+    "Same AI, second software",
+    "The three main estimates, in R",
+    "Same results"
+   ],
+   [
+    "Same AI, no separate audit",
+    "The scores of the 15 papers, the website's code, the YouTube descriptions, the LinkedIn picture and the story video",
+    "No error recorded"
+   ],
+   [
+    "Varun",
+    "Approved the method, grade, theory file, texts and publication",
+    "Approval. No record of which numbers were checked."
+   ],
+   [
+    "Any other person",
+    "No check recorded",
+    "None"
+   ],
+   [
+    "Different AI",
+    "Not done",
+    "None"
+   ],
+   [
+    "Original authors",
+    "Not contacted",
+    "None"
+   ]
+  ],
+  "gaps": [
+   "That the theory test was written before it was run. The audit found the plan and the results saved at the same time.",
+   "Which version of the AI model carried out the audit."
+  ]
+ },
+ {
+  "id": "r06",
+  "slug": "rural-roads-farm-work",
+  "ai": [
+   "Picked this paper from the earlier candidate list, as the lead for theory 1.",
+   "Wrote all the code and ran every estimate, including the Census comparison.",
+   "Drafted the identification file, theory files, write-up, post, picture and video.",
+   "Audited its own work in a separate session: six required fixes, then one more on the second check."
+  ],
+  "human": [
+   "Varun downloaded the authors' data file.",
+   "Varun ratified the identification file and the test plan before estimation.",
+   "Varun confirmed the grade and the theory result.",
+   "No record shows a person changing a number."
+  ],
+  "checks": [
+   [
+    "Same AI, separate audit",
+    "Rerun of all scripts, independent code for the main estimates, all texts and the video's script",
+    "Numbers passed. Text passed on the second check."
+   ],
+   [
+    "Same AI, working session",
+    "Table 5 and footnote 16 in the authors' own copy of the paper",
+    "Confirmed"
+   ],
+   [
+    "Varun",
+    "Approved the method, grade, theory result and publication",
+    "Approval. No record of which numbers were checked."
+   ],
+   [
+    "Any other person",
+    "No check recorded",
+    "None"
+   ],
+   [
+    "Different AI",
+    "Not done",
+    "None"
+   ],
+   [
+    "Original authors",
+    "Not contacted",
+    "None"
+   ]
+  ],
+  "gaps": [
+   "Bandwidths above 84 people were not run, because the authors' full file was too large to transfer.",
+   "Which version of the AI model carried out the audit."
+  ]
+ }
+]

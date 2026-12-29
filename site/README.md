@@ -23,6 +23,10 @@ To go live: set Pages to deploy from GitHub Actions in the repository settings, 
 
 After the video is public on YouTube, add an entry at the top of `site/videos.json`: the YouTube id, the title as on YouTube, the date, the length in seconds, one or two sentences, the transcript from the caption file and, if it is about a replication, the `paper` slug, `guide` for a guide, or `story` (the story page's slug) for a behind-the-scenes video, which links the two pages. An entry with an empty `youtube` id shows only in a draft. Put a 720 by 1280 WebP of the thumbnail in `site/assets/`. YouTube is contacted only when a visitor presses play.
 
+## Reliability log
+
+`/reliability-log/` lists every recorded error. When a new replication is published, run `python site/import_log.py <reliability-log folder>` to copy `errors.csv` into `log/`, and add the paper to `log/pieces.json` (what AI did, what a person did, who checked it, what the records cannot show). The paper's page then links to its part of the log. The counts are computed. Entries are never removed; add a fix to `outcome`. A log video has `log` with the paper's id (such as `r07`) in `videos.json`, instead of `paper`.
+
 ## Phone version
 
 `app.css` and `app.js` add the bottom tabs, the Today and Saved pages, study cards, saving, following, sharing and offline reading (`sw.js`). `landing.html` is the main address; the app opens on `/today/`. Saved items stay in the reader's browser.
