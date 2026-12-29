@@ -1,0 +1,219 @@
+1
+00:00:00,500 --> 00:00:01,740
+We found 19 mistakes
+
+2
+00:00:01,740 --> 00:00:02,860
+in our first study.
+
+3
+00:00:02,860 --> 00:00:05,100
+We caught 15 before we published it.
+
+4
+00:00:05,100 --> 00:00:06,277
+4 got out.
+
+5
+00:00:06,397 --> 00:00:08,197
+The last one got past us twice.
+
+6
+00:00:08,197 --> 00:00:09,234
+We will come to it.
+
+7
+00:00:09,654 --> 00:00:11,534
+The study asks if private companies
+
+8
+00:00:11,534 --> 00:00:12,414
+put in more money
+
+9
+00:00:12,414 --> 00:00:14,334
+when they carry more of the risk.
+
+10
+00:00:14,334 --> 00:00:16,814
+AI wrote the code and the drafts.
+
+11
+00:00:16,814 --> 00:00:19,134
+Then a separate session of the same AI
+
+12
+00:00:19,134 --> 00:00:19,988
+checked them.
+
+13
+00:00:20,308 --> 00:00:21,868
+The checker ran it all again.
+
+14
+00:00:21,868 --> 00:00:23,548
+It got the same main number.
+
+15
+00:00:23,548 --> 00:00:25,308
+0.359.
+
+16
+00:00:25,308 --> 00:00:26,336
+So that held.
+
+17
+00:00:26,656 --> 00:00:28,936
+But one mistake helped our own story.
+
+18
+00:00:28,936 --> 00:00:30,856
+Our chart left out the one later check
+
+19
+00:00:30,856 --> 00:00:31,900
+that did not fit it.
+
+20
+00:00:32,120 --> 00:00:35,440
+We also counted 2,215 projects.
+
+21
+00:00:35,440 --> 00:00:36,720
+Those were records.
+
+22
+00:00:36,720 --> 00:00:38,905
+Some projects were in there many times.
+
+23
+00:00:39,125 --> 00:00:40,845
+Even the checker got one wrong.
+
+24
+00:00:40,845 --> 00:00:42,285
+Its new rule would have blocked
+
+25
+00:00:42,285 --> 00:00:43,574
+one of our own tables.
+
+26
+00:00:43,994 --> 00:00:45,474
+Now, the 4 that got out.
+
+27
+00:00:45,474 --> 00:00:47,234
+We graded the match exact.
+
+28
+00:00:47,234 --> 00:00:48,594
+A reader could think that means
+
+29
+00:00:48,594 --> 00:00:50,026
+the finding is true.
+
+30
+00:00:50,246 --> 00:00:52,046
+We called our data tracker weekly.
+
+31
+00:00:52,046 --> 00:00:53,646
+It has no fixed schedule.
+
+32
+00:00:53,646 --> 00:00:55,158
+A person caught that one.
+
+33
+00:00:55,378 --> 00:00:57,097
+Then, a check we had planned.
+
+34
+00:00:57,097 --> 00:00:58,457
+We kept only the projects
+
+35
+00:00:58,457 --> 00:00:59,977
+measured in megawatts.
+
+36
+00:00:59,977 --> 00:01:01,177
+The link got weaker,
+
+37
+00:01:01,177 --> 00:01:02,617
+and it could be zero.
+
+38
+00:01:02,617 --> 00:01:04,392
+We left that out of the write-up.
+
+39
+00:01:04,712 --> 00:01:05,712
+And the last one.
+
+40
+00:01:05,712 --> 00:01:07,152
+We had planned to split the money
+
+41
+00:01:07,152 --> 00:01:08,272
+into two parts.
+
+42
+00:01:08,272 --> 00:01:09,552
+The size of the project,
+
+43
+00:01:09,552 --> 00:01:11,072
+and the private share.
+
+44
+00:01:11,072 --> 00:01:13,712
+Riskier contracts go with bigger projects.
+
+45
+00:01:13,712 --> 00:01:14,832
+But the private share
+
+46
+00:01:14,832 --> 00:01:16,402
+shows no clear change.
+
+47
+00:01:16,622 --> 00:01:18,662
+That changes how you read the result.
+
+48
+00:01:18,662 --> 00:01:19,912
+And we left it out.
+
+49
+00:01:20,332 --> 00:01:21,652
+The checker missed it.
+
+50
+00:01:21,652 --> 00:01:23,172
+Our own first list of mistakes
+
+51
+00:01:23,172 --> 00:01:24,212
+missed it too.
+
+52
+00:01:24,212 --> 00:01:25,732
+And no outside economist
+
+53
+00:01:25,732 --> 00:01:27,231
+has checked this work yet.
+
+54
+00:01:27,551 --> 00:01:28,871
+So there may be a twentieth.
+
+55
+00:01:28,871 --> 00:01:30,409
+If you find it, tell us.

@@ -1,0 +1,38 @@
+We rebuilt a published study of green energy contracts. Then we kept a list of every mistake we found in our own work. Most were caught before we published. Four were not. This video shows what went wrong, and which one got past us twice.
+
+THE STUDY
+Governments sign contracts with private companies to build green energy projects. Some contracts pass more of the risk to the company. A published paper found that these contracts go with more private money. We ran its main test again with our own code and got the same number. We also found that the result depends on Brazil.
+
+HOW THE WORK WAS CHECKED
+AI (artificial intelligence) wrote the analysis code and the drafts. A separate session of the same AI then checked them. It ran everything again. The main number held.
+
+WHAT WE CAUGHT IN TIME
+One mistake helped our own story. Our chart left out the one later check that did not fit it. We also called records projects, although some projects are recorded many times. The checker made a mistake too: its new rule would have blocked one of our own tables.
+
+THE FOUR THAT GOT OUT
+We graded the match as exact. A reader could think that means the finding is true. It only means that the number matches.
+
+We called our data tracker weekly. It has no fixed schedule. A person caught that one, not the AI.
+
+We left out a check that we had planned. It keeps only the projects measured in megawatts. The link gets weaker, and it could be zero.
+
+The last one matters most for how you read the result. Private money is the size of a project times the private share. We had planned to test the two parts separately. Riskier contracts go with bigger projects. The private share shows no clear change. We ran this test and did not mention it in the write-up.
+
+WHY IT GOT PAST US TWICE
+The checker missed it. We then made a first list of our mistakes, and that list missed it too. We found it when we compared our plan with the write-up, line by line.
+
+WHAT WE DID ABOUT IT
+We added the missing checks to the write-up. The page shows the date of each change.
+
+THE LIMITS OF THIS LOG
+A list like this shows only the mistakes that someone found. The same AI did the work and most of the checking, so it can miss the same thing again. We approved the method and the result, but we have no record of a person rechecking the numbers. A different AI, an outside economist and the authors of the paper have not checked them yet.
+
+TELL US
+There may be a twentieth mistake. If you find it, write it in the comments. We will check it and add it to the log.
+
+ABOUT US
+India Evidence Desk rebuilds published economics papers, tracks Indian economic data and writes guides. Our website, IED Research, holds the code, the sources and the limits. The links are in our posts on LinkedIn, on the India Evidence Desk page.
+
+CREDITS
+Paper: Fleta-Asín and Muñoz (2024), "Risk allocation schemes between public and private sectors in green energy projects", Journal of Environmental Management 357, article 120650.
+Data: Fernández-Olmos and others (2025), improved World Bank project database, Zenodo, record 14786273, CC BY 4.0 (Creative Commons Attribution).

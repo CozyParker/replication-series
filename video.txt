@@ -1,0 +1,9 @@
+We found 19 mistakes in our first study. We caught 15 before publishing.
+
+4 got out. One of them got past us twice.
+
+The video shows which one, and how it changes the way you read the result.
+
+Our website holds our replications of published economics papers, our tracker of Indian economic data and our guides, with sources and limits.
+IED Research: https://cozyparker.github.io/replication-series/
+The corrected write-up: https://cozyparker.github.io/replication-series/contract-risk-private-investment/

@@ -1,0 +1,33 @@
+We found 19 mistakes in our first study. We caught 15 before publishing. 4 got out.
+
+The study is our replication of Fleta-Asín and Muñoz (2024), on whether renewable energy contracts that pass more risk to a company go with more private investment. AI (artificial intelligence) wrote the code and the drafts. A separate session of the same AI checked them. This is the log.
+
+The main number held. The checker reran everything and got the published estimate: 0.359.
+
+The 4 that got out, all now corrected:
+1. We left out planned checks, and one changes how to read the result. Private investment is project size times the private share. Riskier contracts go with bigger projects (0.343, p = 0.015). The private share shows no clear change (0.016, p = 0.21). The checker missed this. So did our first list of mistakes, a day earlier.
+2. We left out another planned check. With only projects measured in megawatts, the estimate is 0.288 and not significant (p = 0.11).
+3. We graded the match "Exact". A reader could take that to mean the finding is true.
+4. We called our data tracker weekly. It has no fixed schedule. A person caught this one.
+
+The 15 we caught before publishing:
+- The chart left out the one later check that did not fit our story (0.091, p = 0.04).
+- We called 2,215 records projects. They cover 2,007.
+- We misread which contracts carry the result.
+- We said data labels differ throughout the paper. They differ in two tables.
+- One estimate was off by 0.001.
+- We treated p = 0.06 as a finding and p = 0.08 as none.
+- Some notes presented differences from the paper as its authors' errors.
+- Three gaps in the texts: data sources, units, and two rows in the chart's description.
+- A chart note explained significance wrongly.
+- Three faults in the code's setup: a download step, a missing data check, and a hole in that check.
+- The checker's own advice would have blocked one of our tables.
+
+We approved the method and the result, but have no record of a person rechecking the numbers. A different AI, an outside economist and the authors have not checked them. If you find a 20th mistake, tell us.
+
+Our website holds our replications of published economics papers, our tracker of Indian economic data and our guides, with sources and limits.
+IED Research: https://cozyparker.github.io/replication-series/
+The corrected write-up: https://cozyparker.github.io/replication-series/contract-risk-private-investment/
+
+Paper: https://doi.org/10.1016/j.jenvman.2024.120650
+Data: Fernández-Olmos et al. (2025), CC BY 4.0 (Creative Commons Attribution), https://doi.org/10.5281/zenodo.14786273
