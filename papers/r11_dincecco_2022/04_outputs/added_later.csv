@@ -1,0 +1,33 @@
+id,what,value
+A1,Bootstrap p without Uttar Pradesh,0.30893
+A2,Slope in Uttar Pradesh alone,0.61827
+A2,  robust p,0.31641
+A2,  districts,75.0
+A3,Standard deviation of exposure,0.09633
+A3,Percent brighter for one standard deviation,15.15176
+A3,"  low end, clustered by state",0.22079
+A3,"  high end, clustered by state",32.30715
+A3,Percent brighter for one battle 10 km from the centre,14.24163
+A3,"  low end, clustered by state",0.20836
+A3,"  high end, clustered by state",30.24013
+A4,"Fake maps, range 100 km: share as strong as the real one",0.0015
+A4,"Fake maps, range 100 km: share past 1.96",0.157
+A4,"Fake maps, range 200 km: share as strong as the real one",0.0075
+A4,"Fake maps, range 200 km: share past 1.96",0.1975
+A4,"Fake maps, range 400 km: share as strong as the real one",0.011
+A4,"Fake maps, range 400 km: share past 1.96",0.225
+A4,"Fake maps, range 600 km: share as strong as the real one",0.0085
+A4,"Fake maps, range 600 km: share past 1.96",0.2305
+A4,"Fake maps, range 1000 km: share as strong as the real one",0.011
+A4,"Fake maps, range 1000 km: share past 1.96",0.2405
+A5,States whose removal lifts the state-clustered p above 0.05,12.0
+A5,Percent of the estimate lost without Uttar Pradesh,44.08854
+A6,"Outcome ln(light), nothing added: estimate",1.31264
+A6,  robust standard error,0.39427
+A6,  robust p,0.00092
+A6,"  p, clustered by state",0.09797
+A6,  bootstrap p,0.21372
+A6,  districts,657.0
+A7,"First-stage F, clustered by state",15.86159
+A7,Districts with instrument = 1,50.0
+A8,Largest robust p for old battles over all planned checks,0.03382

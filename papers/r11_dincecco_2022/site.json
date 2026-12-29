@@ -1,0 +1,51 @@
+{
+  "published": false,
+  "slug": "old-battles-district-development",
+  "short_cite": "Dincecco et al. (2022)",
+  "paper_title": "Pre-Colonial Warfare and Long-Run Development in India",
+  "journal": "The Economic Journal 132(643), 981-1010",
+  "paper_url": "https://doi.org/10.1093/ej/ueab089",
+  "theme": "Development economics",
+  "unit": "districts",
+  "question": "Did old battles make parts of India richer?",
+  "main_limit": "Almost half of the estimate rests on Uttar Pradesh. When whole states are counted, the link misses the 5% level in the strictest test (p = 0.137), as the authors also report. It is not proof that war made places richer.",
+  "guide": "replicate-battles-paper",
+  "one": "The published link replicates exactly and beats about 99% of the smooth random maps we drew. But it leans on Uttar Pradesh and misses the strictest test by state.",
+  "landing": {"big": "1 in 5", "text": "The published link between old battles and light at night replicates exactly. One in five random maps passes the usual test too, but the real map is stronger than 99% of the smooth ones we drew."},
+  "cards": [
+    ["The question", "", "Are Indian districts near old battles more developed today?", "Development is measured by light at night.", ""],
+    ["What the paper found", "1.465", "Districts near more battles of 1000 to 1757 are brighter at night.", "Same state, equal population density, similar geography.", "dk"],
+    ["What we got", "1.465", "Our own code gives the same number from the authors' file.", "660 districts.", "gn"],
+    ["Random maps", "22%", "of 2,000 smooth random maps pass the usual test too. It should be 5%.", "The real map is stronger than 99% of them. With battles placed at random: 97% to 98%.", "dk"],
+    ["What it means", "", "The link is rarely this strong by chance, but it is less certain than it first looks.", "It leans on Uttar Pradesh and misses the strictest test by state. Not proof of a cause.", ""]
+  ],
+  "chart": {
+    "title": "The link stays above zero, but not always clearly",
+    "subtitle": "Difference in the logarithm of light at night for one unit more exposure to old battles.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "exposure",
+    "se_column": "se",
+    "axis": [-1, 4.5],
+    "ticks": [-1, 0, 1, 2, 3, 4],
+    "headline_check": "Headline",
+    "headline_label": "Our code, authors' data",
+    "rows": [
+      {"check": "Later battles", "label": "Later battles added"},
+      {"check": "Old population", "label": "Population of the year 1000 in place of 1990"},
+      {"check": "No north-west", "label": "Without Punjab, Haryana, Himachal Pradesh, Chandigarh and Delhi"},
+      {"check": "No Uttar Pradesh", "label": "Without Uttar Pradesh"}
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. The published line treats every district as separate evidence. All of ours count the districts of a state together. The stricter bootstrap version (p = 0.137) is not drawn.",
+    "source": "Data: Dincecco, Fenske, Menon and Mukherjee (2021), Zenodo 5583263, CC BY 4.0 (Creative Commons Attribution)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A 2022 study finds that Indian districts near more battles, fought between 1000 and 1757, are brighter at night today.",
+    "We ran our own code on the authors' data and got the same number. Another team had already reproduced the paper in 2025.",
+    "One in five random maps passes the usual test too, but the real map is stronger than about 99% of the smooth ones we drew. The link leans on Uttar Pradesh, and it misses the strictest test by state, as the authors also report."
+  ],
+  "visuals": {"art": "battle"}
+}

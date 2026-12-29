@@ -274,5 +274,63 @@
    "Whether the independence scores match the laws. We did not check them.",
    "Which version of the AI model carried out the audit."
   ]
+ },
+ {
+  "id": "r11",
+  "slug": "old-battles-district-development",
+  "ai": [
+   "Chose the theory, compared 10 papers and chose this one.",
+   "Wrote and locked the identification file and the test plan before any regression.",
+   "Wrote all the code and ran every estimate.",
+   "Drafted the write-up, guide, posts and pictures.",
+   "Audited its own work in a separate session. The first check of the write-up failed on eight points. The second asked for two more changes. All were made."
+  ],
+  "human": [
+   "Varun set the steps and rules for this and later papers, and asked for them to run without approval up to publication.",
+   "No person chose the theory, the paper or the method.",
+   "No record shows a person changing a number."
+  ],
+  "checks": [
+   [
+    "Same AI, separate audit",
+    "Independent code for all estimates, a rerun of all scripts, and every number in the write-up",
+    "Numbers passed. The text failed on eight points at first. The second check asked for two more changes, one of them caused by the audit's own advice."
+   ],
+   [
+    "Same AI, separate audit",
+    "Every number and claim in the post, the videos, the guide and the page",
+    "Numbers passed. Two gaps in the texts and files were fixed."
+   ],
+   [
+    "Same AI, second software",
+    "The headline and the main theory test, in a standard statistics package",
+    "Same results"
+   ],
+   [
+    "Varun",
+    "No check of the method or the numbers recorded",
+    "None"
+   ],
+   [
+    "Any other person",
+    "No check recorded",
+    "None"
+   ],
+   [
+    "Different AI",
+    "Not done",
+    "None"
+   ],
+   [
+    "Original author",
+    "Not contacted",
+    "None"
+   ]
+  ],
+  "gaps": [
+   "Whether the list of battles matches its source book. The package holds only the finished measure.",
+   "Whether the journal version of the earlier replication by another team differs from its working paper. We read the working paper.",
+   "Which version of the AI model carried out the audit."
+  ]
  }
 ]

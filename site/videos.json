@@ -1,5 +1,29 @@
 [
   {
+    "slug": "old-battles-random-maps",
+    "short": "Which map of India is real?",
+    "youtube": "",
+    "title": "Did old battles make parts of India richer? We checked with random maps",
+    "published_date": "2026-12-30",
+    "seconds": 80,
+    "image": "video-old-battles-random-maps.webp",
+    "text": "We rebuilt a 2022 result on old battles and light at night, then asked how often a random map does as well.",
+    "paper": "old-battles-district-development",
+    "transcript": "Four maps of India. One shows old battles. Three are random. Random maps can fool a study. So how sure can we be of a real one? War destroys. But a ruler under threat also builds. Taxes, officials, an army. These can outlast the war. So a study asked: are districts near old battles richer today? It counts land battles from the year 1000 to 1757. Then it measures light at night, seen from space. It compares districts of the same state, with equal population density. We ran it with our own code. The study says 1.465. We get 1.465. Districts near more battles are brighter today. Now the random maps. Neighbours look alike, so many smooth patterns can look important. We drew two thousand, and ran the same test. About one in five passed. It should be one in twenty. But the real map beat ninety nine percent of them. Two weak spots. Leave out Uttar Pradesh, and almost half of the link is gone. And in the strictest test, which counts whole states, it no longer passes. The authors say so too. So did war make these places richer? We cannot say. Battles may have been fought near places that were already settled. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "test-map-with-fake-maps",
+    "short": "Test a map with fake maps",
+    "youtube": "",
+    "title": "Is a pattern on a map just chance? Test it with fake maps",
+    "published_date": "2026-12-30",
+    "seconds": 67,
+    "image": "video-test-map-with-fake-maps.webp",
+    "text": "Match a published number with one free file, then see how many random maps pass the same test.",
+    "guide": "replicate-battles-paper",
+    "transcript": "Two things on a map can match by chance. Here is how to check. Five short steps, with one free file. Step one. Get the paper and the data. The study links old battles in India to more light at night today. The number to match is 1.465. The authors' file is free, and needs no account. Step two. Compare like with like. The same state, equal population density, and similar geography. Step three. Match the number. The paper says 1.465. We get 1.465. Step four. Draw fake maps. Random, but smooth, so that neighbours look alike. Put each one in place of the real map. Out of a thousand, about one in five passes the usual test. Fewer than one in a hundred is as strong as the real map. Step five. Leave out one state at a time. Without Uttar Pradesh, the link falls to 0.819. The link beats almost every fake map, but it leans on one state. A match is the start of a check, not the end. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "central-bank-independence",
     "short": "One odd value in a study of inflation",
     "youtube": "",

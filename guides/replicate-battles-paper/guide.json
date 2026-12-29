@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-battles-paper",
+  "title": "How to test a map with fake maps: old battles and light at night in India",
+  "short": "Test a map with fake maps",
+  "facts": "Five steps, one free file, one short script",
+  "main_trap": "Neighbouring places look alike. One in five random maps passes the usual test.",
+  "summary": "Rebuild the main number of Dincecco, Fenske, Menon and Mukherjee (2022) on your own computer, then test it with 1,000 random maps and without one state at a time. You need one 33 MB (megabyte) download and about 30 lines of Python.",
+  "data_url": "https://doi.org/10.5281/zenodo.5583263",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

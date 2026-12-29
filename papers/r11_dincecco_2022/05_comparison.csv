@@ -1,0 +1,5 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,Table 1 col 3,1.465,0.37,660,1.4646,0.36965,660,True,True,1.0,Exact,Table 1 col 3,"authors' data file, own code"
+P1,Table 1 col 1,3.713,0.305,660,3.71309,0.30533,660,True,True,1.0,Exact,Table 1 col 1,"authors' data file, own code"
+P1,Table 1 col 2,1.601,0.38,660,1.6005,0.37956,660,True,True,1.0,Exact,Table 1 col 2,"authors' data file, own code"
+P2,Table 2 col 3,3.482,1.389,660,3.48225,1.38935,660,True,True,1.0,Exact,Table 2 col 3,"authors' data file, own code; standard error without the small-sample factor, as the default of ivreg2"

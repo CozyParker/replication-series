@@ -66,3 +66,16 @@ r10-07,r10,2026-12-29,before,Wrong statement,The LinkedIn post tied the 0.6 perc
 r10-08,r10,2026-12-29,before,Left out,The guide video did not say that the author claims no cause.,audit,Fixed before publication.
 r10-09,r10,2026-12-29,before,Wrong statement,"Two video descriptions and the guide said that the inflation figures come from the World Bank. Some gaps are filled in, and 250 values have a source we could not identify.",audit,Fixed before publication.
 r10-10,r10,2026-12-29,before,Misleading wording,"A card on the paper page said that the link is smaller than it first looks. In the hardest test it is larger, and less certain.",audit,Fixed before publication.
+r11-01,r11,2026-12-29,before,Wrong number,The first version of the code lost accuracy from the fifth digit on. The estimate without Uttar Pradesh came out as 0.8185 instead of 0.8189. A second software package showed it.,self,Fixed before publication.
+r11-02,r11,2026-12-29,before,Left out,"The write-up did not mention that another team had already published a replication of the same paper, in 2025.",audit,Fixed before publication.
+r11-03,r11,2026-12-29,before,Wrong statement,Explained a gap to one published p-value (0.037 against our 0.047) by the wrong cause. The published value comes from a regression with another outcome.,audit,Fixed before publication.
+r11-04,r11,2026-12-29,before,Left out,"One check did not match the paper (1.508 against 1.313), and nothing said so. The paper uses the logarithm of light without adding 1.",audit,Fixed before publication.
+r11-05,r11,2026-12-29,before,Left out,"The write-up did not mention the authors' own two tests for likeness between neighbours, or that many of our checks repeat their appendix.",audit,Fixed before publication.
+r11-06,r11,2026-12-29,before,Rule missed,The plan promised p-values by the paper's usual test beside the stricter ones. The write-up gave only the stricter ones.,audit,Fixed before publication.
+r11-07,r11,2026-12-29,before,Misleading wording,Said that the real map is stronger than 99% of random maps. That holds for the smooth maps we drew. With randomly placed battles it is 97% to 98%.,audit,Fixed before publication.
+r11-08,r11,2026-12-29,before,Rule missed,Two looks added after the results were not named in the write-up.,audit,Fixed before publication.
+r11-09,r11,2026-12-29,before,Wrong statement,"Two statements about the paper were not exact: how the Khyber Pass enters, and that it never compares direct and princely rule.",audit,Fixed before publication.
+r11-10,r11,2026-12-29,before,Wrong statement,"Said that the paper's land tax results point the same way as our test by type of colonial rule. The paper's estimates are larger in the princely states, only less certain. The audit itself had advised this sentence.",audit,Fixed before publication.
+r11-11,r11,2026-12-29,before,Credit missing,Presented the test without each state as our addition. The authors ran it themselves.,audit,Fixed before publication.
+r11-12,r11,2026-12-29,before,Limit left out,"The texts for the guide video did not say that the link misses the strictest test by state, and did not name the earlier replication.",audit,Fixed before publication.
+r11-13,r11,2026-12-29,before,No public code,The figures for randomly placed battles had no code in the public files.,audit,Fixed before publication.

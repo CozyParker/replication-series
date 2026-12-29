@@ -1,0 +1,13 @@
+real t 3.962077142901294 clustered t 2.0668258248440177
+Gaussian, range 100 km                                     robust: >1.96 0.145 >=real 0.0010 | clustered: >2.03 0.064 >=real 0.060 | |b|>=real 0.000 maps 2000
+Same ranks, real distribution, range 100 km                robust: >1.96 0.133 >=real 0.0020 | clustered: >2.03 0.081 >=real 0.077 | |b|>=real 0.000 maps 2000
+Gaussian, range 303 km                                     robust: >1.96 0.190 >=real 0.0120 | clustered: >2.03 0.086 >=real 0.082 | |b|>=real 0.000 maps 2000
+Same ranks, real distribution, range 303 km                robust: >1.96 0.182 >=real 0.0100 | clustered: >2.03 0.095 >=real 0.090 | |b|>=real 0.004 maps 2000
+Gaussian, range 600 km                                     robust: >1.96 0.222 >=real 0.0155 | clustered: >2.03 0.096 >=real 0.091 | |b|>=real 0.000 maps 2000
+Same ranks, real distribution, range 600 km                robust: >1.96 0.206 >=real 0.0200 | clustered: >2.03 0.108 >=real 0.101 | |b|>=real 0.013 maps 2000
+60 battles at random places                                robust: >1.96 0.276 >=real 0.0180 | clustered: >2.03 0.145 >=real 0.140 | |b|>=real 0.506 maps 2000
+60 battles in 12 random clusters                           robust: >1.96 0.255 >=real 0.0170 | clustered: >2.03 0.138 >=real 0.130 | |b|>=real 0.486 maps 2000
+100 battles at random places                               robust: >1.96 0.344 >=real 0.0275 | clustered: >2.03 0.192 >=real 0.183 | |b|>=real 0.448 maps 2000
+100 battles in 12 random clusters                          robust: >1.96 0.273 >=real 0.0230 | clustered: >2.03 0.131 >=real 0.124 | |b|>=real 0.329 maps 2000
+150 battles at random places                               robust: >1.96 0.394 >=real 0.0330 | clustered: >2.03 0.226 >=real 0.217 | |b|>=real 0.376 maps 2000
+150 battles in 12 random clusters                          robust: >1.96 0.307 >=real 0.0335 | clustered: >2.03 0.152 >=real 0.141 | |b|>=real 0.218 maps 2000

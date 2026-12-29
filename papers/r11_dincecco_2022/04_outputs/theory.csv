@@ -1,0 +1,6 @@
+test,label,b,se,p,lo,hi,n,states
+T1,Exposure x indirect rule,-0.62078,0.72015,0.39627,-2.0984,0.85684,634,28.0
+T2,Wild cluster bootstrap p for the product,,,0.40444,,,634,
+T3,"Slope, direct rule",1.4211,0.79743,0.08598,-0.21509,3.05729,634,28.0
+T3,"Slope, indirect rule",0.80032,0.82533,0.3408,-0.89311,2.49375,634,28.0
+T4,Exposure on ln(population density in 1000),0.0213,0.00972,0.03556,0.00153,0.04107,660,34.0

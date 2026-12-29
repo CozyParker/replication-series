@@ -1,0 +1,3 @@
+Locked 2026-12-29T16:57:02Z, before any regression
+17211bc294c88db7e771c56ac4bec4139bac5c1a6eaffb3e53f1ac504818156a  01_identification.md
+f620ecf9df5c159ce3efbc14043780e889e6002d3bd1aafafa3f5d3b2bb4f7c5  07_theory_plan.md
