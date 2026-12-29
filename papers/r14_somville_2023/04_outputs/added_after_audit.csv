@@ -1,0 +1,22 @@
+id,what,b,se,p,lo,hi,n
+B1,"share of weeks with a wage, mean over households, as recorded, percent",86.81598918429472,,,,,
+B1,"the same without the payment, percent",45.00181625840097,,,,,
+B2,offered households,102.0,,,,,
+B2,of these: ever a deposit or a balance in the bank records,73.0,,,,,
+B3,weeks without a payment,-0.06720247147953645,0.026488087183388413,0.011964953105368901,-0.11944406583153841,-0.014960877127534501,611.0
+B3,"the same, without weeks with no food spending",-0.03413074862065608,0.022733032751993013,0.13488510330280504,-0.07896637103453821,0.010704873793226058,607.0
+B3,weeks with no food spending in this group,4.0,,,,,
+B3,"the same, in units of 100 rupees",-0.06741364347930105,0.0507037310137808,0.18522459819133502,-0.1674149659385588,0.03258767897995671,611.0
+B3,new draws of the lot,-0.06720247147953645,,0.0150984901509849,,,
+B3,one household out: lowest,-0.07385044585108763,,,,,
+B3,one household out: highest,-0.05689969000687008,,0.021860897104985205,,,
+B4,"one model, payment out: weeks without a payment",-0.06027030167790682,0.021482064533457478,0.005518159093123147,,,
+B4,"one model, payment out: weeks after an interview",0.004207392363094535,0.009686266163043506,0.6644903609281283,,,
+B4,the two differ,-0.06447769404100136,0.023108763106182446,0.005777519890588038,,,
+B5,theory test T1 with the payment taken out,-0.0008094550210370894,0.009885182521342234,0.9348195014045397,,,
+B5,smallest change it could find,0.027678511059758253,,,,,
+B6,"mean of food, not offered, scale of the paper",6.083255616740089,,,,,
+B6,"mean of total spending, not offered",7.037982814258795,,,,,
+B6,interviews per household,13.35820895522388,,,,,
+B7,weeks with no food spending: share that falls in one household,0.5,,,,,
+B7,all households: weeks with no food spending,22.0,,,,,

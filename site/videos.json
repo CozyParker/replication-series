@@ -1,5 +1,29 @@
 [
   {
+    "slug": "bank-account-steady-food",
+    "short": "Can an account keep food steady?",
+    "youtube": "",
+    "title": "Can a bank account keep food steady? A study in India, checked",
+    "published_date": "2026-12-30",
+    "seconds": 66,
+    "image": "video-bank-account-steady-food.webp",
+    "text": "We rebuilt a 2023 result on bank accounts and food, then looked at what the weekly wage is made of.",
+    "paper": "bank-account-food-wages",
+    "transcript": "Some weeks pay well. Some weeks pay nothing. Can a bank account keep food on the table steady? A study in seventeen Indian villages offered accounts by lot. Then it asked two hundred and one households, week after week, what they earned and what they spent. Without the offer, spending on food follows the wage. With the offer, it hardly does. We ran it with our own code. All the numbers we checked match. Then we looked closer at the wage. Each interview paid one hundred and fifty rupees. In weeks after an interview, the wage is never below that. And every week without a wage comes after a week without an interview. So the survey's own payment seems to be counted as wage. That is our reading. The files do not say it. Take the payment out, and over all weeks, the difference is no longer clear. In the weeks without a payment, it is still there. But that result is fragile. This does not prove the paper wrong. And it does not show that bank accounts are useless. Most of those offered one used it. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "look-inside-the-number",
+    "short": "It matches. Now what?",
+    "youtube": "",
+    "title": "It matches. Now what? How to look inside a published number",
+    "published_date": "2026-12-30",
+    "seconds": 71,
+    "image": "video-look-inside-the-number.webp",
+    "text": "Match a published number with three small files, then check what one variable is made of.",
+    "guide": "replicate-bank-account-paper",
+    "transcript": "You match a published number exactly. Are you done? Not yet. Five short steps, with three small files. Step one. Get the paper and the data. The study asks if a bank account keeps food spending steady when wages are not. The number to match is minus 0.05. Step two. One row for each household and week. Add who was offered an account. Step three. Match the number. The paper says minus 0.05. We get minus 0.05. Step four. Look at the values themselves. What is the lowest wage? Which wage comes up most? More than four in ten weeks show exactly one hundred and fifty rupees. That is what the survey paid for each interview. The payment seems to be counted as wage. The files do not say it. Step five. Take the payment out, and run it again. Over all weeks, the difference is now minus 0.01, and no longer clear. In weeks without a payment it is still there, but fragile. An exact match shows that the number follows from the files. It does not tell you what the number means. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "village-presidents-chair-say",
     "short": "She has the chair. The say?",
     "youtube": "",

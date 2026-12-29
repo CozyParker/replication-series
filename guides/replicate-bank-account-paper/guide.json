@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-bank-account-paper",
+  "title": "How to look inside a number that matches: bank accounts and food in India",
+  "short": "Look inside a matching number",
+  "facts": "Five steps, three small files, one short script",
+  "main_trap": "An exact match shows that the number follows from the files. It does not show what the variables are made of.",
+  "summary": "Rebuild one number of Somville and Vandewalle (2023) on your own computer, then check what the weekly wage is made of. You need a download of less than 1 MB (megabyte) and about 30 lines of Python.",
+  "data_url": "https://doi.org/10.7910/DVN/OQA5AL",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

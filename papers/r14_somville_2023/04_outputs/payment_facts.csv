@@ -1,0 +1,18 @@
+fact,value
+weeks,2685.0
+weeks with an interview the week before,2068.0
+  of these: lowest wage,150.0
+  of these: wage zero,0.0
+  of these: wage from 1 to 149,0.0
+  of these: wage exactly 150,1170.0
+  of these: respondent's own wage exactly 150,1599.0
+  of these: respondent's own wage below 150,0.0
+weeks without an interview the week before,617.0
+  of these: wage zero,321.0
+  of these: wage from 1 to 149,8.0
+  of these: wage exactly 150,6.0
+  of these: first interview of the household,201.0
+"  of these: week 21, first after the break",172.0
+weeks without a wage: first interview,129.0
+"weeks without a wage: week 21, not first interview",71.0
+weeks without a wage: other,121.0

@@ -1,0 +1,105 @@
+{
+  "published": false,
+  "slug": "bank-account-food-wages",
+  "short_cite": "Somville and Vandewalle (2023)",
+  "paper_title": "Access to banking, savings and consumption smoothing in rural India",
+  "journal": "Journal of Public Economics 223, 104900",
+  "paper_url": "https://doi.org/10.1016/j.jpubeco.2023.104900",
+  "theme": "Development economics",
+  "unit": "household weeks",
+  "question": "Does a bank account keep food steady when wages are not?",
+  "main_limit": "The recorded wage seems to hold the 150 rupees that the survey paid for each interview. That is our reading; the files do not say it. This does not prove the paper wrong, and it does not show that accounts do not help.",
+  "guide": "replicate-bank-account-paper",
+  "one": "With an account, food spending no longer follows the weekly wage. All 62 numbers we checked match. But the wage seems to include the survey's own payment, and without it the effect is not clear over all weeks.",
+  "landing": {
+    "big": "62 of 62",
+    "text": "A study in India finds that a bank account keeps food spending steady when wages are not. All 62 numbers we checked match. What they mean is less certain."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Does the offer of a bank account keep spending on food steady when the weekly wage goes up and down?",
+      "201 households in 17 villages in Chhattisgarh, 2014. Accounts were offered by lot.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "-0.05",
+      "Without the offer, food spending follows the wage. With the offer it hardly does.",
+      "The number is the difference between the two groups. Below zero means steadier.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "-0.05",
+      "Our own code gives the same number from the authors' files.",
+      "All 62 numbers we checked match.",
+      "gn"
+    ],
+    [
+      "A closer look",
+      "150",
+      "rupees: what the survey paid for each interview, and the recorded wage in 44% of all weeks.",
+      "The payment seems to be counted as wage. The files do not say it.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "-0.01",
+      "is the difference once the payment is taken out. It is not clear over all weeks.",
+      "In weeks without a payment it is still there (-0.07), but fragile. Accounts may still help.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "Without the survey's payment, the difference is not clear over all weeks",
+    "subtitle": "How much less closely food spending follows the wage in households offered an account. Below zero means steadier food.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "difference",
+    "se_column": "se",
+    "axis": [
+      -0.14,
+      0.12
+    ],
+    "ticks": [
+      -0.1,
+      0,
+      0.1
+    ],
+    "headline_check": "Headline",
+    "headline_label": "Our code, authors' data",
+    "rows": [
+      {
+        "check": "Village weeks",
+        "label": "Each village with its own ups and downs"
+      },
+      {
+        "check": "Payment out",
+        "label": "Survey payment taken out (added later)"
+      },
+      {
+        "check": "No payment weeks",
+        "label": "Only weeks without a payment (added later, fragile)"
+      },
+      {
+        "check": "Wage weeks",
+        "label": "Only weeks with a wage"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. The rows on the survey payment were added after we had seen the results. The one for weeks without a payment is fragile: without four weeks in which no food was bought it is -0.034 and not significant.",
+    "source": "Data: Somville and Vandewalle (2023), Harvard Dataverse OQA5AL, CC0 1.0 (Creative Commons Zero, no rights reserved)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A 2023 study offered bank accounts by lot in 17 Indian villages. It finds that spending on food then stopped following the weekly wage.",
+    "We ran our own code on the authors' data. All 62 numbers we checked match. The result holds when the lot is redrawn and when any one household or village is left out.",
+    "But the recorded wage seems to hold the 150 rupees that the survey paid for each interview. With that taken out, the difference is not clear over all weeks. In weeks without a payment it is still there, but fragile. None of this shows that accounts do not help."
+  ],
+  "visuals": {
+    "art": "passbook"
+  }
+}
