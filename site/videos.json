@@ -1,5 +1,16 @@
 [
   {
+    "slug": "replicate-development-bank-paper",
+    "youtube": "dkzGx6mKHf8",
+    "title": "How to replicate a paper on development banks in six steps",
+    "published_date": "2026-12-29",
+    "seconds": 107,
+    "image": "video-replicate-development-bank-paper.webp",
+    "text": "A short walkthrough: find the number to match, build the projects, add the country data, run the model both ways, stress it and say what it means.",
+    "guide": "replicate-development-bank-paper",
+    "transcript": "You can rebuild a published economics result on your own computer. It takes two free files, and about 50 lines of code. The paper asks if infrastructure projects are larger when a development bank backs them. Here is how to rebuild it, in six steps. Step one. Get the paper and the data. Find the number to match first. Here, it is 0.157. Then download two files: one with projects, one with country data. And write down what could be wrong, before you see any result. Step two. Build the projects. Keep the years 1996 to 2020, and only projects with an investment figure. Then compare your count with the paper's. Ours is very close. Step three. Add the country data. Each project gets its country's figures from the year before. Keep the projects with complete data. We have 7,550. The paper has 7,357. Report that difference. Do not hide it. Step four. Run the model both ways. The paper's equation puts size in dollars. Its list of variables puts size in logs. In dollars, we get 0.212. In logs, 0.145. Only the dollar version can be read as a percentage. It means about 24% larger. Step five. Stress it. Count each project once, and the gap survives. Then remove each country's own average. The gap gets smaller, and it is no longer statistically significant. Step six. Say what it means. Say how close you came, and what differs. And say what it does not show. Banks may choose larger projects. So a match is not proof that banks make them larger. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "iip-november-2026",
     "youtube": "Ln3enz-OzJQ",
     "title": "What this number hides: why India's industrial growth fell",
