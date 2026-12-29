@@ -2,4 +2,4 @@ spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match
 "Fuzzy RD, two-stage least squares, bandwidth 84",Share of workers in agriculture,-0.092,0.043,11432,-0.0917,0.0430,11432,True,True,0.996,Exact,"Table 5, column 1","headline; authors' data file, own code"
 same,Share of workers in manual labour,0.072,0.043,11432,0.0718,0.0429,11432,True,True,0.998,Exact,"Table 5, column 2",
 same,Households with farm income as main source,-0.030,0.044,11432,-0.0300,0.0441,11432,True,True,0.999,Exact,"Table 5, column 3",
-same,Households with manual labour as main source,-0.011,0.044,11432,-0.0105,0.0438,11432,True,True,0.955,Exact,"Table 5, column 4","paper value has three decimals; ours rounds to -0.011 or -0.010"
+same,Households with manual labour as main source,-0.011,0.044,11432,-0.0105,0.0438,11432,True,True,0.955,Exact,"Table 5, column 4","paper value has three decimals; ours is -0.01052 and rounds to -0.011"

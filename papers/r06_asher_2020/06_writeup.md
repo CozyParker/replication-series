@@ -53,6 +53,7 @@ If the inference is right, part of the paper's 9-point fall could be a move from
 - **Standard errors.** Allowing villages in one district to move together, the p-value is 0.07 instead of 0.03.
 - **States.** Without Odisha the effect is -4.7 points (p = 0.26). Without Madhya Pradesh it is -6.7 (p = 0.19). Without Rajasthan it is -20.3 (p = 0.01).
 - **Distance from the line.** With villages within 60 people instead of 84, it is -7.7 points (p = 0.11). A curved fit gives -5.7 (p = 0.32).
+- **Other distances (added 29 December 2026, after publication).** We planned these checks before the run and left them out of the first version of this page. With villages within 40 or 50 people of the line, the fall is 5.8 points (p = 0.30) and 6.7 points (p = 0.20). Leaving out the villages closest to the line, within 2, 5 or 10 people, gives a fall of 9.9 points (p = 0.052), 10.9 points (p = 0.04) and 10.4 points (p = 0.10).
 - **Baseline roads.** 4,525 of the 11,432 villages have a paved road in 2001 in one of the file's two records. With only villages that have none in either, it is -7.2 points (p = 0.07).
 - **Planned checks.** The planned bandwidths above 84 people were not run, because the authors' full file was too large to transfer. These three found no problem:
   - Density: no jump in the number of villages at the line, within 84 people (-0.018, standard error 0.041, p = 0.66). A separate audit ran this one.
@@ -68,7 +69,7 @@ We asked whether roads matter more near towns, where commuting is easier. We fix
 The published result replicates exactly from the authors' file. It is a real pattern in that data, but a fragile one, and a second official source does not confirm it. We would not quote 9 points as a settled figure.
 
 ### How this was made
-Claude, an AI (artificial intelligence) model, wrote the code and drafted the identification, theory and write-up files. Varun Singoor chose the paper and ratified the identification file and the test plan before estimation. The headline was cross-checked with a second software package, and a separate AI audit reproduced the main results with its own code. The first Census test used a wider sample and gave +3.7 points (-3.0 to 10.3); the version above, on the paper's own villages, was added after it.
+Claude, an AI (artificial intelligence) model, wrote the code and drafted the identification, theory and write-up files. Varun Singoor chose the paper and ratified the identification file and the test plan before estimation. The headline was cross-checked with a second software package, and a separate AI audit reproduced the main results with its own code. The first Census test used a wider sample and gave +3.7 points (-3.0 to 10.3); the version above, on the paper's own villages, was added after it. That first test is sensitive close to the line: without villages within 10 people of it, it gives +16.0 points (5.8 to 26.1). This sentence was added on 29 December 2026, after publication.
 
 Code: https://github.com/CozyParker/replication-series
 

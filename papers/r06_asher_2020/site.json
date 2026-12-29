@@ -92,7 +92,9 @@
   },
   "published_date": "2026-12-29",
   "updated_date": "2026-12-29",
-  "corrections": [],
+  "corrections": [
+    {"date": "2026-12-29", "text": "Added planned checks that the write-up had left out. Without the villages within 10 people of the population line, the fall is 10.4 points and not significant (p = 0.10). With only villages within 40 or 50 people of the line, it is 5.8 and 6.7 points, also not significant. A rounding note in the comparison table was also corrected."}
+  ],
   "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:share:7543588699540709376/",
   "summary": [
     "A 2020 study found that new village roads in India move workers out of farming: a fall of 9.2 percentage points.",
