@@ -1,0 +1,127 @@
+table,sample,what,printed,ours,digits,match
+1,girls,own: b,-2.61,-2.610339843686609,3,Exact
+1,girls,own: se,0.6,0.600130339643528,3,Exact
+1,girls,own: control mean,23.84,23.841059602649008,2,Exact
+1,girls,own: people,1164.0,1164.0,0,Exact
+1,girls,own: R2,0.099,0.09863709216041772,3,Exact
+2,girls,own: salience b,-1.965,-1.965468418521303,3,Exact
+2,girls,own: salience se,0.731,0.731459444386208,3,Exact
+2,girls,own: information b,-2.582,-2.5815816888368954,3,Exact
+2,girls,own: information se,0.774,0.7740185623929139,3,Exact
+2,girls,own: both b,-3.25,-3.2504308420799735,3,Exact
+2,girls,own: both se,0.718,0.7181224445695009,3,Exact
+2,girls,own: R2,0.101,0.1008854962303164,3,Exact
+1,girls,gap: b,2.24,2.240421186317639,3,Exact
+1,girls,gap: se,0.766,0.7655319349545998,3,Exact
+1,girls,gap: control mean,7.65,7.6490066225165565,2,Exact
+1,girls,gap: people,1164.0,1164.0,0,Exact
+1,girls,gap: R2,0.075,0.07541161065589463,3,Exact
+2,girls,gap: salience b,2.207,2.207278541913565,3,Exact
+2,girls,gap: salience se,0.924,0.9241330200107173,3,Exact
+2,girls,gap: information b,1.969,1.9687683997931575,3,Exact
+2,girls,gap: information se,0.97,0.9703305244408126,3,Exact
+2,girls,gap: both b,2.552,2.5515053247584136,3,Exact
+2,girls,gap: both se,0.941,0.941294562308832,3,Exact
+2,girls,gap: R2,0.076,0.07571687641553981,3,Exact
+1,boys,own: b,-1.814,-1.814362392219423,3,Exact
+1,boys,own: se,0.65,0.650400476232872,3,Exact
+1,boys,own: control mean,31.13,31.134453781512605,2,Exact
+1,boys,own: people,836.0,836.0,0,Exact
+1,boys,own: R2,0.039,0.03857968099925435,3,Exact
+2,boys,own: salience b,-1.328,-1.3278279127260388,3,Exact
+2,boys,own: salience se,0.823,0.8233335177902033,3,Exact
+2,boys,own: information b,-1.578,-1.5779235779317675,3,Exact
+2,boys,own: information se,0.872,0.8719784006277109,3,Exact
+2,boys,own: both b,-2.418,-2.417959304722254,3,Exact
+2,boys,own: both se,0.786,0.7864376841498142,3,Exact
+2,boys,own: R2,0.041,0.040697244660351406,3,Exact
+1,boys,gap: b,-1.415,-1.415226942883288,3,Exact
+1,boys,gap: se,0.98,0.9798457811939213,3,Exact
+1,boys,gap: control mean,10.88,10.882352941176471,2,Exact
+1,boys,gap: people,836.0,836.0,0,Exact
+1,boys,gap: R2,0.05,0.04953765652520714,3,Exact
+2,boys,gap: salience b,-1.233,-1.2334721675734643,3,Exact
+2,boys,gap: salience se,1.283,1.2831760877154228,3,Exact
+2,boys,gap: information b,-2.145,-2.1453977686264074,3,Exact
+2,boys,gap: information se,1.295,1.2945484750380407,3,Exact
+2,boys,gap: both b,-0.951,-0.9513935883981836,3,Exact
+2,boys,gap: both se,1.2,1.199621671300503,3,Exact
+2,boys,gap: R2,0.051,0.05055373607851843,3,Exact
+1,all,own: b,-2.187,-2.187496361237662,3,Exact
+1,all,own: se,0.445,0.4449527420619689,3,Exact
+1,all,own: control mean,27.06,27.055555555555557,2,Exact
+1,all,own: people,2000.0,2000.0,0,Exact
+1,all,own: R2,0.191,0.19062043535665152,3,Exact
+2,all,own: salience b,-1.534,-1.533980412348348,3,Exact
+2,all,own: salience se,0.555,0.5547686133430687,3,Exact
+2,all,own: information b,-2.132,-2.1323542862235145,3,Exact
+2,all,own: information se,0.581,0.5812135530412524,3,Exact
+2,all,own: both b,-2.827,-2.8273111643479245,3,Exact
+2,all,own: both se,0.534,0.5338293890422764,3,Exact
+2,all,own: R2,0.193,0.1926895616730936,3,Exact
+1,all,gap: b,0.708,0.7081728639332322,3,Exact
+1,all,gap: se,0.608,0.6083226021893737,3,Exact
+1,all,gap: control mean,9.07,9.074074074074074,2,Exact
+1,all,gap: people,2000.0,2000.0,0,Exact
+1,all,gap: R2,0.044,0.04421217099180874,3,Exact
+2,all,gap: salience b,0.779,0.7792165526064925,3,Exact
+2,all,gap: salience se,0.756,0.7560883679888392,3,Exact
+2,all,gap: information b,0.372,0.37190111381445984,3,Exact
+2,all,gap: information se,0.785,0.7852918807236033,3,Exact
+2,all,gap: both b,0.963,0.9628811309797013,3,Exact
+2,all,gap: both se,0.748,0.7478280390544323,3,Exact
+2,all,gap: R2,0.045,0.044500004810439586,3,Exact
+3,all,info b,-1.673,-1.6728531841101997,3,Exact
+3,all,info se,0.493,0.4929212169092124,3,Exact
+3,all,info_later b,0.553,0.5531587057020952,3,Exact
+3,all,info_later se,0.518,0.5181950917703009,3,Exact
+3,all,later b,0.447,0.4468412942983527,3,Exact
+3,all,later se,0.359,0.35879377353808084,3,Exact
+3,all,info in the follow-up,-1.12,-1.1196944784081044,3,Exact
+3,all,control mean,26.15,26.147919876733436,2,Exact
+3,all,people,1319.0,1319.0,0,Exact
+3,all,R2,0.199,0.19853459060404088,3,Exact
+3,girls,info b,-1.673,-1.6725789683145331,3,Exact
+3,girls,info se,0.676,0.6761701282497804,3,Exact
+3,girls,info_later b,0.641,0.6408237251901503,3,Exact
+3,girls,info_later se,0.691,0.6909672835269399,3,Exact
+3,girls,later b,0.503,0.502793296087812,3,Exact
+3,girls,later se,0.465,0.4649439963594298,3,Exact
+3,girls,info in the follow-up,-1.032,-1.0317552431243828,3,Exact
+3,girls,control mean,22.63,22.625698324022345,2,Exact
+3,girls,people,734.0,734.0,0,Exact
+3,girls,R2,0.109,0.10920908338430757,3,Exact
+3,boys,info b,-1.537,-1.5368118633504528,3,Exact
+3,boys,info se,0.702,0.7023744386599017,3,Exact
+3,boys,info_later b,0.438,0.4383196577571261,3,Exact
+3,boys,info_later se,0.788,0.7880735705567304,3,Exact
+3,boys,later b,0.378,0.3780068728536097,3,Exact
+3,boys,later se,0.564,0.5635617167215269,3,Exact
+3,boys,info in the follow-up,-1.098,-1.0984922055933266,3,Exact
+3,boys,control mean,30.48,30.481099656357387,2,Exact
+3,boys,people,585.0,585.0,0,Exact
+3,boys,R2,0.028,0.028331574529047443,3,Exact
+4,all,both b,-1.334,-1.3341164071204072,3,Exact
+4,all,both se,0.687,0.6868499705467335,3,Exact
+4,all,mis_both b,-0.046,-0.045598584588472865,3,Exact
+4,all,mis_both se,0.266,0.2655666265297399,3,Exact
+4,all,misper b,0.292,0.29233201349606397,3,Exact
+4,all,misper se,0.219,0.21906657477233157,3,Exact
+4,all,people,965.0,965.0,0,Exact
+4,all,R2,0.197,0.19698286207023763,3,Exact
+4,girls,both b,-1.017,-1.0168888174224189,3,Exact
+4,girls,both se,1.241,1.2407450315280737,3,Exact
+4,girls,mis_both b,-0.145,-0.1450134171567117,3,Exact
+4,girls,mis_both se,0.403,0.40276947482212483,3,Exact
+4,girls,misper b,0.366,0.3663324687188438,3,Exact
+4,girls,misper se,0.302,0.30188401022220074,3,Exact
+4,girls,people,565.0,565.0,0,Exact
+4,girls,R2,0.116,0.11595870118285412,3,Exact
+4,boys,both b,-1.297,-1.2971046111191236,3,Exact
+4,boys,both se,0.845,0.8450177167959462,3,Exact
+4,boys,mis_both b,-0.02,-0.020291453185950603,3,Exact
+4,boys,mis_both se,0.4,0.4003915923063581,3,Exact
+4,boys,misper b,0.215,0.21457448124664696,3,Exact
+4,boys,misper se,0.303,0.30283119203671,3,Exact
+4,boys,people,400.0,400.0,0,Exact
+4,boys,R2,0.045,0.04513855102654796,3,Exact

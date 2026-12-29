@@ -1,0 +1,125 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,"girls' own expected hours a week, any treatment",-2.61,0.6,1164,-2.6103,0.6001,1164,True,True,1.0,Exact,"Table 1, panel A, column 1 (2020 working paper)",raw survey file and own code; judged at three decimals
+P1,"girls, own: control mean",23.84,,,23.84106,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"girls, own: R2",0.099,,,0.09864,,,True,,0.996,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"girls, own: salience b",-1.965,,,-1.96547,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, own: salience se",0.731,,,0.73146,,,True,,1.001,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, own: information b",-2.582,,,-2.58158,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, own: information se",0.774,,,0.77402,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, own: both b",-3.25,,,-3.25043,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, own: both se",0.718,,,0.71812,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, own: R2",0.101,,,0.10089,,,True,,0.999,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, gap: b",2.24,,,2.24042,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"girls, gap: se",0.766,,,0.76553,,,True,,0.999,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"girls, gap: control mean",7.65,,,7.64901,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"girls, gap: people",1164.0,,,1164.0,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"girls, gap: R2",0.075,,,0.07541,,,True,,1.005,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"girls, gap: salience b",2.207,,,2.20728,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, gap: salience se",0.924,,,0.92413,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, gap: information b",1.969,,,1.96877,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, gap: information se",0.97,,,0.97033,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, gap: both b",2.552,,,2.55151,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, gap: both se",0.941,,,0.94129,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"girls, gap: R2",0.076,,,0.07572,,,True,,0.996,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, own: b",-1.814,,,-1.81436,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, own: se",0.65,,,0.6504,,,True,,1.001,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, own: control mean",31.13,,,31.13445,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, own: people",836.0,,,836.0,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, own: R2",0.039,,,0.03858,,,True,,0.989,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, own: salience b",-1.328,,,-1.32783,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, own: salience se",0.823,,,0.82333,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, own: information b",-1.578,,,-1.57792,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, own: information se",0.872,,,0.87198,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, own: both b",-2.418,,,-2.41796,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, own: both se",0.786,,,0.78644,,,True,,1.001,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, own: R2",0.041,,,0.0407,,,True,,0.993,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, gap: b",-1.415,,,-1.41523,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, gap: se",0.98,,,0.97985,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, gap: control mean",10.88,,,10.88235,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, gap: people",836.0,,,836.0,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, gap: R2",0.05,,,0.04954,,,True,,0.991,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"boys, gap: salience b",-1.233,,,-1.23347,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, gap: salience se",1.283,,,1.28318,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, gap: information b",-2.145,,,-2.1454,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, gap: information se",1.295,,,1.29455,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, gap: both b",-0.951,,,-0.95139,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, gap: both se",1.2,,,1.19962,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"boys, gap: R2",0.051,,,0.05055,,,True,,0.991,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, own: b",-2.187,,,-2.1875,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, own: se",0.445,,,0.44495,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, own: control mean",27.06,,,27.05556,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, own: people",2000.0,,,2000.0,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, own: R2",0.191,,,0.19062,,,True,,0.998,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, own: salience b",-1.534,,,-1.53398,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, own: salience se",0.555,,,0.55477,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, own: information b",-2.132,,,-2.13235,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, own: information se",0.581,,,0.58121,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, own: both b",-2.827,,,-2.82731,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, own: both se",0.534,,,0.53383,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, own: R2",0.193,,,0.19269,,,True,,0.998,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, gap: b",0.708,,,0.70817,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, gap: se",0.608,,,0.60832,,,True,,1.001,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, gap: control mean",9.07,,,9.07407,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, gap: people",2000.0,,,2000.0,,,True,,1.0,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, gap: R2",0.044,,,0.04421,,,True,,1.005,Exact,Table 1 (2020 working paper),judged at the printed digits
+P1,"all, gap: salience b",0.779,,,0.77922,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, gap: salience se",0.756,,,0.75609,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, gap: information b",0.372,,,0.3719,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, gap: information se",0.785,,,0.78529,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, gap: both b",0.963,,,0.96288,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, gap: both se",0.748,,,0.74783,,,True,,1.0,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, gap: R2",0.045,,,0.0445,,,True,,0.989,Exact,Table 2 (2020 working paper),judged at the printed digits
+P1,"all, info b",-1.673,,,-1.67285,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, info se",0.493,,,0.49292,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, info_later b",0.553,,,0.55316,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, info_later se",0.518,,,0.5182,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, later b",0.447,,,0.44684,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, later se",0.359,,,0.35879,,,True,,0.999,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, info in the follow-up",-1.12,,,-1.11969,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, control mean",26.15,,,26.14792,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, people",1319.0,,,1319.0,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, R2",0.199,,,0.19853,,,True,,0.998,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, info b",-1.673,,,-1.67258,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, info se",0.676,,,0.67617,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, info_later b",0.641,,,0.64082,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, info_later se",0.691,,,0.69097,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, later b",0.503,,,0.50279,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, later se",0.465,,,0.46494,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, info in the follow-up",-1.032,,,-1.03176,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, control mean",22.63,,,22.6257,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, people",734.0,,,734.0,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"girls, R2",0.109,,,0.10921,,,True,,1.002,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, info b",-1.537,,,-1.53681,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, info se",0.702,,,0.70237,,,True,,1.001,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, info_later b",0.438,,,0.43832,,,True,,1.001,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, info_later se",0.788,,,0.78807,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, later b",0.378,,,0.37801,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, later se",0.564,,,0.56356,,,True,,0.999,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, info in the follow-up",-1.098,,,-1.09849,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, control mean",30.48,,,30.4811,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, people",585.0,,,585.0,,,True,,1.0,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"boys, R2",0.028,,,0.02833,,,True,,1.012,Exact,Table 3 (2020 working paper),judged at the printed digits
+P1,"all, both b",-1.334,,,-1.33412,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"all, both se",0.687,,,0.68685,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"all, mis_both b",-0.046,,,-0.0456,,,True,,0.991,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"all, mis_both se",0.266,,,0.26557,,,True,,0.998,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"all, misper b",0.292,,,0.29233,,,True,,1.001,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"all, misper se",0.219,,,0.21907,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"all, people",965.0,,,965.0,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"all, R2",0.197,,,0.19698,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"girls, both b",-1.017,,,-1.01689,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"girls, both se",1.241,,,1.24075,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"girls, mis_both b",-0.145,,,-0.14501,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"girls, mis_both se",0.403,,,0.40277,,,True,,0.999,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"girls, misper b",0.366,,,0.36633,,,True,,1.001,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"girls, misper se",0.302,,,0.30188,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"girls, people",565.0,,,565.0,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"girls, R2",0.116,,,0.11596,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"boys, both b",-1.297,,,-1.2971,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"boys, both se",0.845,,,0.84502,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"boys, mis_both b",-0.02,,,-0.02029,,,True,,1.015,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"boys, mis_both se",0.4,,,0.40039,,,True,,1.001,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"boys, misper b",0.215,,,0.21457,,,True,,0.998,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"boys, misper se",0.303,,,0.30283,,,True,,0.999,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"boys, people",400.0,,,400.0,,,True,,1.0,Exact,Table 4 (2020 working paper),judged at the printed digits
+P1,"boys, R2",0.045,,,0.04514,,,True,,1.003,Exact,Table 4 (2020 working paper),judged at the printed digits

@@ -1,0 +1,10 @@
+check,variable,coef,se,N
+Headline,treated,-2.6103,0.6001,1164
+Boys,treated,-1.8144,0.6504,836
+Girls later,treated,-0.8934,0.7814,734
+Boys later,treated,-0.305,0.8167,585
+All later,treated,-0.4908,0.5698,1319
+Told later,treated,-1.132,0.5077,1319
+No child,treated,-0.4678,0.5308,1164
+Low risk,treated,-3.6038,0.9097,563
+High risk,treated,-1.8169,0.8025,601

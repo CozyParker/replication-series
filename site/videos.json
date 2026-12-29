@@ -1,5 +1,29 @@
 [
   {
+    "slug": "mothers-should-work-less-video",
+    "short": "“Mothers should work less”",
+    "youtube": "",
+    "title": "“Mothers should work less”: what do teenagers want then? A study, checked",
+    "published_date": "2026-12-30",
+    "seconds": 78,
+    "image": "video-mothers-should-work-less-video.webp",
+    "text": "We rebuilt a study on a social norm and the hours teenagers want to work, then looked at whether the effect lasts.",
+    "paper": "mothers-should-work-less",
+    "transcript": "Many adults think that mothers of young children should work less. What happens when teenagers hear that? In Germany, chance decided who heard it. 2,000 people aged 14 to 17 took part. Some had to guess how many adults think so. Some were told the number. Some got both. And some got nothing. Then came the question. Imagine you are 30, with a young child. How many hours a week would you like to work? With the norm in mind, girls want 2.6 hours less. Boys want 1.8 hours less. We rebuilt it. All 126 numbers we checked match the working paper of 2020. But does it last? Weeks later, two in three answered again. For all treated groups together, the effect has shrunk, and it is no longer clear. The authors look only at those who were told the number, against everyone else. They find that this effect lasts, and does not clearly shrink. We match that too. Do people who dislike risk follow the norm more? Our own test gives a mixed answer. Among girls it looks so, but the result is fragile. For girls and boys together, it is not clear. And these are wishes of teenagers, not work. We cannot say if their later lives change. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "does-an-effect-last",
+    "short": "Still there?",
+    "youtube": "",
+    "title": "Does an effect last? Test it in five steps",
+    "published_date": "2026-12-30",
+    "seconds": 75,
+    "image": "video-does-an-effect-last.webp",
+    "text": "Match a published number, then test if the effect is still there weeks later.",
+    "guide": "replicate-does-it-last",
+    "transcript": "A study finds an effect. But is it still there weeks later? You can test that in five short steps. Step one. Get the paper and the data. In Germany, some teenagers were shown a norm: mothers of young children should work less. Then all of them said how many hours they would like to work. Step two. Match a number. Girls who were shown nothing want 23.8 hours a week. The working paper and our code agree. Step three. Keep the same people. Only two in three came back. So use the first answers of these people only, and check that the groups came back about equally often. Step four. Test the change itself. At first the effect was minus 2.6 hours. Weeks later it is minus 0.7, and not clear. But not clear does not mean gone. So take each person's change. The difference is 2.0 hours, and that is clear. The effect has shrunk. Step five. Change the comparison. The authors compare those who were told a number with everyone else. Then the change is not clear. Against the group that was shown nothing, it is. So the answer depends on the comparison. Always say which one you use. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "checkpoints-stay-or-move",
     "short": "Stay? Or move?",
     "youtube": "",

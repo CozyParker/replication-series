@@ -1,0 +1,115 @@
+{
+  "published": false,
+  "slug": "mothers-should-work-less",
+  "short_cite": "Grewenig and others (forthcoming)",
+  "paper_title": "Gender Norms and Labor-Supply Expectations: Experimental Evidence from Adolescents",
+  "journal": "Forthcoming in the Economic Journal",
+  "paper_url": "https://epub.ub.uni-muenchen.de/74220/1/259.pdf",
+  "theme": "Gender studies",
+  "unit": "people",
+  "question": "Does the norm \"mothers should work less\" change what teenagers want?",
+  "main_limit": "These are hours that people aged 14 to 17 would like to work at age 30 with a young child, not work. Without a child there is no clear effect. Weeks later, the effect of all treated groups together is clearly smaller and no longer clear. The authors look only at those who were told a number, against everyone else. They find that this effect lasts and does not clearly shrink, and we match that. We compared with the working paper of 2020, not with the journal's text.",
+  "guide": "replicate-does-it-last",
+  "one": "In Germany, girls who met the norm that mothers of young children should work less wanted 2.6 hours less work a week at age 30, if they have a young child. All 126 numbers we checked match the 2020 working paper. Weeks later, the effect of all treated groups together is clearly smaller and no longer clear. The authors look only at those who were told a number, against everyone else. They find that this effect lasts and does not clearly shrink, and we match that.",
+  "landing": {
+    "big": "−2.6 hours",
+    "text": "a week: how much less work girls aged 14 to 17 in Germany want at age 30 with a young child, just after they met the norm that mothers should work less. Weeks later all treated groups together show no clear effect. For those told a number, in the authors' comparison, it lasts."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Many adults think that mothers of young children should work less. Does that change what teenagers want for themselves?",
+      "2,000 people aged 14 to 17 in Germany. Chance decided who met this norm.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "−2.6",
+      "hours a week: girls who met the norm want less work at age 30 with a young child. For boys it is −1.8.",
+      "The effect is not shown to differ between girls and boys. The paper calls the answers expected hours. The question was how much they would like to work.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "−2.6",
+      "Our own code gives the same number from the raw survey file.",
+      "All 126 numbers we checked match the working paper of 2020. In 2,000 new draws of the groups, none gave an effect as large for girls.",
+      "gn"
+    ],
+    [
+      "Does it last?",
+      "−0.5",
+      "hours, two to five weeks later, for all treated groups together. That is not clear any more.",
+      "For those told a number, against everyone else, the authors find −1.1. That effect lasts and does not clearly shrink. We match that too.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "Meeting a norm can move wishes in the moment. How long this lasts is less certain.",
+      "These are wishes of teenagers, not work. We cannot say if their later lives change.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "The norm lowers the hours they want",
+    "subtitle": "Change in hours a week they would like to work at age 30 with a young child.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "treated",
+    "se_column": "se",
+    "axis": [
+      -6.6,
+      2.6
+    ],
+    "ticks": [
+      -6,
+      -4,
+      -2,
+      0,
+      2
+    ],
+    "headline_check": "Headline",
+    "headline_label": "Girls, our estimate",
+    "rows": [
+      {
+        "check": "Boys",
+        "label": "Boys"
+      },
+      {
+        "check": "All later",
+        "label": "All treated groups, weeks later"
+      },
+      {
+        "check": "Told later",
+        "label": "Told a number, against everyone else, weeks later"
+      },
+      {
+        "check": "No child",
+        "label": "Girls, the same question without a child"
+      },
+      {
+        "check": "Low risk",
+        "label": "Girls who like risk less (our test)"
+      },
+      {
+        "check": "High risk",
+        "label": "Girls who like risk more (our test)"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. Girls who were shown nothing want 23.8 hours, boys 31.1. The row 'Published in the paper' is the working paper of 2020. The two rows on risk do not clearly differ from each other (p = 0.13).",
+    "source": "Data: Grewenig and others, Zenodo 18024108, CC BY 4.0 (Creative Commons Attribution)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "Many adults think that mothers of young children should work less. A study in Germany asked what happens when 2,000 people aged 14 to 17 meet this norm. Some had to guess how many adults think so, some were told, and some got both. A fourth group was shown nothing. Then all said how many hours a week they would like to work at age 30 with a young child. Girls who met the norm wanted 2.6 hours less, and boys 1.8 hours less.",
+    "We rebuilt the study, and all 126 numbers we checked match the working paper of 2020. The result right after the norm is strong. Weeks later, the effect of all treated groups together is clearly smaller and no longer clear. The authors look only at those who were told a number, against everyone else. They find that this effect lasts and does not clearly shrink, and we match that.",
+    "We also asked if people who dislike risk follow the norm more. The answer is mixed. Among girls it looks so, but for girls and boys together it is not clear. It is a fragile result: risk is one of 12 characteristics that we tried."
+  ],
+  "visuals": {
+    "art": "teens"
+  }
+}

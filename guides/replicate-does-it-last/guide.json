@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-does-it-last",
+  "title": "How to test if an effect lasts",
+  "short": "Does an effect last?",
+  "facts": "Five steps, two small files, one short script",
+  "main_trap": "\"Not clear any more\" does not mean gone. Test the change itself, for the same people.",
+  "summary": "A survey in Germany asked the same teenagers twice, weeks apart. Rebuild one number on your own computer, and test if the effect of a social norm is still there. You need a download of 7.1 MB (megabytes) and about 40 lines of Python.",
+  "data_url": "https://zenodo.org/records/18024108",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}
