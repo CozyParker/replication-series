@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-central-bank-paper",
+  "title": "How to replicate a paper on central banks and stress test it",
+  "short": "Stress test a published result",
+  "facts": "Five steps, one small file, one short script",
+  "main_trap": "The number matches exactly. But one value out of thousands carries about a quarter of it.",
+  "summary": "Rebuild the main number of Garriga (2025) on your own computer, then find the one odd value behind part of it and remove the world's trend. You need one 3 MB (megabyte) download and about 25 lines of Python.",
+  "data_url": "https://doi.org/10.7910/DVN/NWUUEY",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

@@ -1,0 +1,8 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,Table 2 col 1,-0.127,0.021,7726,-0.12748,0.02065,7726,True,True,1.004,Exact,Table 2 col 1,"author's data file, own code"
+P1,Table 2 col 2,-0.12,0.021,5646,-0.12048,0.02077,5646,True,True,1.004,Exact,Table 2 col 2,"author's data file, own code"
+P1,Table 2 col 3,-0.119,0.022,5646,-0.11935,0.02192,5646,True,True,1.003,Exact,Table 2 col 3,"author's data file, own code"
+P1,Table 2 col 4,-0.111,0.021,5154,-0.11091,0.02085,5154,True,True,0.999,Exact,Table 2 col 4,"author's data file, own code"
+P1,Table 2 col 5,-0.109,0.02,5154,-0.10932,0.02020,5154,True,True,1.003,Exact,Table 2 col 5,"author's data file, own code"
+P1,Table 2 col 6,-0.094,0.022,5454,-0.09371,0.02205,5454,True,True,0.997,Exact,Table 2 col 6,"author's data file, own code"
+P1,Table 2 col 7,-0.144,0.026,5454,-0.14416,0.02560,5454,True,True,1.001,Exact,Table 2 col 7,"author's data file, own code"

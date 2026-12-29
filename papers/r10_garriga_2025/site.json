@@ -1,0 +1,52 @@
+{
+  "published": false,
+  "slug": "central-bank-independence-inflation",
+  "short_cite": "Garriga (2025)",
+  "paper_title": "Revisiting Central Bank Independence in the World: An Extended Dataset",
+  "journal": "International Studies Quarterly 69(2), sqaf024",
+  "paper_url": "https://academic.oup.com/isq/article/69/2/sqaf024/8108275",
+  "theme": "Monetary policy",
+  "unit": "country-years",
+  "question": "Do more independent central banks mean lower inflation?",
+  "main_limit": "One odd value, Iraq in 1981, carries about a quarter of the estimate. The link holds without it, but with measured consumer prices only it passes the hardest test by almost nothing (p = 0.048). It is not proof of a cause, and the author does not claim one.",
+  "guide": "replicate-central-bank-paper",
+  "one": "The published link replicates exactly. One odd value carries about a quarter of it. The rest holds, though only just with measured consumer prices.",
+  "landing": {"big": "1 odd value", "text": "The published link between independent central banks and lower inflation replicates exactly. One value out of thousands carries about a quarter of it."},
+  "cards": [
+    ["The question", "", "Does a law that keeps politicians away from the central bank go with lower inflation?", "The author does not claim to test a cause.", ""],
+    ["What the paper found", "-0.127", "Countries with a higher independence score have lower inflation the next year.", "Gap in the logarithm of inflation, lowest to highest score.", "dk"],
+    ["What we got", "-0.127", "Our own code gives the same number from the author's file.", "7,726 country-years in 186 countries.", "gn"],
+    ["One odd value", "-0.097", "Without one value, Iraq in 1981, the link shrinks by about a quarter.", "World trend removed: -0.063. Against its own past as well: -0.161, less certain.", "dk"],
+    ["What it means", "", "The link is less certain than it first looks, but it holds on the full record.", "Only just with measured consumer prices (p = 0.048). Not proof of a cause.", ""]
+  ],
+  "chart": {
+    "title": "The link moves with each test, and stays below zero on the full record",
+    "subtitle": "Gap in the logarithm of next year's inflation between the lowest and the highest independence score.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "cbi",
+    "se_column": "se",
+    "axis": [-0.32, 0.08],
+    "ticks": [-0.3, -0.2, -0.1, 0],
+    "headline_check": "Headline",
+    "headline_label": "Our code, author's data",
+    "rows": [
+      {"check": "Without Iraq 1981", "label": "Without one value, Iraq in 1981"},
+      {"check": "Trend", "label": "World trend removed"},
+      {"check": "Own past", "label": "Trend removed, each country against its own past"},
+      {"check": "Consumer prices", "label": "The same, measured consumer prices only"},
+      {"check": "Since 2008", "label": "The same, 2008 to 2022 only"}
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. The published line treats the years of a country as separate evidence. All of ours count them together.",
+    "source": "Data: Garriga (2025), Harvard Dataverse NWUUEY, CC0 1.0 (Creative Commons public domain dedication); World Bank."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A 2025 study finds that countries whose laws give the central bank more independence have lower inflation the next year. The author does not claim to test a cause.",
+    "We ran our own code on the author's data and got the same number.",
+    "One odd value carries about a quarter of the link. The rest holds in every check we planned for the full record, but only just with measured consumer prices (p = 0.048)."
+  ],
+  "visuals": {"art": "bank"}
+}

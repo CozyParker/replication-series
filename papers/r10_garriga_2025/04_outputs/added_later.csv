@@ -1,0 +1,9 @@
+item,value,p,lo,hi,n
+"median rise in the score, all rises in the sample",0.165,,,,209
+"less inflation next year for that rise, at 10% inflation, points",0.600777,,0.145599,1.0522,
+inflation values in the sample that are filled in,1045,,,,7726
+"of these, with a GDP deflator in the file",795,,,,
+filled value as a multiple of the deflator,0.919232,,,,978
+largest gap from that rule,0.000358023,,,,
+"consumer prices only, bounded inflation, country and year effects",-2.45257,0.0224133,-4.55374,-0.351398,6562
+"consumer prices only, country and year effects: runs without one country where p is 0.05 or more",63,,,,178

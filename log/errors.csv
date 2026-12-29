@@ -56,3 +56,13 @@ r09-09,r09,2026-12-29,before,Misleading wording,"Said in the video, the guide an
 r09-10,r09,2026-12-29,before,Left out,The post listed the checks that weaken the result and not the planned one that supports it: 0.061 with every country counted equally.,audit,Fixed before publication.
 r09-11,r09,2026-12-29,before,Misleading wording,"The thumbnail and a video title said that two countries carry the result. They supply 77% of the comparison, not all of it.",audit,Fixed before publication.
 r09-12,r09,2026-12-29,before,Left out,The guide named the World Values Survey and the Ethnographic Atlas without their full citations.,audit,Fixed before publication.
+r10-01,r10,2026-12-29,before,Wrong statement,Said that central banks became more independent and inflation fell almost everywhere. Between the 1980s and the 2010s it was 75% and 87% of 126 countries.,self,Fixed before publication.
+r10-02,r10,2026-12-29,before,Left out,"The write-up did not report one planned check of the theory test, leaving out one country at a time. The result was only in the theory file.",audit,Fixed before publication.
+r10-03,r10,2026-12-29,before,Rule missed,"The file that compares the plan with the write-up line by line was not made before the audit, and the error log was not in the folder.",audit,Fixed before publication.
+r10-04,r10,2026-12-29,before,Rule missed,"Four figures in the write-up, such as the effect at 10% inflation, came from no saved script.",audit,Fixed before publication.
+r10-05,r10,2026-12-29,before,Misleading wording,"The conclusion said that the link survives every planned test. With measured consumer prices only it passes by almost nothing (p = 0.048), and that was not said there.",audit,Fixed before publication.
+r10-06,r10,2026-12-29,before,Wrong number,Gave the estimate with the world trend removed as -0.064. It is -0.063. The audit missed it.,self,Fixed before publication.
+r10-07,r10,2026-12-29,before,Wrong statement,The LinkedIn post tied the 0.6 percentage points to the wrong test. It comes from the same comparison with another measure of inflation.,audit,Fixed before publication.
+r10-08,r10,2026-12-29,before,Left out,The guide video did not say that the author claims no cause.,audit,Fixed before publication.
+r10-09,r10,2026-12-29,before,Wrong statement,"Two video descriptions and the guide said that the inflation figures come from the World Bank. Some gaps are filled in, and 250 values have a source we could not identify.",audit,Fixed before publication.
+r10-10,r10,2026-12-29,before,Misleading wording,"A card on the paper page said that the link is smaller than it first looks. In the hardest test it is larger, and less certain.",audit,Fixed before publication.

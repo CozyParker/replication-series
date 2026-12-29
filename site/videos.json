@@ -1,5 +1,29 @@
 [
   {
+    "slug": "central-bank-independence",
+    "short": "One odd value in a study of inflation",
+    "youtube": "",
+    "title": "Do independent central banks mean lower inflation? We checked",
+    "published_date": "2026-12-30",
+    "seconds": 107,
+    "image": "video-central-bank-independence.webp",
+    "text": "We rebuilt a 2025 result on central banks and inflation, then found one value that carried about a quarter of it.",
+    "paper": "central-bank-independence-inflation",
+    "transcript": "Does keeping politicians away from the central bank keep prices calm? A study from 2025 finds a link. We rebuilt it. Then one strange number turned up. A government in charge of the central bank can be tempted. Keep interest rates low before an election, and prices rise later. So many countries passed laws that keep politicians out. The study scores each country's law, from zero to one. Then it asks if a higher score goes with lower inflation the next year. The author built the scores, and does not claim to prove a cause. We ran it with our own code. The study says minus 0.127. We get minus 0.127. More independence, lower inflation. Now the strange number. Inflation can fall below zero, and the method cannot take the logarithm of that. So the file first adds 25.3 to every value. That turns Iraq, in 1981, into an extreme point. One value out of thousands carries about a quarter of the result. Take it out, and the link shrinks. But it is still there. A harder test. Since the 1980s, most countries made their central banks more independent. In most, inflation also fell. The two may only share a trend. So we removed the world's trend. Half of the link is left. And it is still clear. Compare each country only with its own past, and the link is larger, but less certain. Does that prove a cause? No. Countries may free the central bank just when they decide to fight inflation in other ways. But the link held in every test we planned on the full record. With measured prices only, just barely. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "replicate-central-bank-paper",
+    "short": "Stress test a published result",
+    "youtube": "",
+    "title": "How to stress test a published result in five short steps",
+    "published_date": "2026-12-30",
+    "seconds": 74,
+    "image": "video-replicate-central-bank-paper.webp",
+    "text": "Match a published number with one small free file, then find the odd value behind part of it.",
+    "guide": "replicate-central-bank-paper",
+    "transcript": "One value, out of thousands, can bend a result. Here is how to find it. Five short steps, with one small file. Step one. Get the paper and the data. The study links independent central banks to lower inflation. The number to match is minus 0.127. The author's file is free, and needs no account. Step two. Fit the line. Relate this year's inflation to last year's score, and to last year's inflation. Step three. Match the number. The paper says minus 0.127. We get minus 0.127. Step four. Look for odd values. Sort the inflation column, and read the lowest rows. Most values sit near three and a half. Iraq, in 1981, sits below minus eleven. Leave that value out, and run it again. Minus 0.097. Step five. Remove the world's trend. Take away each year's average, and compare countries within the same year. Minus 0.063. The link gets smaller in both tests, but it does not go away. A match is the start of a check, not the end. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "ancestral-herding",
     "short": "Two countries carry most of this result",
     "youtube": "",
