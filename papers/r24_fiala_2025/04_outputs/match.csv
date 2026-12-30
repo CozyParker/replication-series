@@ -1,0 +1,1017 @@
+table,row,column,printed,ours,match,within_one_unit
+1,Bicycle,1,0.88,0.882595,True,True
+1,Bicycle,2,-35.08,-35.084344,True,True
+1,Bicycle,3,0.11,0.111892,True,True
+1,Bicycle,4,-0.08,-0.079219,True,True
+1,Bicycle,5,-0.07,-0.066523,True,True
+1,"Bicycle, error",1,0.02,0.017765,True,True
+1,"Bicycle, error",2,3.01,3.005926,True,True
+1,"Bicycle, error",3,0.05,0.054901,True,True
+1,"Bicycle, error",4,0.03,0.027555,True,True
+1,"Bicycle, error",5,0.02,0.018023,True,True
+1,girls,1,2001,2001.0,True,True
+1,girls,2,1879,1879.0,True,True
+1,girls,3,1941,1941.0,True,True
+1,girls,4,1954,1954.0,True,True
+1,girls,5,1953,1953.0,True,True
+1,control mean,1,0.02,0.021678,True,True
+1,control mean,2,103.77,103.774323,True,True
+1,control mean,3,0.31,0.312321,True,True
+1,control mean,4,0.37,0.369291,True,True
+1,control mean,5,0.18,0.179961,True,True
+1,Payment,1,0.89,0.888294,True,True
+1,Payment,2,-36.84,-36.841797,True,True
+1,Payment,3,0.13,0.133983,True,True
+1,Payment,4,-0.08,-0.081025,True,True
+1,Payment,5,-0.07,-0.066738,True,True
+1,"Payment, error",1,0.03,0.027124,True,True
+1,"Payment, error",2,3.38,3.379449,True,True
+1,"Payment, error",3,0.07,0.066202,True,True
+1,"Payment, error",4,0.03,0.029694,True,True
+1,"Payment, error",5,0.02,0.021415,True,True
+1,No payment,1,0.88,0.883495,True,True
+1,No payment,2,-33.24,-33.240407,True,True
+1,No payment,3,0.09,0.089413,True,True
+1,No payment,4,-0.08,-0.08121,True,True
+1,No payment,5,-0.06,-0.05761,True,True
+1,"No payment, error",1,0.02,0.016572,True,True
+1,"No payment, error",2,4.06,4.058651,True,True
+1,"No payment, error",3,0.06,0.064948,True,True
+1,"No payment, error",4,0.04,0.03653,True,True
+1,"No payment, error",5,0.02,0.022598,True,True
+1,"girls, by arm",1,2001,2001.0,True,True
+1,"girls, by arm",2,1879,1879.0,True,True
+1,"girls, by arm",3,1941,1941.0,True,True
+1,"girls, by arm",4,1954,1954.0,True,True
+1,"girls, by arm",5,1953,1953.0,True,True
+1,"control mean, by arm",1,0.02,0.021678,True,True
+1,"control mean, by arm",2,103.77,103.774323,True,True
+1,"control mean, by arm",3,0.31,0.312321,True,True
+1,"control mean, by arm",4,0.37,0.369291,True,True
+1,"control mean, by arm",5,0.18,0.179961,True,True
+1,"paid = free, p",1,0.87,0.874509,True,True
+1,"paid = free, p",2,0.40,0.403703,True,True
+1,"paid = free, p",3,0.55,0.546862,True,True
+1,"paid = free, p",4,1.00,0.995968,True,True
+1,"paid = free, p",5,0.71,0.710577,True,True
+2,"Bicycle, odds",1,0.75,0.754752,True,True
+2,"Bicycle, odds",2,1.05,1.052754,True,True
+2,"Bicycle, odds",3,0.94,0.935316,True,True
+2,"Bicycle, odds",4,1.00,0.99519,True,True
+2,"Bicycle, odds",5,0.71,0.71474,True,True
+2,"Bicycle, odds",6,1.04,1.038329,True,True
+2,"Bicycle, odds, error",1,0.14,0.138839,True,True
+2,"Bicycle, odds, error",2,0.13,0.133972,True,True
+2,"Bicycle, odds, error",3,0.11,0.109849,True,True
+2,"Bicycle, odds, error",4,0.13,0.125536,True,True
+2,"Bicycle, odds, error",5,0.09,0.088861,True,True
+2,"Bicycle, odds, error",6,0.11,0.110097,True,True
+2,girls,1,1938,1938.0,True,True
+2,girls,2,1925,1925.0,True,True
+2,girls,3,1931,1931.0,True,True
+2,girls,4,1997,1997.0,True,True
+2,girls,5,2000,2000.0,True,True
+2,girls,6,2005,2005.0,True,True
+2,Payment,1,0.89,0.889654,True,True
+2,Payment,2,1.16,1.159001,True,True
+2,Payment,3,1.02,1.019719,True,True
+2,Payment,4,0.97,0.969916,True,True
+2,Payment,5,0.74,0.736391,True,True
+2,Payment,6,1.06,1.063233,True,True
+2,"Payment, error",1,0.20,0.200866,True,True
+2,"Payment, error",2,0.17,0.16789,True,True
+2,"Payment, error",3,0.14,0.14206,True,True
+2,"Payment, error",4,0.16,0.159763,True,True
+2,"Payment, error",5,0.12,0.119507,True,True
+2,"Payment, error",6,0.15,0.148191,True,True
+2,No payment,1,0.61,0.605025,True,True
+2,No payment,2,0.92,0.923239,True,True
+2,No payment,3,0.83,0.82525,True,True
+2,No payment,4,1.01,1.009362,True,True
+2,No payment,5,0.70,0.699511,True,True
+2,No payment,6,0.99,0.986083,True,True
+2,"No payment, error",1,0.13,0.133191,True,True
+2,"No payment, error",2,0.16,0.159813,True,True
+2,"No payment, error",3,0.11,0.110691,True,True
+2,"No payment, error",4,0.15,0.145029,True,True
+2,"No payment, error",5,0.10,0.10084,True,True
+2,"No payment, error",6,0.12,0.121388,True,True
+2,"girls, by arm",1,1938,1938.0,True,True
+2,"girls, by arm",2,1925,1925.0,True,True
+2,"girls, by arm",3,1931,1931.0,True,True
+2,"girls, by arm",4,1997,1997.0,True,True
+2,"girls, by arm",5,2000,2000.0,True,True
+2,"girls, by arm",6,2005,2005.0,True,True
+2,"paid = free, p",1,0.15,0.148358,True,True
+2,"paid = free, p",2,0.24,0.238317,True,True
+2,"paid = free, p",3,0.16,0.155582,True,True
+2,"paid = free, p",4,0.83,0.829745,True,True
+2,"paid = free, p",5,0.78,0.784417,True,True
+2,"paid = free, p",6,0.64,0.639308,True,True
+B.2,"Bicycle, odds",1,0.77,0.766473,True,True
+B.2,"Bicycle, odds",2,1.03,1.030882,True,True
+B.2,"Bicycle, odds",3,0.93,0.931011,True,True
+B.2,"Bicycle, odds",4,1.02,1.020663,True,True
+B.2,"Bicycle, odds",5,0.75,0.751219,True,True
+B.2,"Bicycle, odds",6,1.04,1.037564,True,True
+B.2,"Bicycle, odds, error",1,0.14,0.140094,True,True
+B.2,"Bicycle, odds, error",2,0.13,0.132404,True,True
+B.2,"Bicycle, odds, error",3,0.11,0.112632,True,True
+B.2,"Bicycle, odds, error",4,0.12,0.124929,True,True
+B.2,"Bicycle, odds, error",5,0.10,0.096408,True,True
+B.2,"Bicycle, odds, error",6,0.11,0.111103,True,True
+B.2,girls,1,1938,1938.0,True,True
+B.2,girls,2,1925,1925.0,True,True
+B.2,girls,3,1931,1931.0,True,True
+B.2,girls,4,1997,1997.0,True,True
+B.2,girls,5,2000,2000.0,True,True
+B.2,girls,6,2005,2005.0,True,True
+B.2,Payment,1,0.91,0.905595,True,True
+B.2,Payment,2,1.15,1.152203,True,True
+B.2,Payment,3,1.02,1.021758,True,True
+B.2,Payment,4,1.01,1.007422,True,True
+B.2,Payment,5,0.78,0.779779,True,True
+B.2,Payment,6,1.06,1.059535,True,True
+B.2,"Payment, error",1,0.20,0.204293,True,True
+B.2,"Payment, error",2,0.17,0.16899,True,True
+B.2,"Payment, error",3,0.15,0.145783,True,True
+B.2,"Payment, error",4,0.16,0.160726,True,True
+B.2,"Payment, error",5,0.13,0.13002,True,True
+B.2,"Payment, error",6,0.15,0.148426,True,True
+B.2,No payment,1,0.62,0.615537,True,True
+B.2,No payment,2,0.89,0.887124,True,True
+B.2,No payment,3,0.81,0.81376,True,True
+B.2,No payment,4,1.02,1.019515,True,True
+B.2,No payment,5,0.73,0.729412,True,True
+B.2,No payment,6,0.99,0.987186,True,True
+B.2,"No payment, error",1,0.13,0.134601,True,True
+B.2,"No payment, error",2,0.15,0.150608,True,True
+B.2,"No payment, error",3,0.11,0.113027,True,True
+B.2,"No payment, error",4,0.14,0.141859,True,True
+B.2,"No payment, error",5,0.11,0.105627,True,True
+B.2,"No payment, error",6,0.12,0.122906,True,True
+B.2,"girls, by arm",1,1938,1938.0,True,True
+B.2,"girls, by arm",2,1925,1925.0,True,True
+B.2,"girls, by arm",3,1931,1931.0,True,True
+B.2,"girls, by arm",4,1997,1997.0,True,True
+B.2,"girls, by arm",5,2000,2000.0,True,True
+B.2,"girls, by arm",6,2005,2005.0,True,True
+B.2,"paid = free, p",1,0.15,0.14945,True,True
+B.2,"paid = free, p",2,0.17,0.169108,True,True
+B.2,"paid = free, p",3,0.14,0.14057,True,True
+B.2,"paid = free, p",4,0.95,0.946612,True,True
+B.2,"paid = free, p",5,0.72,0.720982,True,True
+B.2,"paid = free, p",6,0.66,0.660513,True,True
+3,Bicycle,1,0.12,0.122783,True,True
+3,Bicycle,2,-0.02,-0.022112,True,True
+3,Bicycle,3,0.07,0.068483,True,True
+3,Bicycle,4,0.18,0.178995,True,True
+3,Bicycle,5,0.10,0.100549,True,True
+3,Bicycle,6,0.21,0.205587,True,True
+3,Bicycle,7,0.15,0.153563,True,True
+3,Bicycle,8,0.13,0.125008,True,True
+3,"Bicycle, error",1,0.06,0.061758,True,True
+3,"Bicycle, error",2,0.06,0.059778,True,True
+3,"Bicycle, error",3,0.05,0.053738,True,True
+3,"Bicycle, error",4,0.06,0.05841,True,True
+3,"Bicycle, error",5,0.07,0.069947,True,True
+3,"Bicycle, error",6,0.06,0.055358,True,True
+3,"Bicycle, error",7,0.06,0.059016,True,True
+3,"Bicycle, error",8,0.06,0.059134,True,True
+3,girls,1,1871,1871.0,True,True
+3,girls,2,1995,1995.0,True,True
+3,girls,3,1926,1926.0,True,True
+3,girls,4,2006,2006.0,True,True
+3,girls,5,1948,1948.0,True,True
+3,girls,6,2011,2011.0,True,True
+3,girls,7,1874,1874.0,True,True
+3,girls,8,1889,1889.0,True,True
+3,Payment,1,0.18,0.181186,True,True
+3,Payment,2,-0.03,-0.031973,True,True
+3,Payment,3,0.12,0.12464,True,True
+3,Payment,4,0.20,0.198489,True,True
+3,Payment,5,0.18,0.175796,True,True
+3,Payment,6,0.20,0.20093,True,True
+3,Payment,7,0.13,0.127852,True,True
+3,Payment,8,0.15,0.146604,True,True
+3,"Payment, error",1,0.08,0.078476,True,True
+3,"Payment, error",2,0.07,0.074199,True,True
+3,"Payment, error",3,0.05,0.05111,True,True
+3,"Payment, error",4,0.07,0.071918,True,True
+3,"Payment, error",5,0.09,0.090457,True,True
+3,"Payment, error",6,0.07,0.067361,True,True
+3,"Payment, error",7,0.06,0.064129,True,True
+3,"Payment, error",8,0.07,0.070138,True,True
+3,No payment,1,0.04,0.044083,True,True
+3,No payment,2,-0.01,-0.010951,True,True
+3,No payment,3,-0.01,-0.008413,True,True
+3,No payment,4,0.15,0.151899,True,True
+3,No payment,5,-0.00,-0.000582,True,True
+3,No payment,6,0.20,0.202278,True,True
+3,No payment,7,0.18,0.183245,True,True
+3,No payment,8,0.11,0.106299,True,True
+3,"No payment, error",1,0.07,0.073257,True,True
+3,"No payment, error",2,0.07,0.069068,True,True
+3,"No payment, error",3,0.09,0.085738,True,True
+3,"No payment, error",4,0.07,0.071808,True,True
+3,"No payment, error",5,0.09,0.085995,True,True
+3,"No payment, error",6,0.07,0.06887,True,True
+3,"No payment, error",7,0.08,0.084786,True,True
+3,"No payment, error",8,0.08,0.075534,True,True
+3,"girls, by arm",1,1871,1871.0,True,True
+3,"girls, by arm",2,1995,1995.0,True,True
+3,"girls, by arm",3,1926,1926.0,True,True
+3,"girls, by arm",4,2006,2006.0,True,True
+3,"girls, by arm",5,1948,1948.0,True,True
+3,"girls, by arm",6,2011,2011.0,True,True
+3,"girls, by arm",7,1874,1874.0,True,True
+3,"girls, by arm",8,1889,1889.0,True,True
+3,"control mean, by arm",1,1.55,1.553596,True,True
+3,"control mean, by arm",2,0.26,0.255017,True,True
+3,"control mean, by arm",3,1.43,1.431773,True,True
+3,"control mean, by arm",4,0.50,0.501933,True,True
+3,"control mean, by arm",5,0.94,0.944307,True,True
+3,"control mean, by arm",6,0.38,0.384864,True,True
+3,"control mean, by arm",7,0.77,0.771717,True,True
+3,"control mean, by arm",8,0.68,0.679645,True,True
+3,"paid = free, p",1,0.13,0.133798,True,True
+3,"paid = free, p",2,0.80,0.796386,True,True
+3,"paid = free, p",3,0.13,0.128066,True,True
+3,"paid = free, p",4,0.58,0.578745,True,True
+3,"paid = free, p",5,0.11,0.112058,True,True
+3,"paid = free, p",6,0.99,0.986632,True,True
+3,"paid = free, p",7,0.54,0.535986,True,True
+3,"paid = free, p",8,0.63,0.634576,True,True
+B.3,Bicycle,1,0.14,0.136526,True,True
+B.3,Bicycle,2,-0.02,-0.0185,True,True
+B.3,Bicycle,3,0.06,0.059645,True,True
+B.3,Bicycle,4,0.16,0.162119,True,True
+B.3,Bicycle,5,0.10,0.099236,True,True
+B.3,Bicycle,6,0.18,0.18306,True,True
+B.3,Bicycle,7,0.15,0.153563,True,True
+B.3,Bicycle,8,0.11,0.110421,True,True
+B.3,"Bicycle, error",1,0.06,0.060382,True,True
+B.3,"Bicycle, error",2,0.06,0.060397,True,True
+B.3,"Bicycle, error",3,0.05,0.053651,True,True
+B.3,"Bicycle, error",4,0.06,0.058128,True,True
+B.3,"Bicycle, error",5,0.07,0.067024,True,True
+B.3,"Bicycle, error",6,0.05,0.054009,True,True
+B.3,"Bicycle, error",7,0.06,0.059016,True,True
+B.3,"Bicycle, error",8,0.06,0.057297,True,True
+B.3,girls,1,1866,1866.0,True,True
+B.3,girls,2,1995,1995.0,True,True
+B.3,girls,3,1926,1926.0,True,True
+B.3,girls,4,2006,2006.0,True,True
+B.3,girls,5,1948,1948.0,True,True
+B.3,girls,6,2011,2011.0,True,True
+B.3,girls,7,1874,1874.0,True,True
+B.3,girls,8,1889,1889.0,True,True
+B.3,Payment,1,0.20,0.195142,True,True
+B.3,Payment,2,-0.03,-0.027838,True,True
+B.3,Payment,3,0.11,0.108158,True,True
+B.3,Payment,4,0.18,0.182825,True,True
+B.3,Payment,5,0.18,0.175481,True,True
+B.3,Payment,6,0.17,0.174337,True,True
+B.3,Payment,7,0.11,0.112782,True,True
+B.3,Payment,8,0.13,0.134903,True,True
+B.3,"Payment, error",1,0.08,0.076491,True,True
+B.3,"Payment, error",2,0.07,0.074837,True,True
+B.3,"Payment, error",3,0.05,0.052209,True,True
+B.3,"Payment, error",4,0.07,0.074252,True,True
+B.3,"Payment, error",5,0.09,0.085116,True,True
+B.3,"Payment, error",6,0.06,0.064776,True,True
+B.3,"Payment, error",7,0.06,0.063271,True,True
+B.3,"Payment, error",8,0.07,0.068071,True,True
+B.3,No payment,1,0.06,0.059108,True,True
+B.3,No payment,2,-0.01,-0.008227,True,True
+B.3,No payment,3,-0.01,-0.007107,True,True
+B.3,No payment,4,0.13,0.1328,True,True
+B.3,No payment,5,-0.00,-0.001775,True,True
+B.3,No payment,6,0.18,0.183714,True,True
+B.3,No payment,7,0.16,0.160574,True,True
+B.3,No payment,8,0.09,0.089541,True,True
+B.3,"No payment, error",1,0.07,0.071229,True,True
+B.3,"No payment, error",2,0.07,0.070485,True,True
+B.3,"No payment, error",3,0.08,0.081675,True,True
+B.3,"No payment, error",4,0.07,0.068542,True,True
+B.3,"No payment, error",5,0.08,0.083124,True,True
+B.3,"No payment, error",6,0.07,0.066078,True,True
+B.3,"No payment, error",7,0.08,0.083913,True,True
+B.3,"No payment, error",8,0.07,0.074557,True,True
+B.3,"girls, by arm",1,1866,1866.0,True,True
+B.3,"girls, by arm",2,1995,1995.0,True,True
+B.3,"girls, by arm",3,1926,1926.0,True,True
+B.3,"girls, by arm",4,2006,2006.0,True,True
+B.3,"girls, by arm",5,1948,1948.0,True,True
+B.3,"girls, by arm",6,2011,2011.0,True,True
+B.3,"girls, by arm",7,1874,1874.0,True,True
+B.3,"girls, by arm",8,1889,1889.0,True,True
+B.3,"control mean, by arm",1,1.56,1.560513,True,True
+B.3,"control mean, by arm",2,0.26,0.255017,True,True
+B.3,"control mean, by arm",3,1.43,1.431773,True,True
+B.3,"control mean, by arm",4,0.50,0.501933,True,True
+B.3,"control mean, by arm",5,0.94,0.944307,True,True
+B.3,"control mean, by arm",6,0.38,0.384864,True,True
+B.3,"control mean, by arm",7,0.77,0.771717,True,True
+B.3,"control mean, by arm",8,0.68,0.679645,True,True
+B.3,"paid = free, p",1,0.13,0.126024,True,True
+B.3,"paid = free, p",2,0.81,0.813002,True,True
+B.3,"paid = free, p",3,0.16,0.15945,True,True
+B.3,"paid = free, p",4,0.55,0.553547,True,True
+B.3,"paid = free, p",5,0.09,0.093315,True,True
+B.3,"paid = free, p",6,0.90,0.900532,True,True
+B.3,"paid = free, p",7,0.58,0.58166,True,True
+B.3,"paid = free, p",8,0.59,0.592173,True,True
+4,Bicycle,1,-0.29,-0.285103,True,True
+4,Bicycle,2,-1.45,-1.448789,True,True
+4,Bicycle,3,-0.02,-0.020013,True,True
+4,Bicycle,4,-0.03,-0.026552,True,True
+4,Bicycle,5,0.11,0.111223,True,True
+4,Bicycle,6,0.04,0.040492,True,True
+4,"Bicycle, error",1,0.09,0.085185,True,True
+4,"Bicycle, error",2,0.10,0.101837,True,True
+4,"Bicycle, error",3,0.02,0.016718,True,True
+4,"Bicycle, error",4,0.02,0.016406,True,True
+4,"Bicycle, error",5,0.06,0.055154,True,True
+4,"Bicycle, error",6,0.05,0.054436,True,True
+4,girls,1,1952,1952.0,True,True
+4,girls,2,1952,1952.0,True,True
+4,girls,3,2448,2448.0,True,True
+4,girls,4,1931,1931.0,True,True
+4,girls,5,2001,2001.0,True,True
+4,girls,6,2001,2001.0,True,True
+4,control mean,1,1.01,1.012634,True,True
+4,control mean,2,2.19,2.187561,True,True
+4,control mean,3,0.06,0.064897,True,True
+4,control mean,4,0.94,0.936946,True,True
+4,control mean,5,0.00,0.001539,True,True
+4,control mean,6,0.00,0.001056,True,True
+4,Payment,1,-0.28,-0.276297,True,True
+4,Payment,2,-1.39,-1.394496,True,True
+4,Payment,3,-0.03,-0.027249,True,True
+4,Payment,4,-0.02,-0.019361,True,True
+4,Payment,5,0.13,0.133942,True,True
+4,Payment,6,0.08,0.076539,True,True
+4,"Payment, error",1,0.10,0.095357,True,True
+4,"Payment, error",2,0.11,0.113171,True,True
+4,"Payment, error",3,0.02,0.018477,True,True
+4,"Payment, error",4,0.02,0.02369,True,True
+4,"Payment, error",5,0.07,0.067522,True,True
+4,"Payment, error",6,0.06,0.061844,True,True
+4,No payment,1,-0.29,-0.287235,True,True
+4,No payment,2,-1.53,-1.533742,True,True
+4,No payment,3,-0.01,-0.008682,True,True
+4,No payment,4,-0.04,-0.035289,True,True
+4,No payment,5,0.07,0.068033,True,True
+4,No payment,6,-0.01,-0.008091,True,True
+4,"No payment, error",1,0.10,0.100986,True,True
+4,"No payment, error",2,0.11,0.106484,True,True
+4,"No payment, error",3,0.02,0.017271,True,True
+4,"No payment, error",4,0.02,0.022648,True,True
+4,"No payment, error",5,0.06,0.061542,True,True
+4,"No payment, error",6,0.07,0.073565,True,True
+4,"girls, by arm",1,1952,1952.0,True,True
+4,"girls, by arm",2,1952,1952.0,True,True
+4,"girls, by arm",3,2448,2448.0,True,True
+4,"girls, by arm",4,1931,1931.0,True,True
+4,"girls, by arm",5,2001,2001.0,True,True
+4,"girls, by arm",6,2001,2001.0,True,True
+4,"control mean, by arm",1,1.01,1.012634,True,True
+4,"control mean, by arm",2,2.19,2.187561,True,True
+4,"control mean, by arm",3,0.06,0.064897,True,True
+4,"control mean, by arm",4,0.94,0.936946,True,True
+4,"control mean, by arm",5,0.00,0.001539,True,True
+4,"control mean, by arm",6,0.00,0.001056,True,True
+4,"paid = free, p",1,0.91,0.911594,True,True
+4,"paid = free, p",2,0.11,0.114782,True,True
+4,"paid = free, p",5,0.35,0.353663,True,True
+4,"paid = free, p",6,0.29,0.291004,True,True
+B.4,Bicycle,1,-0.28,-0.277217,True,True
+B.4,Bicycle,2,-1.45,-1.44584,True,True
+B.4,Bicycle,3,-0.02,-0.019691,True,True
+B.4,Bicycle,4,-0.03,-0.025469,True,True
+B.4,Bicycle,5,0.11,0.108123,True,True
+B.4,Bicycle,6,0.03,0.026841,True,True
+B.4,"Bicycle, error",1,0.08,0.081316,True,True
+B.4,"Bicycle, error",2,0.10,0.100109,True,True
+B.4,"Bicycle, error",3,0.01,0.014881,True,True
+B.4,"Bicycle, error",4,0.02,0.016355,True,True
+B.4,"Bicycle, error",5,0.06,0.056559,True,True
+B.4,"Bicycle, error",6,0.05,0.05385,True,True
+B.4,girls,1,1952,1952.0,True,True
+B.4,girls,2,1952,1952.0,True,True
+B.4,girls,3,2448,2448.0,True,True
+B.4,girls,4,1931,1931.0,True,True
+B.4,girls,5,2001,2001.0,True,True
+B.4,girls,6,2001,2001.0,True,True
+B.4,control mean,1,1.01,1.012634,True,True
+B.4,control mean,2,2.19,2.187561,True,True
+B.4,control mean,3,0.06,0.064897,True,True
+B.4,control mean,4,0.94,0.936946,True,True
+B.4,control mean,5,0.00,0.001539,True,True
+B.4,control mean,6,0.00,0.001056,True,True
+B.4,Payment,1,-0.27,-0.272089,True,True
+B.4,Payment,2,-1.39,-1.394291,True,True
+B.4,Payment,3,-0.03,-0.026003,True,True
+B.4,Payment,4,-0.02,-0.019847,True,True
+B.4,Payment,5,0.13,0.12738,True,True
+B.4,Payment,6,0.06,0.063384,True,True
+B.4,"Payment, error",1,0.09,0.090669,True,True
+B.4,"Payment, error",2,0.11,0.111849,True,True
+B.4,"Payment, error",3,0.02,0.017125,True,True
+B.4,"Payment, error",4,0.02,0.024401,True,True
+B.4,"Payment, error",5,0.07,0.069481,True,True
+B.4,"Payment, error",6,0.06,0.061498,True,True
+B.4,No payment,1,-0.27,-0.274324,True,True
+B.4,No payment,2,-1.53,-1.527644,True,True
+B.4,No payment,3,-0.01,-0.0097,True,True
+B.4,No payment,4,-0.03,-0.031737,True,True
+B.4,No payment,5,0.07,0.070129,True,True
+B.4,No payment,6,-0.02,-0.021911,True,True
+B.4,"No payment, error",1,0.10,0.095766,True,True
+B.4,"No payment, error",2,0.10,0.10466,True,True
+B.4,"No payment, error",3,0.02,0.015325,True,True
+B.4,"No payment, error",4,0.02,0.021232,True,True
+B.4,"No payment, error",5,0.06,0.0644,True,True
+B.4,"No payment, error",6,0.07,0.073744,True,True
+B.4,"girls, by arm",1,1952,1952.0,True,True
+B.4,"girls, by arm",2,1952,1952.0,True,True
+B.4,"girls, by arm",3,2448,2448.0,True,True
+B.4,"girls, by arm",4,1931,1931.0,True,True
+B.4,"girls, by arm",5,2001,2001.0,True,True
+B.4,"girls, by arm",6,2001,2001.0,True,True
+B.4,"control mean, by arm",1,1.01,1.012634,True,True
+B.4,"control mean, by arm",2,2.19,2.187561,True,True
+B.4,"control mean, by arm",3,0.06,0.064897,True,True
+B.4,"control mean, by arm",4,0.94,0.936946,True,True
+B.4,"control mean, by arm",5,0.00,0.001539,True,True
+B.4,"control mean, by arm",6,0.00,0.001056,True,True
+B.4,"paid = free, p",1,0.98,0.980664,True,True
+B.4,"paid = free, p",2,0.13,0.129726,True,True
+B.4,"paid = free, p",5,0.45,0.445011,True,True
+B.4,"paid = free, p",6,0.30,0.29508,True,True
+5,Bicycle,1,-0.09,-0.088497,True,True
+5,Bicycle,2,0.05,0.051785,True,True
+5,Bicycle,3,-0.09,-0.092915,True,True
+5,Bicycle,4,0.02,0.024411,True,True
+5,Bicycle,5,-0.10,-0.10134,True,True
+5,Bicycle,6,0.11,0.105429,True,True
+5,"Bicycle, error",1,0.02,0.023127,True,True
+5,"Bicycle, error",2,0.03,0.031554,True,True
+5,"Bicycle, error",3,0.03,0.028532,True,True
+5,"Bicycle, error",4,0.04,0.041166,True,True
+5,"Bicycle, error",5,0.03,0.033293,True,True
+5,"Bicycle, error",6,0.05,0.047908,True,True
+5,girls,1,2467,2467.0,True,True
+5,girls,2,1985,1985.0,True,True
+5,girls,3,2467,2467.0,True,True
+5,girls,4,1545,1545.0,True,True
+5,girls,5,2467,2467.0,True,True
+5,girls,6,940,940.0,True,True
+5,control mean,1,0.24,0.242447,True,True
+5,control mean,2,0.75,0.746109,True,True
+5,control mean,3,0.42,0.417833,True,True
+5,control mean,4,0.74,0.737975,True,True
+5,control mean,5,0.57,0.566691,True,True
+5,control mean,6,0.57,0.565844,True,True
+5,Payment,1,-0.09,-0.088709,True,True
+5,Payment,2,0.04,0.039658,True,True
+5,Payment,3,-0.11,-0.10529,True,True
+5,Payment,4,0.01,0.013256,True,True
+5,Payment,5,-0.12,-0.124776,True,True
+5,Payment,6,0.14,0.139807,True,True
+5,"Payment, error",1,0.03,0.026423,True,True
+5,"Payment, error",2,0.03,0.034406,True,True
+5,"Payment, error",3,0.03,0.034154,True,True
+5,"Payment, error",4,0.05,0.050048,True,True
+5,"Payment, error",5,0.04,0.036685,True,True
+5,"Payment, error",6,0.06,0.063158,True,True
+5,No payment,1,-0.09,-0.088809,True,True
+5,No payment,2,0.05,0.049058,True,True
+5,No payment,3,-0.08,-0.082234,True,True
+5,No payment,4,0.04,0.044727,True,True
+5,No payment,5,-0.07,-0.068114,True,True
+5,No payment,6,0.06,0.05694,True,True
+5,"No payment, error",1,0.03,0.027442,True,True
+5,"No payment, error",2,0.04,0.041333,True,True
+5,"No payment, error",3,0.04,0.035935,True,True
+5,"No payment, error",4,0.05,0.04958,True,True
+5,"No payment, error",5,0.04,0.041659,True,True
+5,"No payment, error",6,0.05,0.054055,True,True
+5,"girls, by arm",1,2467,2467.0,True,True
+5,"girls, by arm",2,1985,1985.0,True,True
+5,"girls, by arm",3,2467,2467.0,True,True
+5,"girls, by arm",4,1545,1545.0,True,True
+5,"girls, by arm",5,2467,2467.0,True,True
+5,"girls, by arm",6,940,940.0,True,True
+5,"control mean, by arm",1,0.24,0.242447,True,True
+5,"control mean, by arm",2,0.75,0.746109,True,True
+5,"control mean, by arm",3,0.42,0.417833,True,True
+5,"control mean, by arm",4,0.74,0.737975,True,True
+5,"control mean, by arm",5,0.57,0.566691,True,True
+5,"control mean, by arm",6,0.57,0.565844,True,True
+5,"paid = free, p",1,1.00,0.997165,True,True
+5,"paid = free, p",2,0.82,0.820971,True,True
+5,"paid = free, p",3,0.58,0.577864,True,True
+5,"paid = free, p",4,0.58,0.57619,True,True
+5,"paid = free, p",5,0.17,0.166747,True,True
+5,"paid = free, p",6,0.24,0.239715,True,True
+6,Bicycle,1,-3.77,-3.766039,True,True
+6,Bicycle,2,-3.40,-3.404012,True,True
+6,Bicycle,3,-2.18,-2.184133,True,True
+6,Bicycle,4,-4.80,-4.797304,True,True
+6,"Bicycle, error",1,0.92,0.923929,True,True
+6,"Bicycle, error",2,0.79,0.789953,True,True
+6,"Bicycle, error",3,0.76,0.760317,True,True
+6,"Bicycle, error",4,1.35,1.352534,True,True
+6,girls,1,1644,1644.0,True,True
+6,girls,2,1641,1641.0,True,True
+6,girls,3,983,983.0,True,True
+6,girls,4,561,561.0,True,True
+6,control mean,1,8.37,8.365541,True,True
+6,control mean,2,8.44,8.435239,True,True
+6,control mean,3,7.46,7.456175,True,True
+6,control mean,4,8.64,8.642173,True,True
+6,Payment,1,-3.44,-3.437345,True,True
+6,Payment,2,-3.11,-3.108794,True,True
+6,Payment,3,-2.79,-2.789628,True,True
+6,Payment,4,-4.70,-4.703482,True,True
+6,"Payment, error",1,1.11,1.109569,True,True
+6,"Payment, error",2,0.98,0.978332,True,True
+6,"Payment, error",3,0.71,0.713444,True,True
+6,"Payment, error",4,1.36,1.3621,True,True
+6,No payment,1,-4.16,-4.156799,True,True
+6,No payment,2,-3.74,-3.738516,True,True
+6,No payment,3,-1.11,-1.112221,True,True
+6,No payment,4,-4.88,-4.877986,True,True
+6,"No payment, error",1,0.87,0.867356,True,True
+6,"No payment, error",2,0.78,0.775504,True,True
+6,"No payment, error",3,1.37,1.370296,True,True
+6,"No payment, error",4,1.42,1.418447,True,True
+6,"girls, by arm",1,1644,1644.0,True,True
+6,"girls, by arm",2,1641,1641.0,True,True
+6,"girls, by arm",3,983,983.0,True,True
+6,"girls, by arm",4,561,561.0,True,True
+6,"control mean, by arm",1,8.37,8.365541,True,True
+6,"control mean, by arm",2,8.44,8.435239,True,True
+6,"control mean, by arm",3,7.46,7.456175,True,True
+6,"control mean, by arm",4,8.64,8.642173,True,True
+6,"paid = free, p",1,0.39,0.387206,True,True
+6,"paid = free, p",2,0.46,0.461776,True,True
+6,"paid = free, p",3,0.22,0.215515,True,True
+6,"paid = free, p",4,0.77,0.765854,True,True
+7,Bicycle,1,0.88,0.87511,True,True
+7,Bicycle,2,-0.22,-0.2174,True,True
+7,Bicycle,3,-28.26,-28.256175,True,True
+7,Bicycle,4,-1.27,-1.274884,True,True
+7,Bicycle,5,0.12,0.120568,True,True
+7,Bicycle,6,0.03,0.032925,True,True
+7,"Bicycle, error",1,0.03,0.026372,True,True
+7,"Bicycle, error",2,0.11,0.107373,True,True
+7,"Bicycle, error",3,4.25,4.245338,True,True
+7,"Bicycle, error",4,0.14,0.137642,True,True
+7,"Bicycle, error",5,0.07,0.074539,True,True
+7,"Bicycle, error",6,0.08,0.07611,True,True
+7,x middle third,1,0.02,0.018964,True,True
+7,x middle third,2,-0.27,-0.272113,True,True
+7,x middle third,3,-9.45,-9.44521,True,True
+7,x middle third,4,-0.27,-0.274082,True,True
+7,x middle third,5,0.03,0.033811,True,True
+7,x middle third,6,0.09,0.093377,True,True
+7,"x middle third, error",1,0.03,0.028729,True,True
+7,"x middle third, error",2,0.14,0.144838,True,True
+7,"x middle third, error",3,5.58,5.57529,True,True
+7,"x middle third, error",4,0.16,0.159577,True,True
+7,"x middle third, error",5,0.08,0.08209,True,True
+7,"x middle third, error",6,0.08,0.079285,True,True
+7,x top third,1,0.00,0.003181,True,True
+7,x top third,2,0.12,0.116826,True,True
+7,x top third,3,-15.75,-15.751241,True,True
+7,x top third,4,-0.35,-0.353866,True,True
+7,x top third,5,-0.09,-0.091709,True,True
+7,x top third,6,-0.11,-0.114469,True,True
+7,"x top third, error",1,0.03,0.030631,True,True
+7,"x top third, error",2,0.19,0.186694,True,True
+7,"x top third, error",3,6.14,6.136457,True,True
+7,"x top third, error",4,0.18,0.177786,True,True
+7,"x top third, error",5,0.11,0.107581,True,True
+7,"x top third, error",6,0.10,0.1047,True,True
+7,Middle third,1,-0.00,-0.004444,True,True
+7,Middle third,2,0.14,0.144338,True,True
+7,Middle third,3,11.95,11.954166,True,True
+7,Middle third,4,0.14,0.138347,True,True
+7,Middle third,5,-0.07,-0.072518,True,True
+7,Middle third,6,-0.13,-0.126826,True,True
+7,"Middle third, error",1,0.01,0.013154,True,True
+7,"Middle third, error",2,0.11,0.109334,True,True
+7,"Middle third, error",3,5.32,5.316642,True,True
+7,"Middle third, error",4,0.15,0.146404,True,True
+7,"Middle third, error",5,0.05,0.051013,True,True
+7,"Middle third, error",6,0.06,0.059673,True,True
+7,Top third,1,-0.00,-0.004946,True,True
+7,Top third,2,-0.04,-0.03512,True,True
+7,Top third,3,5.31,5.310775,True,True
+7,Top third,4,0.08,0.084489,True,True
+7,Top third,5,0.02,0.016632,True,True
+7,Top third,6,-0.03,-0.026533,True,True
+7,"Top third, error",1,0.02,0.016964,True,True
+7,"Top third, error",2,0.13,0.129618,True,True
+7,"Top third, error",3,7.68,7.682483,True,True
+7,"Top third, error",4,0.15,0.14952,True,True
+7,"Top third, error",5,0.07,0.069158,True,True
+7,"Top third, error",6,0.08,0.080828,True,True
+7,girls,1,2001,2001.0,True,True
+7,girls,2,1952,1952.0,True,True
+7,girls,3,1879,1879.0,True,True
+7,girls,4,1952,1952.0,True,True
+7,girls,5,2001,2001.0,True,True
+7,girls,6,2001,2001.0,True,True
+7,"control mean, bottom third",1,0.02,0.023585,True,True
+7,"control mean, bottom third",2,0.96,0.963768,True,True
+7,"control mean, bottom third",3,94.00,94.0,True,True
+7,"control mean, bottom third",4,2.12,2.115942,True,True
+7,"control mean, bottom third",5,0.06,0.059858,True,True
+7,"control mean, bottom third",6,0.07,0.069897,True,True
+8,Bicycle,1,-0.02,-0.019467,True,True
+8,Bicycle,2,0.08,0.082358,True,True
+8,Bicycle,3,0.21,0.212049,True,True
+8,Bicycle,4,0.11,0.109954,True,True
+8,Bicycle,5,0.30,0.296358,True,True
+8,Bicycle,6,0.09,0.088381,True,True
+8,Bicycle,7,0.15,0.151145,True,True
+8,"Bicycle, error",1,0.09,0.086159,True,True
+8,"Bicycle, error",2,0.08,0.079886,True,True
+8,"Bicycle, error",3,0.09,0.08555,True,True
+8,"Bicycle, error",4,0.09,0.088075,True,True
+8,"Bicycle, error",5,0.07,0.074416,True,True
+8,"Bicycle, error",6,0.06,0.063535,True,True
+8,"Bicycle, error",7,0.09,0.086201,True,True
+8,x middle third,1,0.04,0.041272,True,True
+8,x middle third,2,-0.02,-0.018328,True,True
+8,x middle third,3,0.05,0.052646,True,True
+8,x middle third,4,-0.07,-0.068722,True,True
+8,x middle third,5,-0.07,-0.066144,True,True
+8,x middle third,6,0.16,0.159309,True,True
+8,x middle third,7,0.04,0.035723,True,True
+8,"x middle third, error",1,0.12,0.119738,True,True
+8,"x middle third, error",2,0.10,0.101291,True,True
+8,"x middle third, error",3,0.11,0.108148,True,True
+8,"x middle third, error",4,0.11,0.107656,True,True
+8,"x middle third, error",5,0.10,0.097755,True,True
+8,"x middle third, error",6,0.10,0.095183,True,True
+8,"x middle third, error",7,0.12,0.11642,True,True
+8,x top third,1,0.03,0.032191,True,True
+8,x top third,2,-0.01,-0.008945,True,True
+8,x top third,3,-0.21,-0.208528,True,True
+8,x top third,4,0.07,0.073374,True,True
+8,x top third,5,-0.28,-0.278875,True,True
+8,x top third,6,0.05,0.052384,True,True
+8,x top third,7,-0.15,-0.151952,True,True
+8,"x top third, error",1,0.12,0.124802,True,True
+8,"x top third, error",2,0.12,0.120211,True,True
+8,"x top third, error",3,0.12,0.122451,True,True
+8,"x top third, error",4,0.12,0.122322,True,True
+8,"x top third, error",5,0.12,0.11746,True,True
+8,"x top third, error",6,0.11,0.107223,True,True
+8,"x top third, error",7,0.12,0.115763,True,True
+8,Middle third,1,-0.06,-0.058421,True,True
+8,Middle third,2,0.09,0.089523,True,True
+8,Middle third,3,-0.03,-0.028145,True,True
+8,Middle third,4,-0.09,-0.090872,True,True
+8,Middle third,5,0.06,0.057304,True,True
+8,Middle third,6,-0.06,-0.064557,True,True
+8,Middle third,7,-0.05,-0.054882,True,True
+8,"Middle third, error",1,0.08,0.080784,True,True
+8,"Middle third, error",2,0.07,0.07244,True,True
+8,"Middle third, error",3,0.08,0.076318,True,True
+8,"Middle third, error",4,0.08,0.075538,True,True
+8,"Middle third, error",5,0.07,0.072327,True,True
+8,"Middle third, error",6,0.07,0.069446,True,True
+8,"Middle third, error",7,0.09,0.08548,True,True
+8,Top third,1,-0.01,-0.006854,True,True
+8,Top third,2,0.18,0.180805,True,True
+8,Top third,3,0.15,0.14914,True,True
+8,Top third,4,-0.01,-0.013577,True,True
+8,Top third,5,0.21,0.205701,True,True
+8,Top third,6,0.03,0.026998,True,True
+8,Top third,7,0.15,0.145838,True,True
+8,"Top third, error",1,0.09,0.090263,True,True
+8,"Top third, error",2,0.08,0.081237,True,True
+8,"Top third, error",3,0.09,0.085816,True,True
+8,"Top third, error",4,0.08,0.083119,True,True
+8,"Top third, error",5,0.08,0.079681,True,True
+8,"Top third, error",6,0.07,0.072159,True,True
+8,"Top third, error",7,0.08,0.079002,True,True
+8,girls,1,1939,1939.0,True,True
+8,girls,2,1926,1926.0,True,True
+8,girls,3,2006,2006.0,True,True
+8,girls,4,1948,1948.0,True,True
+8,girls,5,2011,2011.0,True,True
+8,girls,6,1874,1874.0,True,True
+8,girls,7,1889,1889.0,True,True
+8,"control mean, bottom third",1,0.36,0.356303,True,True
+8,"control mean, bottom third",2,1.35,1.349363,True,True
+8,"control mean, bottom third",3,0.46,0.458831,True,True
+8,"control mean, bottom third",4,1.01,1.008613,True,True
+8,"control mean, bottom third",5,0.34,0.338201,True,True
+8,"control mean, bottom third",6,0.80,0.796602,True,True
+8,"control mean, bottom third",7,0.66,0.663056,True,True
+B.5,Bicycle,1,0.87,0.874919,True,True
+B.5,Bicycle,2,-0.21,-0.213127,True,True
+B.5,Bicycle,3,-28.19,-28.194925,True,True
+B.5,Bicycle,4,-1.27,-1.268285,True,True
+B.5,Bicycle,5,0.12,0.121241,True,True
+B.5,Bicycle,6,0.01,0.014702,True,True
+B.5,"Bicycle, error",1,0.03,0.026721,True,True
+B.5,"Bicycle, error",2,0.11,0.105424,True,True
+B.5,"Bicycle, error",3,4.21,4.21404,True,True
+B.5,"Bicycle, error",4,0.14,0.135453,True,True
+B.5,"Bicycle, error",5,0.08,0.076492,True,True
+B.5,"Bicycle, error",6,0.08,0.077433,True,True
+B.5,x middle third,1,0.02,0.018264,True,True
+B.5,x middle third,2,-0.27,-0.269508,True,True
+B.5,x middle third,3,-9.12,-9.116441,True,True
+B.5,x middle third,4,-0.29,-0.286193,True,True
+B.5,x middle third,5,0.01,0.014143,True,True
+B.5,x middle third,6,0.09,0.091762,True,True
+B.5,"x middle third, error",1,0.03,0.028418,True,True
+B.5,"x middle third, error",2,0.14,0.140774,True,True
+B.5,"x middle third, error",3,5.37,5.373826,True,True
+B.5,"x middle third, error",4,0.16,0.162698,True,True
+B.5,"x middle third, error",5,0.08,0.080228,True,True
+B.5,"x middle third, error",6,0.08,0.081458,True,True
+B.5,x top third,1,0.00,0.003428,True,True
+B.5,x top third,2,0.13,0.128487,True,True
+B.5,x top third,3,-15.37,-15.373104,True,True
+B.5,x top third,4,-0.35,-0.350093,True,True
+B.5,x top third,5,-0.08,-0.079026,True,True
+B.5,x top third,6,-0.09,-0.091151,True,True
+B.5,"x top third, error",1,0.03,0.030573,True,True
+B.5,"x top third, error",2,0.19,0.186844,True,True
+B.5,"x top third, error",3,6.08,6.076189,True,True
+B.5,"x top third, error",4,0.18,0.17825,True,True
+B.5,"x top third, error",5,0.10,0.10447,True,True
+B.5,"x top third, error",6,0.10,0.10043,True,True
+B.5,Middle third,1,-0.00,-0.003251,True,True
+B.5,Middle third,2,0.14,0.143432,True,True
+B.5,Middle third,3,12.15,12.153906,True,True
+B.5,Middle third,4,0.14,0.141287,True,True
+B.5,Middle third,5,-0.07,-0.070503,True,True
+B.5,Middle third,6,-0.13,-0.126492,True,True
+B.5,"Middle third, error",1,0.01,0.013316,True,True
+B.5,"Middle third, error",2,0.11,0.105875,True,True
+B.5,"Middle third, error",3,5.27,5.268551,True,True
+B.5,"Middle third, error",4,0.15,0.148999,True,True
+B.5,"Middle third, error",5,0.05,0.050889,True,True
+B.5,"Middle third, error",6,0.06,0.06094,True,True
+B.5,Top third,1,-0.00,-0.002501,True,True
+B.5,Top third,2,-0.04,-0.041236,True,True
+B.5,Top third,3,6.16,6.161923,True,True
+B.5,Top third,4,0.07,0.074119,True,True
+B.5,Top third,5,-0.00,-0.002485,True,True
+B.5,Top third,6,-0.05,-0.045099,True,True
+B.5,"Top third, error",1,0.02,0.016885,True,True
+B.5,"Top third, error",2,0.13,0.133518,True,True
+B.5,"Top third, error",3,7.57,7.566843,True,True
+B.5,"Top third, error",4,0.15,0.150988,True,True
+B.5,"Top third, error",5,0.07,0.067916,True,True
+B.5,"Top third, error",6,0.08,0.076876,True,True
+B.5,girls,1,2001,2001.0,True,True
+B.5,girls,2,1952,1952.0,True,True
+B.5,girls,3,1879,1879.0,True,True
+B.5,girls,4,1952,1952.0,True,True
+B.5,girls,5,2001,2001.0,True,True
+B.5,girls,6,2001,2001.0,True,True
+B.5,"control mean, bottom third",1,0.02,0.023585,True,True
+B.5,"control mean, bottom third",2,0.96,0.963768,True,True
+B.5,"control mean, bottom third",3,94.00,94.0,True,True
+B.5,"control mean, bottom third",4,2.12,2.115942,True,True
+B.5,"control mean, bottom third",5,0.06,0.059858,True,True
+B.5,"control mean, bottom third",6,0.07,0.069897,True,True
+B.6,Bicycle,1,-0.01,-0.013939,True,True
+B.6,Bicycle,2,0.08,0.081755,True,True
+B.6,Bicycle,3,0.19,0.19252,True,True
+B.6,Bicycle,4,0.11,0.108238,True,True
+B.6,Bicycle,5,0.27,0.269474,True,True
+B.6,Bicycle,6,0.08,0.075744,True,True
+B.6,Bicycle,7,0.14,0.140506,True,True
+B.6,"Bicycle, error",1,0.09,0.085722,True,True
+B.6,"Bicycle, error",2,0.08,0.080899,True,True
+B.6,"Bicycle, error",3,0.09,0.085067,True,True
+B.6,"Bicycle, error",4,0.09,0.086912,True,True
+B.6,"Bicycle, error",5,0.08,0.075184,True,True
+B.6,"Bicycle, error",6,0.06,0.064147,True,True
+B.6,"Bicycle, error",7,0.09,0.088606,True,True
+B.6,x middle third,1,0.04,0.040305,True,True
+B.6,x middle third,2,-0.04,-0.040911,True,True
+B.6,x middle third,3,0.05,0.053726,True,True
+B.6,x middle third,4,-0.08,-0.075224,True,True
+B.6,x middle third,5,-0.06,-0.062579,True,True
+B.6,x middle third,6,0.15,0.154088,True,True
+B.6,x middle third,7,0.03,0.026027,True,True
+B.6,"x middle third, error",1,0.12,0.121422,True,True
+B.6,"x middle third, error",2,0.10,0.10432,True,True
+B.6,"x middle third, error",3,0.11,0.107872,True,True
+B.6,"x middle third, error",4,0.11,0.1067,True,True
+B.6,"x middle third, error",5,0.10,0.099092,True,True
+B.6,"x middle third, error",6,0.09,0.094508,True,True
+B.6,"x middle third, error",7,0.12,0.118477,True,True
+B.6,x top third,1,0.02,0.019791,True,True
+B.6,x top third,2,-0.02,-0.017089,True,True
+B.6,x top third,3,-0.20,-0.200059,True,True
+B.6,x top third,4,0.08,0.084181,True,True
+B.6,x top third,5,-0.27,-0.266424,True,True
+B.6,x top third,6,0.03,0.031608,True,True
+B.6,x top third,7,-0.16,-0.156573,True,True
+B.6,"x top third, error",1,0.12,0.123263,True,True
+B.6,"x top third, error",2,0.12,0.121485,True,True
+B.6,"x top third, error",3,0.12,0.119661,True,True
+B.6,"x top third, error",4,0.12,0.121152,True,True
+B.6,"x top third, error",5,0.12,0.120203,True,True
+B.6,"x top third, error",6,0.11,0.109263,True,True
+B.6,"x top third, error",7,0.12,0.118552,True,True
+B.6,Middle third,1,-0.06,-0.064124,True,True
+B.6,Middle third,2,0.10,0.103006,True,True
+B.6,Middle third,3,-0.02,-0.019443,True,True
+B.6,Middle third,4,-0.09,-0.088091,True,True
+B.6,Middle third,5,0.07,0.070095,True,True
+B.6,Middle third,6,-0.06,-0.061149,True,True
+B.6,Middle third,7,-0.04,-0.044756,True,True
+B.6,"Middle third, error",1,0.08,0.082183,True,True
+B.6,"Middle third, error",2,0.08,0.076076,True,True
+B.6,"Middle third, error",3,0.08,0.076731,True,True
+B.6,"Middle third, error",4,0.08,0.077044,True,True
+B.6,"Middle third, error",5,0.07,0.070917,True,True
+B.6,"Middle third, error",6,0.07,0.068574,True,True
+B.6,"Middle third, error",7,0.09,0.087431,True,True
+B.6,Top third,1,-0.01,-0.014,True,True
+B.6,Top third,2,0.18,0.176139,True,True
+B.6,Top third,3,0.15,0.147495,True,True
+B.6,Top third,4,-0.03,-0.030146,True,True
+B.6,Top third,5,0.21,0.211834,True,True
+B.6,Top third,6,0.02,0.017421,True,True
+B.6,Top third,7,0.14,0.139406,True,True
+B.6,"Top third, error",1,0.09,0.091683,True,True
+B.6,"Top third, error",2,0.08,0.083713,True,True
+B.6,"Top third, error",3,0.08,0.082152,True,True
+B.6,"Top third, error",4,0.08,0.081343,True,True
+B.6,"Top third, error",5,0.08,0.080705,True,True
+B.6,"Top third, error",6,0.07,0.074838,True,True
+B.6,"Top third, error",7,0.08,0.08029,True,True
+B.6,girls,1,1939,1939.0,True,True
+B.6,girls,2,1926,1926.0,True,True
+B.6,girls,3,2006,2006.0,True,True
+B.6,girls,4,1948,1948.0,True,True
+B.6,girls,5,2011,2011.0,True,True
+B.6,girls,6,1874,1874.0,True,True
+B.6,girls,7,1889,1889.0,True,True
+B.6,"control mean, bottom third",1,0.36,0.356303,True,True
+B.6,"control mean, bottom third",2,1.35,1.349363,True,True
+B.6,"control mean, bottom third",3,0.46,0.458831,True,True
+B.6,"control mean, bottom third",4,1.01,1.008613,True,True
+B.6,"control mean, bottom third",5,0.34,0.338201,True,True
+B.6,"control mean, bottom third",6,0.80,0.796602,True,True
+B.6,"control mean, bottom third",7,0.66,0.663056,True,True
+B.1,Bicycle,1,0.88,0.882157,True,True
+B.1,Bicycle,3,-34.82,-34.815317,True,True
+B.1,Bicycle,5,0.11,0.109673,True,True
+B.1,Bicycle,7,-0.08,-0.078777,True,True
+B.1,Bicycle,9,-0.06,-0.063727,True,True
+B.1,"Bicycle, error",1,0.02,0.018114,True,True
+B.1,"Bicycle, error",3,2.94,2.941215,True,True
+B.1,"Bicycle, error",5,0.05,0.054285,True,True
+B.1,"Bicycle, error",7,0.03,0.026867,True,True
+B.1,"Bicycle, error",9,0.02,0.018396,True,True
+B.1,Payment,2,0.89,0.887201,True,True
+B.1,Payment,4,-36.43,-36.434753,True,True
+B.1,Payment,6,0.12,0.123886,True,True
+B.1,Payment,8,-0.08,-0.078491,True,True
+B.1,Payment,10,-0.06,-0.062689,True,True
+B.1,"Payment, error",2,0.03,0.027661,True,True
+B.1,"Payment, error",4,3.33,3.325849,True,True
+B.1,"Payment, error",6,0.06,0.063906,True,True
+B.1,"Payment, error",8,0.03,0.029081,True,True
+B.1,"Payment, error",10,0.02,0.021551,True,True
+B.1,No payment,2,0.88,0.884175,True,True
+B.1,No payment,4,-33.17,-33.172484,True,True
+B.1,No payment,6,0.10,0.09727,True,True
+B.1,No payment,8,-0.08,-0.083192,True,True
+B.1,No payment,10,-0.06,-0.056266,True,True
+B.1,"No payment, error",2,0.02,0.016129,True,True
+B.1,"No payment, error",4,4.04,4.037152,True,True
+B.1,"No payment, error",6,0.07,0.065354,True,True
+B.1,"No payment, error",8,0.04,0.035283,True,True
+B.1,"No payment, error",10,0.02,0.023696,True,True
+B.1,girls,1,2001,2001.0,True,True
+B.1,girls,2,2001,2001.0,True,True
+B.1,girls,3,1879,1879.0,True,True
+B.1,girls,4,1879,1879.0,True,True
+B.1,girls,5,1941,1941.0,True,True
+B.1,girls,6,1941,1941.0,True,True
+B.1,girls,7,1954,1954.0,True,True
+B.1,girls,8,1954,1954.0,True,True
+B.1,girls,9,1953,1953.0,True,True
+B.1,girls,10,1953,1953.0,True,True
+B.1,control mean,1,0.02,0.021678,True,True
+B.1,control mean,2,0.02,0.021678,True,True
+B.1,control mean,3,103.77,103.774323,True,True
+B.1,control mean,4,103.77,103.774323,True,True
+B.1,control mean,5,0.31,0.312321,True,True
+B.1,control mean,6,0.31,0.312321,True,True
+B.1,control mean,7,0.37,0.369291,True,True
+B.1,control mean,8,0.37,0.369291,True,True
+B.1,control mean,9,0.18,0.179961,True,True
+B.1,control mean,10,0.18,0.179961,True,True
+B.1,"paid = free, p",2,0.92,0.919756,True,True
+B.1,"paid = free, p",4,0.46,0.455027,True,True
+B.1,"paid = free, p",6,0.71,0.709945,True,True
+B.1,"paid = free, p",8,0.89,0.893578,True,True
+B.1,"paid = free, p",10,0.80,0.800716,True,True
+A.6,Bicycle,1,-0.28,-0.277217,True,True
+A.6,Bicycle,2,-0.43,-0.425907,True,True
+A.6,Bicycle,3,-0.28,-0.277217,True,True
+A.6,Bicycle,4,-1.45,-1.44584,True,True
+A.6,Bicycle,5,-1.55,-1.548908,True,True
+A.6,Bicycle,6,-1.45,-1.44584,True,True
+A.6,Bicycle,7,-34.82,-34.815317,True,True
+A.6,Bicycle,8,-41.98,-41.978463,True,True
+A.6,Bicycle,9,-32.79,-32.785105,True,True
+A.6,Bicycle,10,0.11,0.108123,True,True
+A.6,Bicycle,11,0.08,0.078023,True,True
+A.6,Bicycle,12,0.15,0.154714,True,True
+A.6,Bicycle,13,0.03,0.026841,True,True
+A.6,Bicycle,14,-0.03,-0.034636,True,True
+A.6,Bicycle,15,0.06,0.055767,True,True
+A.6,"Bicycle, error",1,0.08,0.081316,True,True
+A.6,"Bicycle, error",2,0.08,0.075623,True,True
+A.6,"Bicycle, error",3,0.08,0.081316,True,True
+A.6,"Bicycle, error",4,0.10,0.100109,True,True
+A.6,"Bicycle, error",5,0.10,0.095806,True,True
+A.6,"Bicycle, error",6,0.10,0.100109,True,True
+A.6,"Bicycle, error",7,2.94,2.941215,True,True
+A.6,"Bicycle, error",8,2.36,2.35972,True,True
+A.6,"Bicycle, error",9,2.92,2.922427,True,True
+A.6,"Bicycle, error",10,0.06,0.056559,True,True
+A.6,"Bicycle, error",11,0.06,0.05698,True,True
+A.6,"Bicycle, error",12,0.05,0.053917,True,True
+A.6,"Bicycle, error",13,0.05,0.05385,True,True
+A.6,"Bicycle, error",14,0.05,0.049618,True,True
+A.6,"Bicycle, error",15,0.05,0.052786,True,True
+A.6,girls,1,1952,1952.0,True,True
+A.6,girls,2,1923,1923.0,True,True
+A.6,girls,3,1952,1952.0,True,True
+A.6,girls,4,1952,1952.0,True,True
+A.6,girls,5,1927,1927.0,True,True
+A.6,girls,6,1952,1952.0,True,True
+A.6,girls,7,1879,1879.0,True,True
+A.6,girls,8,1845,1845.0,True,True
+A.6,girls,9,1841,1841.0,True,True
+A.6,girls,10,2001,2001.0,True,True
+A.6,girls,11,1982,1982.0,True,True
+A.6,girls,12,1973,1973.0,True,True
+A.6,girls,13,2001,2001.0,True,True
+A.6,girls,14,1963,1963.0,True,True
+A.6,girls,15,1986,1986.0,True,True
+A.6,R squared,1,0.04,0.040938,True,True
+A.6,R squared,2,0.06,0.056996,True,True
+A.6,R squared,3,0.04,0.040938,True,True
+A.6,R squared,4,0.20,0.200195,True,True
+A.6,R squared,5,0.24,0.236194,True,True
+A.6,R squared,6,0.20,0.200195,True,True
+A.6,R squared,7,0.13,0.12889,True,True
+A.6,R squared,8,0.22,0.223695,True,True
+A.6,R squared,9,0.12,0.116415,True,True
+A.6,R squared,10,0.34,0.340731,True,True
+A.6,R squared,11,0.33,0.32565,True,True
+A.6,R squared,12,0.34,0.342066,True,True
+A.6,R squared,13,0.35,0.350087,True,True
+A.6,R squared,14,0.30,0.30319,True,True
+A.6,R squared,15,0.35,0.350751,True,True
+A.6,control mean,1,1.01,1.012634,True,True
+A.6,control mean,2,1.01,1.012634,True,True
+A.6,control mean,3,1.01,1.012634,True,True
+A.6,control mean,4,2.19,2.187561,True,True
+A.6,control mean,5,2.19,2.185798,True,True
+A.6,control mean,6,2.19,2.187561,True,True
+A.6,control mean,7,103.77,103.774323,True,True
+A.6,control mean,8,103.70,103.697792,True,True
+A.6,control mean,9,103.77,103.774323,True,True
+A.6,control mean,10,0.00,0.001539,True,True
+A.6,control mean,11,0.00,0.001539,True,True
+A.6,control mean,12,0.00,0.001539,True,True
+A.6,control mean,13,0.00,0.001056,True,True
+A.6,control mean,14,0.00,0.001056,True,True
+A.6,control mean,15,0.00,0.001056,True,True
+A.5,No payment,1,-0.0514,-0.051433,True,True
+A.5,"No payment, error",1,0.0220,0.022042,True,True
+A.5,Payment,1,-0.0115,-0.011466,True,True
+A.5,"Payment, error",1,0.0261,0.026113,True,True
+A.5,Constant,1,0.100,0.100339,True,True
+A.5,"Constant, error",1,0.0135,0.013483,True,True
+A.5,Observations,1,2467,2467.0,True,True
+A.5,Control mean,1,0.100,0.100339,True,True
+A.5,No Payment Arm mean,1,0.049,0.048906,True,True
+A.5,Payment Arm mean,1,0.089,0.088873,True,True
+A.5,Payment Arm = Control (p-value),1,0.662,0.661562,True,True
+A.5,No Payment Arm = Control (p-value),1,0.022,0.021694,True,True
+A.5,Payment Arm = No Payment Arm (p-value),1,0.161,0.161336,True,True

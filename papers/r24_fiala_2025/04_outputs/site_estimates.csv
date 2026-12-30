@@ -1,0 +1,9 @@
+check,variable,coef,se,N
+headline,missdays,-0.2851,0.0852,1952
+never teased,missdays,-0.3264,0.0945,1271
+teased before,missdays,-0.203,0.127,679
+absence first,missdays,-0.1953,0.0972,1000
+bicycles first,missdays,-0.3842,0.1163,952
+free,missdays,-0.2872,0.101,1952
+paid,missdays,-0.2763,0.0954,1952
+left school as 5 days,missdays,-0.3654,0.1104,2089

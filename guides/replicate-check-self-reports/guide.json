@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-check-self-reports",
+  "title": "How to check what people say about themselves",
+  "short": "Can you trust the answer?",
+  "facts": "Five steps, one file, one short script",
+  "main_trap": "Two results that look different can still be chance. Test the difference itself.",
+  "summary": "Girls in Zambia were asked how many days of school they missed. Those with bicycles name fewer days. Rebuild the number on your own computer, count who gave no answer, ask a second source, and look at the order of the questions. You need one file and about 30 lines of Python.",
+  "data_url": "https://zenodo.org/records/18021273",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

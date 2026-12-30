@@ -1,5 +1,29 @@
 [
   {
+    "slug": "bicycle-video",
+    "short": "Does a bicycle help?",
+    "youtube": "",
+    "title": "Does a bicycle get girls to school? A study, checked",
+    "published_date": "2026-12-30",
+    "seconds": 66,
+    "image": "video-bicycle-video.webp",
+    "text": "We rebuilt a study of 100 schools in Zambia, then looked at the schools' own records.",
+    "paper": "does-a-bicycle-get-girls-to-school",
+    "transcript": "Does a bicycle get girls to school? A study in Zambia says they miss fewer days. We checked it. The girls walk far. For most, it takes more than an hour and a half, one way. A lot decided which of 100 schools got bicycles. Without bicycles, girls miss one day of school a week. With bicycles, 0.7. We rebuilt it, and get the same number as the paper. But this is what the girls say themselves. The authors also looked at the schools' own records. For the next year, these show fewer days missed, too. We also tested our own idea, that a bicycle helps most the girls who were teased on the way. We found no support. Girls who had left school gave no answer. With a stricter count, the effect is smaller, but still clear. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "check-self-reports",
+    "short": "Can you trust the answer?",
+    "youtube": "",
+    "title": "Can you trust what people say about themselves? Check it in five steps",
+    "published_date": "2026-12-30",
+    "seconds": 60,
+    "image": "video-check-self-reports.webp",
+    "text": "Count who gave no answer, ask a second source, and test the difference.",
+    "guide": "replicate-check-self-reports",
+    "transcript": "Can you trust what people say about themselves? You can check it in five short steps. Step one. Get the data. One file, with over 2,400 girls in Zambia. Some of their schools got bicycles. Step two. Match the paper's number. Girls with bicycles report 0.29 fewer days missed a week. Step three. Count who gave no answer, in each group. Step four. Ask a second source. Here, the schools' own records. They point the same way. Step five. Look at the order of the questions. The two results look different. So test the difference. It is not clear. Two numbers that look different can still be chance. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "appointment-video",
     "short": "Does an appointment help?",
     "youtube": "",

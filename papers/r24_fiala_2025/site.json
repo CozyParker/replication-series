@@ -1,0 +1,120 @@
+{
+  "published": false,
+  "slug": "does-a-bicycle-get-girls-to-school",
+  "short_cite": "Fiala, Garcia-Hernandez, Narula and Prakash (Economic Journal)",
+  "paper_title": "Wheels of Change: Transforming Girls' Lives with Bicycles",
+  "journal": "Economic Journal",
+  "paper_url": "https://docs.iza.org/dp15076.pdf",
+  "theme": "Gender studies",
+  "unit": "girls",
+  "question": "Does a bicycle get girls to school?",
+  "main_limit": "The main number is what girls say about one week. Not every girl answered: 84% without bicycles, and 87% to 90% with. A stricter count for that, added later, gives 0.22 days and not 0.29, and it is still clear. The bicycle came with repairs and local supervisors, so this is the effect of the whole programme. It covers rural schools in three districts of one province in Zambia.",
+  "guide": "replicate-check-self-reports",
+  "one": "In rural Zambia, girls miss 1.0 day of school a week without bicycles and 0.7 with them. We get the paper's number. The schools' own records point the same way.",
+  "landing": {
+    "big": "−0.29",
+    "text": "days of school missed in a week, when girls in rural Zambia get bicycles. We get the paper's number. The schools' own records point the same way."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Does a bicycle get girls to school?",
+      "100 rural schools in Zambia took part. Most of the girls needed more than an hour and a half to get there, one way. A lot decided which schools got bicycles.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "−0.29",
+      "days of school missed in a week.",
+      "The 95% interval runs from -0.45 to -0.12. Without bicycles girls miss 1.0 day a week, with them 0.7. They also come late less often.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "−0.29",
+      "Our own code gives the same number.",
+      "All 1,016 numbers of our comparison match the authors' result files. No single school carries the result.",
+      "gn"
+    ],
+    [
+      "A second source",
+      "−3.8",
+      "days missed in a term of 2019, in the schools' own records.",
+      "The 95% interval runs from -5.6 to -1.9. The records do not rest on what the girls say. School staff kept them. They exist for 1,644 of 2,467 girls, and for more of them where there are bicycles.",
+      "dk"
+    ],
+    [
+      "Our own idea",
+      "",
+      "No sign that girls who were teased on the way gain more.",
+      "We had expected that a bicycle helps them most. We found no support. A gap under about 0.4 days a week could still be missed.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "Days of school missed in a week",
+    "subtitle": "Girls in schools with bicycles less girls in schools without. Below zero is better.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "missdays",
+    "se_column": "se",
+    "axis": [
+      -0.7,
+      0.3
+    ],
+    "ticks": [
+      -0.6,
+      -0.4,
+      -0.2,
+      0,
+      0.2
+    ],
+    "digits": 2,
+    "headline_check": "headline",
+    "headline_label": "All girls, our estimate",
+    "rows": [
+      {
+        "check": "never teased",
+        "label": "Never teased on the way before"
+      },
+      {
+        "check": "teased before",
+        "label": "Teased on the way before"
+      },
+      {
+        "check": "absence first",
+        "label": "Asked about absence first"
+      },
+      {
+        "check": "bicycles first",
+        "label": "Asked about bicycles first"
+      },
+      {
+        "check": "free",
+        "label": "Bicycles free"
+      },
+      {
+        "check": "paid",
+        "label": "Families paid a small sum"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. None of the three pairs differs clearly. Free and paid come from one run with all 1,952 girls: 20 schools got them free, in 25 the families paid.",
+    "source": "Data: Fiala, Garcia-Hernandez, Narula and Prakash, Zenodo 18021273, CC BY 4.0 (Creative Commons Attribution)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "In rural Zambia the way to school is long. More than half of the girls in this study needed over an hour and a half, one way. Some were teased or whistled at. The authors worked with 100 schools. A lot decided: 55 got no bicycles, 20 got them free, and in 25 the families paid a small sum.",
+    "About a year later, girls with bicycles report 0.29 fewer days missed in the past week: 0.7 days and not 1.0. We get the same number. All 1,016 numbers of our comparison match the authors' result files. The journal's own tables were not seen.",
+    "A girl with a new bicycle may wish to look diligent. The authors also use the schools' own records. In 2019 girls with bicycles missed 3.8 days fewer in one term and 3.4 fewer in the next. We match both. The records have limits, too. School staff kept them, and the charity that gave the bicycles checked some of them. Schools with bicycles have a record for more girls, 71 in 100 against 63. A stricter count for that gives 3.2 and 2.8 days (added later).",
+    "The authors' plan of 2018 names the school registers of that year first and the girls' answers second. The main number here is the girls' answer. We found no register results for 2018, and no reason in what we read.",
+    "Girls who had left school or were not found gave no answer, and there are more of them in schools without bicycles. The authors check this with bounds, of 0.43 and 0.28 days. Their lower bound takes out nobody here, because most answers are zero. So we added a stricter one. We took the gap in answers out of the girls with bicycles who had missed no day at all. The effect falls to 0.22 days and stays clear (added later).",
+    "Some girls were asked about absence before the bicycles, others after. The effect is 0.20 days in the first group and 0.38 in the second. The gap is not clear and could be chance. The school records do not depend on it.",
+    "Last, we tested an idea of our own, written down before: fear closes a road more than length does, so a bicycle helps most the girls who had been teased. We found no support. The effect is 0.33 days for girls who were never teased and 0.20 for girls who were, and the gap could be chance."
+  ],
+  "visuals": {
+    "art": "bicycle"
+  }
+}

@@ -865,5 +865,58 @@
    "How the survey answers were turned into the file, because the filled-in forms are not in the package.",
    "Which version of the AI model carried out the audit."
   ]
+ },
+ {
+  "id": "r24",
+  "slug": "does-a-bicycle-get-girls-to-school",
+  "ai": [
+   "Found 10 papers and chose this one. Most of the others were not opened. The theory was settled after reading a working paper version, not in full, and before opening the data.",
+   "Wrote and locked the identification file and the test plan before any regression.",
+   "Wrote all the code and ran every estimate.",
+   "Drafted the write-up, guide, posts and pictures.",
+   "Audited its own work in a separate session. The first check found the estimates right but failed on six points of reporting. All were fixed, and the second check passed. A check of the texts and videos failed on four points at first and passed on the second."
+  ],
+  "human": [
+   "Varun set the steps and rules for this and later papers, and asked for them to run without approval up to publication.",
+   "No person chose the theory, the paper or the method.",
+   "No record shows a person changing a number."
+  ],
+  "checks": [
+   [
+    "Same AI, separate audit",
+    "Separate code for the main result and most checks, written after seeing ours; a rerun of all scripts; and every number in the write-up",
+    "Failed at first: the main estimates and the verdict were right, but six points of reporting had to be fixed: a table skipped without a warning, two wrong statements, two planned checks not shown, limits of the school records left out, and later looks not named. We fixed them, and the second check passed."
+   ],
+   [
+    "Same AI, separate audit",
+    "Every number and claim in the post, the videos, the guide and the page",
+    "Passed on the second check. The first check found every estimate right but failed on four points: a share that counted filled-in values, a guide that put words in the girls' mouths, a group too small to name, and the authors' own check for missing answers left out. All were fixed."
+   ],
+   [
+    "Varun",
+    "No check of the method or the numbers recorded",
+    "None"
+   ],
+   [
+    "Any other person",
+    "No check recorded",
+    "None"
+   ],
+   [
+    "Different AI",
+    "Not done",
+    "None"
+   ],
+   [
+    "Original author",
+    "Not contacted",
+    "None"
+   ]
+  ],
+  "gaps": [
+   "The journal's text. We read the working paper of 2022, not in full, and the result tables in the authors' package.",
+   "How the survey answers were turned into the cleaned file. We read the authors' cleaning code but did not run it.",
+   "Which version of the AI model carried out the audit."
+  ]
  }
 ]

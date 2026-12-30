@@ -1,0 +1,1018 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,"Days of school missed in the week before the survey, bicycle school",-0.29,0.09,1952,-0.2851,0.0852,1952,True,True,0.983,Exact,"Table 4, column 1",the authors' result files in the package
+P1,"Bicycle, column 1",0.88,,,0.882595,,,True,,1.003,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-35.08,,,-35.084344,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",0.11,,,0.111892,,,True,,1.017,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",-0.08,,,-0.079219,,,True,,0.99,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",-0.07,,,-0.066523,,,True,,0.95,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.02,,,0.017765,,,True,,0.888,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",3.01,,,3.005926,,,True,,0.999,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.05,,,0.054901,,,True,,1.098,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.03,,,0.027555,,,True,,0.918,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.02,,,0.018023,,,True,,0.901,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",2001,,,2001.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1879,,,1879.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1941,,,1941.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1954,,,1954.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",1953,,,1953.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 1",0.02,,,0.021678,,,True,,1.084,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 2",103.77,,,103.774323,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 3",0.31,,,0.312321,,,True,,1.007,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 4",0.37,,,0.369291,,,True,,0.998,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 5",0.18,,,0.179961,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",0.89,,,0.888294,,,True,,0.998,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",-36.84,,,-36.841797,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",0.13,,,0.133983,,,True,,1.031,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",-0.08,,,-0.081025,,,True,,1.013,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 5",-0.07,,,-0.066738,,,True,,0.953,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.03,,,0.027124,,,True,,0.904,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",3.38,,,3.379449,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.07,,,0.066202,,,True,,0.946,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",0.03,,,0.029694,,,True,,0.99,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 5",0.02,,,0.021415,,,True,,1.071,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",0.88,,,0.883495,,,True,,1.004,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",-33.24,,,-33.240407,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",0.09,,,0.089413,,,True,,0.993,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",-0.08,,,-0.08121,,,True,,1.015,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 5",-0.06,,,-0.05761,,,True,,0.96,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.02,,,0.016572,,,True,,0.829,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",4.06,,,4.058651,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",0.06,,,0.064948,,,True,,1.082,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",0.04,,,0.03653,,,True,,0.913,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 5",0.02,,,0.022598,,,True,,1.13,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",2001,,,2001.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1879,,,1879.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",1941,,,1941.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",1954,,,1954.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 5",1953,,,1953.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 1",0.02,,,0.021678,,,True,,1.084,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 2",103.77,,,103.774323,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 3",0.31,,,0.312321,,,True,,1.007,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 4",0.37,,,0.369291,,,True,,0.998,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 5",0.18,,,0.179961,,,True,,1.0,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",0.87,,,0.874509,,,True,,1.005,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.40,,,0.403703,,,True,,1.009,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 3",0.55,,,0.546862,,,True,,0.994,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 4",1.00,,,0.995968,,,True,,0.996,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 5",0.71,,,0.710577,,,True,,1.001,Exact,Table 1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 1",0.75,,,0.754752,,,True,,1.006,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 2",1.05,,,1.052754,,,True,,1.003,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 3",0.94,,,0.935316,,,True,,0.995,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 4",1.00,,,0.99519,,,True,,0.995,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 5",0.71,,,0.71474,,,True,,1.007,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 6",1.04,,,1.038329,,,True,,0.998,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 1",0.14,,,0.138839,,,True,,0.992,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 2",0.13,,,0.133972,,,True,,1.031,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 3",0.11,,,0.109849,,,True,,0.999,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 4",0.13,,,0.125536,,,True,,0.966,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 5",0.09,,,0.088861,,,True,,0.987,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 6",0.11,,,0.110097,,,True,,1.001,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1938,,,1938.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1925,,,1925.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1931,,,1931.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1997,,,1997.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2000,,,2000.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",2005,,,2005.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",0.89,,,0.889654,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",1.16,,,1.159001,,,True,,0.999,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",1.02,,,1.019719,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",0.97,,,0.969916,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 5",0.74,,,0.736391,,,True,,0.995,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 6",1.06,,,1.063233,,,True,,1.003,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.20,,,0.200866,,,True,,1.004,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.17,,,0.16789,,,True,,0.988,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.14,,,0.14206,,,True,,1.015,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",0.16,,,0.159763,,,True,,0.999,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 5",0.12,,,0.119507,,,True,,0.996,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 6",0.15,,,0.148191,,,True,,0.988,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",0.61,,,0.605025,,,True,,0.992,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",0.92,,,0.923239,,,True,,1.004,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",0.83,,,0.82525,,,True,,0.994,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",1.01,,,1.009362,,,True,,0.999,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 5",0.70,,,0.699511,,,True,,0.999,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 6",0.99,,,0.986083,,,True,,0.996,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.13,,,0.133191,,,True,,1.025,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.16,,,0.159813,,,True,,0.999,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",0.11,,,0.110691,,,True,,1.006,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",0.15,,,0.145029,,,True,,0.967,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 5",0.10,,,0.10084,,,True,,1.008,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 6",0.12,,,0.121388,,,True,,1.012,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",1938,,,1938.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1925,,,1925.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",1931,,,1931.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",1997,,,1997.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 5",2000,,,2000.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 6",2005,,,2005.0,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",0.15,,,0.148358,,,True,,0.989,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.24,,,0.238317,,,True,,0.993,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 3",0.16,,,0.155582,,,True,,0.972,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 4",0.83,,,0.829745,,,True,,1.0,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 5",0.78,,,0.784417,,,True,,1.006,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 6",0.64,,,0.639308,,,True,,0.999,Exact,Table 2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 1",0.77,,,0.766473,,,True,,0.995,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 2",1.03,,,1.030882,,,True,,1.001,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 3",0.93,,,0.931011,,,True,,1.001,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 4",1.02,,,1.020663,,,True,,1.001,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 5",0.75,,,0.751219,,,True,,1.002,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, column 6",1.04,,,1.037564,,,True,,0.998,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 1",0.14,,,0.140094,,,True,,1.001,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 2",0.13,,,0.132404,,,True,,1.018,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 3",0.11,,,0.112632,,,True,,1.024,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 4",0.12,,,0.124929,,,True,,1.041,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 5",0.10,,,0.096408,,,True,,0.964,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, odds, error, column 6",0.11,,,0.111103,,,True,,1.01,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1938,,,1938.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1925,,,1925.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1931,,,1931.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1997,,,1997.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2000,,,2000.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",2005,,,2005.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",0.91,,,0.905595,,,True,,0.995,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",1.15,,,1.152203,,,True,,1.002,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",1.02,,,1.021758,,,True,,1.002,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",1.01,,,1.007422,,,True,,0.997,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 5",0.78,,,0.779779,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 6",1.06,,,1.059535,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.20,,,0.204293,,,True,,1.021,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.17,,,0.16899,,,True,,0.994,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.15,,,0.145783,,,True,,0.972,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",0.16,,,0.160726,,,True,,1.005,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 5",0.13,,,0.13002,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 6",0.15,,,0.148426,,,True,,0.99,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",0.62,,,0.615537,,,True,,0.993,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",0.89,,,0.887124,,,True,,0.997,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",0.81,,,0.81376,,,True,,1.005,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",1.02,,,1.019515,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 5",0.73,,,0.729412,,,True,,0.999,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 6",0.99,,,0.987186,,,True,,0.997,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.13,,,0.134601,,,True,,1.035,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.15,,,0.150608,,,True,,1.004,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",0.11,,,0.113027,,,True,,1.028,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",0.14,,,0.141859,,,True,,1.013,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 5",0.11,,,0.105627,,,True,,0.96,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 6",0.12,,,0.122906,,,True,,1.024,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",1938,,,1938.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1925,,,1925.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",1931,,,1931.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",1997,,,1997.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 5",2000,,,2000.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 6",2005,,,2005.0,,,True,,1.0,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",0.15,,,0.14945,,,True,,0.996,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.17,,,0.169108,,,True,,0.995,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 3",0.14,,,0.14057,,,True,,1.004,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 4",0.95,,,0.946612,,,True,,0.996,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 5",0.72,,,0.720982,,,True,,1.001,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 6",0.66,,,0.660513,,,True,,1.001,Exact,Table B.2,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",0.12,,,0.122783,,,True,,1.023,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-0.02,,,-0.022112,,,True,,1.106,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",0.07,,,0.068483,,,True,,0.978,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",0.18,,,0.178995,,,True,,0.994,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.10,,,0.100549,,,True,,1.005,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.21,,,0.205587,,,True,,0.979,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 7",0.15,,,0.153563,,,True,,1.024,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 8",0.13,,,0.125008,,,True,,0.962,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.06,,,0.061758,,,True,,1.029,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.06,,,0.059778,,,True,,0.996,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.05,,,0.053738,,,True,,1.075,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.06,,,0.05841,,,True,,0.974,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.07,,,0.069947,,,True,,0.999,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.06,,,0.055358,,,True,,0.923,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 7",0.06,,,0.059016,,,True,,0.984,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 8",0.06,,,0.059134,,,True,,0.986,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1871,,,1871.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1995,,,1995.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1926,,,1926.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",2006,,,2006.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",1948,,,1948.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",2011,,,2011.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 7",1874,,,1874.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 8",1889,,,1889.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",0.18,,,0.181186,,,True,,1.007,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",-0.03,,,-0.031973,,,True,,1.066,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",0.12,,,0.12464,,,True,,1.039,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",0.20,,,0.198489,,,True,,0.992,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 5",0.18,,,0.175796,,,True,,0.977,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 6",0.20,,,0.20093,,,True,,1.005,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 7",0.13,,,0.127852,,,True,,0.983,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 8",0.15,,,0.146604,,,True,,0.977,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.08,,,0.078476,,,True,,0.981,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.07,,,0.074199,,,True,,1.06,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.05,,,0.05111,,,True,,1.022,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",0.07,,,0.071918,,,True,,1.027,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 5",0.09,,,0.090457,,,True,,1.005,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 6",0.07,,,0.067361,,,True,,0.962,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 7",0.06,,,0.064129,,,True,,1.069,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 8",0.07,,,0.070138,,,True,,1.002,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",0.04,,,0.044083,,,True,,1.102,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",-0.01,,,-0.010951,,,True,,1.095,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",-0.01,,,-0.008413,,,True,,0.841,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",0.15,,,0.151899,,,True,,1.013,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 5",-0.00,,,-0.000582,,,True,,,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 6",0.20,,,0.202278,,,True,,1.011,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 7",0.18,,,0.183245,,,True,,1.018,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 8",0.11,,,0.106299,,,True,,0.966,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.07,,,0.073257,,,True,,1.047,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.07,,,0.069068,,,True,,0.987,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",0.09,,,0.085738,,,True,,0.953,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",0.07,,,0.071808,,,True,,1.026,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 5",0.09,,,0.085995,,,True,,0.956,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 6",0.07,,,0.06887,,,True,,0.984,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 7",0.08,,,0.084786,,,True,,1.06,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 8",0.08,,,0.075534,,,True,,0.944,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",1871,,,1871.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1995,,,1995.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",1926,,,1926.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",2006,,,2006.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 5",1948,,,1948.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 6",2011,,,2011.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 7",1874,,,1874.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 8",1889,,,1889.0,,,True,,1.0,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 1",1.55,,,1.553596,,,True,,1.002,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 2",0.26,,,0.255017,,,True,,0.981,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 3",1.43,,,1.431773,,,True,,1.001,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 4",0.50,,,0.501933,,,True,,1.004,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 5",0.94,,,0.944307,,,True,,1.005,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 6",0.38,,,0.384864,,,True,,1.013,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 7",0.77,,,0.771717,,,True,,1.002,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 8",0.68,,,0.679645,,,True,,0.999,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",0.13,,,0.133798,,,True,,1.029,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.80,,,0.796386,,,True,,0.995,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 3",0.13,,,0.128066,,,True,,0.985,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 4",0.58,,,0.578745,,,True,,0.998,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 5",0.11,,,0.112058,,,True,,1.019,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 6",0.99,,,0.986632,,,True,,0.997,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 7",0.54,,,0.535986,,,True,,0.993,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 8",0.63,,,0.634576,,,True,,1.007,Exact,Table 3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",0.14,,,0.136526,,,True,,0.975,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-0.02,,,-0.0185,,,True,,0.925,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",0.06,,,0.059645,,,True,,0.994,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",0.16,,,0.162119,,,True,,1.013,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.10,,,0.099236,,,True,,0.992,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.18,,,0.18306,,,True,,1.017,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 7",0.15,,,0.153563,,,True,,1.024,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 8",0.11,,,0.110421,,,True,,1.004,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.06,,,0.060382,,,True,,1.006,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.06,,,0.060397,,,True,,1.007,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.05,,,0.053651,,,True,,1.073,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.06,,,0.058128,,,True,,0.969,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.07,,,0.067024,,,True,,0.957,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.05,,,0.054009,,,True,,1.08,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 7",0.06,,,0.059016,,,True,,0.984,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 8",0.06,,,0.057297,,,True,,0.955,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1866,,,1866.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1995,,,1995.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1926,,,1926.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",2006,,,2006.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",1948,,,1948.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",2011,,,2011.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 7",1874,,,1874.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, column 8",1889,,,1889.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",0.20,,,0.195142,,,True,,0.976,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",-0.03,,,-0.027838,,,True,,0.928,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",0.11,,,0.108158,,,True,,0.983,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",0.18,,,0.182825,,,True,,1.016,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 5",0.18,,,0.175481,,,True,,0.975,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 6",0.17,,,0.174337,,,True,,1.026,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 7",0.11,,,0.112782,,,True,,1.025,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 8",0.13,,,0.134903,,,True,,1.038,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.08,,,0.076491,,,True,,0.956,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.07,,,0.074837,,,True,,1.069,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.05,,,0.052209,,,True,,1.044,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",0.07,,,0.074252,,,True,,1.061,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 5",0.09,,,0.085116,,,True,,0.946,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 6",0.06,,,0.064776,,,True,,1.08,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 7",0.06,,,0.063271,,,True,,1.055,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 8",0.07,,,0.068071,,,True,,0.972,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",0.06,,,0.059108,,,True,,0.985,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",-0.01,,,-0.008227,,,True,,0.823,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",-0.01,,,-0.007107,,,True,,0.711,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",0.13,,,0.1328,,,True,,1.022,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 5",-0.00,,,-0.001775,,,True,,,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 6",0.18,,,0.183714,,,True,,1.021,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 7",0.16,,,0.160574,,,True,,1.004,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 8",0.09,,,0.089541,,,True,,0.995,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.07,,,0.071229,,,True,,1.018,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.07,,,0.070485,,,True,,1.007,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",0.08,,,0.081675,,,True,,1.021,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",0.07,,,0.068542,,,True,,0.979,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 5",0.08,,,0.083124,,,True,,1.039,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 6",0.07,,,0.066078,,,True,,0.944,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 7",0.08,,,0.083913,,,True,,1.049,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 8",0.07,,,0.074557,,,True,,1.065,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",1866,,,1866.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1995,,,1995.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",1926,,,1926.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",2006,,,2006.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 5",1948,,,1948.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 6",2011,,,2011.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 7",1874,,,1874.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 8",1889,,,1889.0,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 1",1.56,,,1.560513,,,True,,1.0,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 2",0.26,,,0.255017,,,True,,0.981,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 3",1.43,,,1.431773,,,True,,1.001,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 4",0.50,,,0.501933,,,True,,1.004,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 5",0.94,,,0.944307,,,True,,1.005,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 6",0.38,,,0.384864,,,True,,1.013,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 7",0.77,,,0.771717,,,True,,1.002,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 8",0.68,,,0.679645,,,True,,0.999,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",0.13,,,0.126024,,,True,,0.969,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.81,,,0.813002,,,True,,1.004,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 3",0.16,,,0.15945,,,True,,0.997,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 4",0.55,,,0.553547,,,True,,1.006,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 5",0.09,,,0.093315,,,True,,1.037,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 6",0.90,,,0.900532,,,True,,1.001,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 7",0.58,,,0.58166,,,True,,1.003,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 8",0.59,,,0.592173,,,True,,1.004,Exact,Table B.3,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",-0.29,,,-0.285103,,,True,,0.983,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-1.45,,,-1.448789,,,True,,0.999,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",-0.02,,,-0.020013,,,True,,1.001,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",-0.03,,,-0.026552,,,True,,0.885,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.11,,,0.111223,,,True,,1.011,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.04,,,0.040492,,,True,,1.012,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.09,,,0.085185,,,True,,0.947,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.10,,,0.101837,,,True,,1.018,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.02,,,0.016718,,,True,,0.836,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.02,,,0.016406,,,True,,0.82,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.06,,,0.055154,,,True,,0.919,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.05,,,0.054436,,,True,,1.089,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1952,,,1952.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1952,,,1952.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",2448,,,2448.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1931,,,1931.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2001,,,2001.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",2001,,,2001.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 1",1.01,,,1.012634,,,True,,1.003,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 2",2.19,,,2.187561,,,True,,0.999,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 3",0.06,,,0.064897,,,True,,1.082,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 4",0.94,,,0.936946,,,True,,0.997,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 5",0.00,,,0.001539,,,True,,,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 6",0.00,,,0.001056,,,True,,,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",-0.28,,,-0.276297,,,True,,0.987,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",-1.39,,,-1.394496,,,True,,1.003,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",-0.03,,,-0.027249,,,True,,0.908,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",-0.02,,,-0.019361,,,True,,0.968,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 5",0.13,,,0.133942,,,True,,1.03,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 6",0.08,,,0.076539,,,True,,0.957,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.10,,,0.095357,,,True,,0.954,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.11,,,0.113171,,,True,,1.029,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.02,,,0.018477,,,True,,0.924,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",0.02,,,0.02369,,,True,,1.184,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 5",0.07,,,0.067522,,,True,,0.965,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 6",0.06,,,0.061844,,,True,,1.031,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",-0.29,,,-0.287235,,,True,,0.99,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",-1.53,,,-1.533742,,,True,,1.002,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",-0.01,,,-0.008682,,,True,,0.868,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",-0.04,,,-0.035289,,,True,,0.882,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 5",0.07,,,0.068033,,,True,,0.972,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 6",-0.01,,,-0.008091,,,True,,0.809,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.10,,,0.100986,,,True,,1.01,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.11,,,0.106484,,,True,,0.968,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",0.02,,,0.017271,,,True,,0.864,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",0.02,,,0.022648,,,True,,1.132,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 5",0.06,,,0.061542,,,True,,1.026,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 6",0.07,,,0.073565,,,True,,1.051,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",1952,,,1952.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1952,,,1952.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",2448,,,2448.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",1931,,,1931.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 5",2001,,,2001.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 6",2001,,,2001.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 1",1.01,,,1.012634,,,True,,1.003,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 2",2.19,,,2.187561,,,True,,0.999,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 3",0.06,,,0.064897,,,True,,1.082,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 4",0.94,,,0.936946,,,True,,0.997,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 5",0.00,,,0.001539,,,True,,,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 6",0.00,,,0.001056,,,True,,,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",0.91,,,0.911594,,,True,,1.002,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.11,,,0.114782,,,True,,1.043,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 5",0.35,,,0.353663,,,True,,1.01,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 6",0.29,,,0.291004,,,True,,1.003,Exact,Table 4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",-0.28,,,-0.277217,,,True,,0.99,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-1.45,,,-1.44584,,,True,,0.997,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",-0.02,,,-0.019691,,,True,,0.985,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",-0.03,,,-0.025469,,,True,,0.849,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.11,,,0.108123,,,True,,0.983,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.03,,,0.026841,,,True,,0.895,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.08,,,0.081316,,,True,,1.016,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.10,,,0.100109,,,True,,1.001,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.01,,,0.014881,,,True,,1.488,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.02,,,0.016355,,,True,,0.818,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.06,,,0.056559,,,True,,0.943,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.05,,,0.05385,,,True,,1.077,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1952,,,1952.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1952,,,1952.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",2448,,,2448.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1931,,,1931.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2001,,,2001.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",2001,,,2001.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 1",1.01,,,1.012634,,,True,,1.003,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 2",2.19,,,2.187561,,,True,,0.999,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 3",0.06,,,0.064897,,,True,,1.082,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 4",0.94,,,0.936946,,,True,,0.997,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 5",0.00,,,0.001539,,,True,,,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 6",0.00,,,0.001056,,,True,,,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",-0.27,,,-0.272089,,,True,,1.008,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",-1.39,,,-1.394291,,,True,,1.003,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",-0.03,,,-0.026003,,,True,,0.867,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",-0.02,,,-0.019847,,,True,,0.992,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 5",0.13,,,0.12738,,,True,,0.98,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 6",0.06,,,0.063384,,,True,,1.056,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.09,,,0.090669,,,True,,1.007,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.11,,,0.111849,,,True,,1.017,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.02,,,0.017125,,,True,,0.856,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",0.02,,,0.024401,,,True,,1.22,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 5",0.07,,,0.069481,,,True,,0.993,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 6",0.06,,,0.061498,,,True,,1.025,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",-0.27,,,-0.274324,,,True,,1.016,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",-1.53,,,-1.527644,,,True,,0.998,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",-0.01,,,-0.0097,,,True,,0.97,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",-0.03,,,-0.031737,,,True,,1.058,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 5",0.07,,,0.070129,,,True,,1.002,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 6",-0.02,,,-0.021911,,,True,,1.096,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.10,,,0.095766,,,True,,0.958,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.10,,,0.10466,,,True,,1.047,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",0.02,,,0.015325,,,True,,0.766,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",0.02,,,0.021232,,,True,,1.062,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 5",0.06,,,0.0644,,,True,,1.073,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 6",0.07,,,0.073744,,,True,,1.053,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",1952,,,1952.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1952,,,1952.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",2448,,,2448.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",1931,,,1931.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 5",2001,,,2001.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 6",2001,,,2001.0,,,True,,1.0,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 1",1.01,,,1.012634,,,True,,1.003,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 2",2.19,,,2.187561,,,True,,0.999,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 3",0.06,,,0.064897,,,True,,1.082,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 4",0.94,,,0.936946,,,True,,0.997,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 5",0.00,,,0.001539,,,True,,,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 6",0.00,,,0.001056,,,True,,,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",0.98,,,0.980664,,,True,,1.001,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.13,,,0.129726,,,True,,0.998,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 5",0.45,,,0.445011,,,True,,0.989,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 6",0.30,,,0.29508,,,True,,0.984,Exact,Table B.4,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",-0.09,,,-0.088497,,,True,,0.983,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",0.05,,,0.051785,,,True,,1.036,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",-0.09,,,-0.092915,,,True,,1.032,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",0.02,,,0.024411,,,True,,1.221,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",-0.10,,,-0.10134,,,True,,1.013,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.11,,,0.105429,,,True,,0.958,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.02,,,0.023127,,,True,,1.156,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.03,,,0.031554,,,True,,1.052,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.03,,,0.028532,,,True,,0.951,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.04,,,0.041166,,,True,,1.029,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.03,,,0.033293,,,True,,1.11,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.05,,,0.047908,,,True,,0.958,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",2467,,,2467.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1985,,,1985.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",2467,,,2467.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1545,,,1545.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2467,,,2467.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",940,,,940.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 1",0.24,,,0.242447,,,True,,1.01,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 2",0.75,,,0.746109,,,True,,0.995,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 3",0.42,,,0.417833,,,True,,0.995,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 4",0.74,,,0.737975,,,True,,0.997,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 5",0.57,,,0.566691,,,True,,0.994,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 6",0.57,,,0.565844,,,True,,0.993,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",-0.09,,,-0.088709,,,True,,0.986,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",0.04,,,0.039658,,,True,,0.991,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",-0.11,,,-0.10529,,,True,,0.957,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",0.01,,,0.013256,,,True,,1.326,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 5",-0.12,,,-0.124776,,,True,,1.04,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 6",0.14,,,0.139807,,,True,,0.999,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.03,,,0.026423,,,True,,0.881,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.03,,,0.034406,,,True,,1.147,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.03,,,0.034154,,,True,,1.138,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",0.05,,,0.050048,,,True,,1.001,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 5",0.04,,,0.036685,,,True,,0.917,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 6",0.06,,,0.063158,,,True,,1.053,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",-0.09,,,-0.088809,,,True,,0.987,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",0.05,,,0.049058,,,True,,0.981,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",-0.08,,,-0.082234,,,True,,1.028,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",0.04,,,0.044727,,,True,,1.118,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 5",-0.07,,,-0.068114,,,True,,0.973,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 6",0.06,,,0.05694,,,True,,0.949,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.03,,,0.027442,,,True,,0.915,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.04,,,0.041333,,,True,,1.033,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",0.04,,,0.035935,,,True,,0.898,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",0.05,,,0.04958,,,True,,0.992,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 5",0.04,,,0.041659,,,True,,1.041,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 6",0.05,,,0.054055,,,True,,1.081,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",2467,,,2467.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1985,,,1985.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",2467,,,2467.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",1545,,,1545.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 5",2467,,,2467.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 6",940,,,940.0,,,True,,1.0,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 1",0.24,,,0.242447,,,True,,1.01,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 2",0.75,,,0.746109,,,True,,0.995,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 3",0.42,,,0.417833,,,True,,0.995,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 4",0.74,,,0.737975,,,True,,0.997,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 5",0.57,,,0.566691,,,True,,0.994,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 6",0.57,,,0.565844,,,True,,0.993,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",1.00,,,0.997165,,,True,,0.997,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.82,,,0.820971,,,True,,1.001,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 3",0.58,,,0.577864,,,True,,0.996,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 4",0.58,,,0.57619,,,True,,0.993,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 5",0.17,,,0.166747,,,True,,0.981,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 6",0.24,,,0.239715,,,True,,0.999,Exact,Table 5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",-3.77,,,-3.766039,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-3.40,,,-3.404012,,,True,,1.001,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",-2.18,,,-2.184133,,,True,,1.002,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",-4.80,,,-4.797304,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.92,,,0.923929,,,True,,1.004,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.79,,,0.789953,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.76,,,0.760317,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",1.35,,,1.352534,,,True,,1.002,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1644,,,1644.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1641,,,1641.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",983,,,983.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",561,,,561.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 1",8.37,,,8.365541,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 2",8.44,,,8.435239,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 3",7.46,,,7.456175,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 4",8.64,,,8.642173,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",-3.44,,,-3.437345,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",-3.11,,,-3.108794,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 3",-2.79,,,-2.789628,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",-4.70,,,-4.703482,,,True,,1.001,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",1.11,,,1.109569,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.98,,,0.978332,,,True,,0.998,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 3",0.71,,,0.713444,,,True,,1.005,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",1.36,,,1.3621,,,True,,1.002,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",-4.16,,,-4.156799,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",-3.74,,,-3.738516,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 3",-1.11,,,-1.112221,,,True,,1.002,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",-4.88,,,-4.877986,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.87,,,0.867356,,,True,,0.997,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.78,,,0.775504,,,True,,0.994,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 3",1.37,,,1.370296,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",1.42,,,1.418447,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 1",1644,,,1644.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 2",1641,,,1641.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 3",983,,,983.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"girls, by arm, column 4",561,,,561.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 1",8.37,,,8.365541,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 2",8.44,,,8.435239,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 3",7.46,,,7.456175,,,True,,0.999,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"control mean, by arm, column 4",8.64,,,8.642173,,,True,,1.0,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 1",0.39,,,0.387206,,,True,,0.993,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.46,,,0.461776,,,True,,1.004,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 3",0.22,,,0.215515,,,True,,0.98,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 4",0.77,,,0.765854,,,True,,0.995,Exact,Table 6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",0.88,,,0.87511,,,True,,0.994,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-0.22,,,-0.2174,,,True,,0.988,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",-28.26,,,-28.256175,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",-1.27,,,-1.274884,,,True,,1.004,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.12,,,0.120568,,,True,,1.005,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.03,,,0.032925,,,True,,1.098,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.03,,,0.026372,,,True,,0.879,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.11,,,0.107373,,,True,,0.976,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",4.25,,,4.245338,,,True,,0.999,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.14,,,0.137642,,,True,,0.983,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.07,,,0.074539,,,True,,1.065,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.08,,,0.07611,,,True,,0.951,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 1",0.02,,,0.018964,,,True,,0.948,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 2",-0.27,,,-0.272113,,,True,,1.008,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 3",-9.45,,,-9.44521,,,True,,0.999,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 4",-0.27,,,-0.274082,,,True,,1.015,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 5",0.03,,,0.033811,,,True,,1.127,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 6",0.09,,,0.093377,,,True,,1.038,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 1",0.03,,,0.028729,,,True,,0.958,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 2",0.14,,,0.144838,,,True,,1.035,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 3",5.58,,,5.57529,,,True,,0.999,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 4",0.16,,,0.159577,,,True,,0.997,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 5",0.08,,,0.08209,,,True,,1.026,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 6",0.08,,,0.079285,,,True,,0.991,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 1",0.00,,,0.003181,,,True,,,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 2",0.12,,,0.116826,,,True,,0.974,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 3",-15.75,,,-15.751241,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 4",-0.35,,,-0.353866,,,True,,1.011,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 5",-0.09,,,-0.091709,,,True,,1.019,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 6",-0.11,,,-0.114469,,,True,,1.041,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 1",0.03,,,0.030631,,,True,,1.021,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 2",0.19,,,0.186694,,,True,,0.983,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 3",6.14,,,6.136457,,,True,,0.999,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 4",0.18,,,0.177786,,,True,,0.988,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 5",0.11,,,0.107581,,,True,,0.978,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 6",0.10,,,0.1047,,,True,,1.047,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 1",-0.00,,,-0.004444,,,True,,,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 2",0.14,,,0.144338,,,True,,1.031,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 3",11.95,,,11.954166,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 4",0.14,,,0.138347,,,True,,0.988,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 5",-0.07,,,-0.072518,,,True,,1.036,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 6",-0.13,,,-0.126826,,,True,,0.976,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 1",0.01,,,0.013154,,,True,,1.315,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 2",0.11,,,0.109334,,,True,,0.994,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 3",5.32,,,5.316642,,,True,,0.999,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 4",0.15,,,0.146404,,,True,,0.976,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 5",0.05,,,0.051013,,,True,,1.02,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 6",0.06,,,0.059673,,,True,,0.995,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 1",-0.00,,,-0.004946,,,True,,,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 2",-0.04,,,-0.03512,,,True,,0.878,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 3",5.31,,,5.310775,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 4",0.08,,,0.084489,,,True,,1.056,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 5",0.02,,,0.016632,,,True,,0.832,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 6",-0.03,,,-0.026533,,,True,,0.884,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 1",0.02,,,0.016964,,,True,,0.848,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 2",0.13,,,0.129618,,,True,,0.997,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 3",7.68,,,7.682483,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 4",0.15,,,0.14952,,,True,,0.997,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 5",0.07,,,0.069158,,,True,,0.988,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 6",0.08,,,0.080828,,,True,,1.01,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",2001,,,2001.0,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1952,,,1952.0,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1879,,,1879.0,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1952,,,1952.0,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2001,,,2001.0,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",2001,,,2001.0,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 1",0.02,,,0.023585,,,True,,1.179,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 2",0.96,,,0.963768,,,True,,1.004,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 3",94.00,,,94.0,,,True,,1.0,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 4",2.12,,,2.115942,,,True,,0.998,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 5",0.06,,,0.059858,,,True,,0.998,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 6",0.07,,,0.069897,,,True,,0.999,Exact,Table 7,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",-0.02,,,-0.019467,,,True,,0.973,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",0.08,,,0.082358,,,True,,1.029,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",0.21,,,0.212049,,,True,,1.01,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",0.11,,,0.109954,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.30,,,0.296358,,,True,,0.988,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.09,,,0.088381,,,True,,0.982,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 7",0.15,,,0.151145,,,True,,1.008,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.09,,,0.086159,,,True,,0.957,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.08,,,0.079886,,,True,,0.999,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.09,,,0.08555,,,True,,0.951,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.09,,,0.088075,,,True,,0.979,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.07,,,0.074416,,,True,,1.063,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.06,,,0.063535,,,True,,1.059,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 7",0.09,,,0.086201,,,True,,0.958,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 1",0.04,,,0.041272,,,True,,1.032,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 2",-0.02,,,-0.018328,,,True,,0.916,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 3",0.05,,,0.052646,,,True,,1.053,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 4",-0.07,,,-0.068722,,,True,,0.982,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 5",-0.07,,,-0.066144,,,True,,0.945,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 6",0.16,,,0.159309,,,True,,0.996,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 7",0.04,,,0.035723,,,True,,0.893,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 1",0.12,,,0.119738,,,True,,0.998,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 2",0.10,,,0.101291,,,True,,1.013,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 3",0.11,,,0.108148,,,True,,0.983,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 4",0.11,,,0.107656,,,True,,0.979,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 5",0.10,,,0.097755,,,True,,0.978,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 6",0.10,,,0.095183,,,True,,0.952,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 7",0.12,,,0.11642,,,True,,0.97,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 1",0.03,,,0.032191,,,True,,1.073,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 2",-0.01,,,-0.008945,,,True,,0.894,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 3",-0.21,,,-0.208528,,,True,,0.993,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 4",0.07,,,0.073374,,,True,,1.048,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 5",-0.28,,,-0.278875,,,True,,0.996,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 6",0.05,,,0.052384,,,True,,1.048,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 7",-0.15,,,-0.151952,,,True,,1.013,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 1",0.12,,,0.124802,,,True,,1.04,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 2",0.12,,,0.120211,,,True,,1.002,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 3",0.12,,,0.122451,,,True,,1.02,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 4",0.12,,,0.122322,,,True,,1.019,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 5",0.12,,,0.11746,,,True,,0.979,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 6",0.11,,,0.107223,,,True,,0.975,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 7",0.12,,,0.115763,,,True,,0.965,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 1",-0.06,,,-0.058421,,,True,,0.974,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 2",0.09,,,0.089523,,,True,,0.995,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 3",-0.03,,,-0.028145,,,True,,0.938,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 4",-0.09,,,-0.090872,,,True,,1.01,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 5",0.06,,,0.057304,,,True,,0.955,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 6",-0.06,,,-0.064557,,,True,,1.076,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 7",-0.05,,,-0.054882,,,True,,1.098,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 1",0.08,,,0.080784,,,True,,1.01,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 2",0.07,,,0.07244,,,True,,1.035,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 3",0.08,,,0.076318,,,True,,0.954,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 4",0.08,,,0.075538,,,True,,0.944,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 5",0.07,,,0.072327,,,True,,1.033,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 6",0.07,,,0.069446,,,True,,0.992,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 7",0.09,,,0.08548,,,True,,0.95,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 1",-0.01,,,-0.006854,,,True,,0.685,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 2",0.18,,,0.180805,,,True,,1.004,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 3",0.15,,,0.14914,,,True,,0.994,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 4",-0.01,,,-0.013577,,,True,,1.358,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 5",0.21,,,0.205701,,,True,,0.98,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 6",0.03,,,0.026998,,,True,,0.9,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 7",0.15,,,0.145838,,,True,,0.972,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 1",0.09,,,0.090263,,,True,,1.003,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 2",0.08,,,0.081237,,,True,,1.015,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 3",0.09,,,0.085816,,,True,,0.954,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 4",0.08,,,0.083119,,,True,,1.039,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 5",0.08,,,0.079681,,,True,,0.996,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 6",0.07,,,0.072159,,,True,,1.031,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 7",0.08,,,0.079002,,,True,,0.988,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1939,,,1939.0,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1926,,,1926.0,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",2006,,,2006.0,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1948,,,1948.0,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2011,,,2011.0,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",1874,,,1874.0,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"girls, column 7",1889,,,1889.0,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 1",0.36,,,0.356303,,,True,,0.99,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 2",1.35,,,1.349363,,,True,,1.0,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 3",0.46,,,0.458831,,,True,,0.997,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 4",1.01,,,1.008613,,,True,,0.999,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 5",0.34,,,0.338201,,,True,,0.995,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 6",0.80,,,0.796602,,,True,,0.996,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 7",0.66,,,0.663056,,,True,,1.005,Exact,Table 8,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",0.87,,,0.874919,,,True,,1.006,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-0.21,,,-0.213127,,,True,,1.015,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",-28.19,,,-28.194925,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",-1.27,,,-1.268285,,,True,,0.999,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.12,,,0.121241,,,True,,1.01,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.01,,,0.014702,,,True,,1.47,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.03,,,0.026721,,,True,,0.891,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.11,,,0.105424,,,True,,0.958,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",4.21,,,4.21404,,,True,,1.001,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.14,,,0.135453,,,True,,0.968,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.08,,,0.076492,,,True,,0.956,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.08,,,0.077433,,,True,,0.968,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 1",0.02,,,0.018264,,,True,,0.913,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 2",-0.27,,,-0.269508,,,True,,0.998,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 3",-9.12,,,-9.116441,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 4",-0.29,,,-0.286193,,,True,,0.987,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 5",0.01,,,0.014143,,,True,,1.414,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 6",0.09,,,0.091762,,,True,,1.02,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 1",0.03,,,0.028418,,,True,,0.947,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 2",0.14,,,0.140774,,,True,,1.006,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 3",5.37,,,5.373826,,,True,,1.001,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 4",0.16,,,0.162698,,,True,,1.017,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 5",0.08,,,0.080228,,,True,,1.003,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 6",0.08,,,0.081458,,,True,,1.018,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 1",0.00,,,0.003428,,,True,,,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 2",0.13,,,0.128487,,,True,,0.988,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 3",-15.37,,,-15.373104,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 4",-0.35,,,-0.350093,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 5",-0.08,,,-0.079026,,,True,,0.988,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 6",-0.09,,,-0.091151,,,True,,1.013,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 1",0.03,,,0.030573,,,True,,1.019,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 2",0.19,,,0.186844,,,True,,0.983,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 3",6.08,,,6.076189,,,True,,0.999,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 4",0.18,,,0.17825,,,True,,0.99,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 5",0.10,,,0.10447,,,True,,1.045,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 6",0.10,,,0.10043,,,True,,1.004,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 1",-0.00,,,-0.003251,,,True,,,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 2",0.14,,,0.143432,,,True,,1.025,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 3",12.15,,,12.153906,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 4",0.14,,,0.141287,,,True,,1.009,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 5",-0.07,,,-0.070503,,,True,,1.007,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 6",-0.13,,,-0.126492,,,True,,0.973,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 1",0.01,,,0.013316,,,True,,1.332,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 2",0.11,,,0.105875,,,True,,0.963,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 3",5.27,,,5.268551,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 4",0.15,,,0.148999,,,True,,0.993,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 5",0.05,,,0.050889,,,True,,1.018,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 6",0.06,,,0.06094,,,True,,1.016,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 1",-0.00,,,-0.002501,,,True,,,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 2",-0.04,,,-0.041236,,,True,,1.031,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 3",6.16,,,6.161923,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 4",0.07,,,0.074119,,,True,,1.059,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 5",-0.00,,,-0.002485,,,True,,,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 6",-0.05,,,-0.045099,,,True,,0.902,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 1",0.02,,,0.016885,,,True,,0.844,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 2",0.13,,,0.133518,,,True,,1.027,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 3",7.57,,,7.566843,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 4",0.15,,,0.150988,,,True,,1.007,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 5",0.07,,,0.067916,,,True,,0.97,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 6",0.08,,,0.076876,,,True,,0.961,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",2001,,,2001.0,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1952,,,1952.0,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1879,,,1879.0,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1952,,,1952.0,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2001,,,2001.0,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",2001,,,2001.0,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 1",0.02,,,0.023585,,,True,,1.179,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 2",0.96,,,0.963768,,,True,,1.004,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 3",94.00,,,94.0,,,True,,1.0,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 4",2.12,,,2.115942,,,True,,0.998,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 5",0.06,,,0.059858,,,True,,0.998,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 6",0.07,,,0.069897,,,True,,0.999,Exact,Table B.5,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",-0.01,,,-0.013939,,,True,,1.394,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",0.08,,,0.081755,,,True,,1.022,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",0.19,,,0.19252,,,True,,1.013,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",0.11,,,0.108238,,,True,,0.984,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.27,,,0.269474,,,True,,0.998,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",0.08,,,0.075744,,,True,,0.947,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 7",0.14,,,0.140506,,,True,,1.004,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.09,,,0.085722,,,True,,0.952,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.08,,,0.080899,,,True,,1.011,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.09,,,0.085067,,,True,,0.945,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.09,,,0.086912,,,True,,0.966,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.08,,,0.075184,,,True,,0.94,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.06,,,0.064147,,,True,,1.069,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 7",0.09,,,0.088606,,,True,,0.985,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 1",0.04,,,0.040305,,,True,,1.008,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 2",-0.04,,,-0.040911,,,True,,1.023,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 3",0.05,,,0.053726,,,True,,1.075,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 4",-0.08,,,-0.075224,,,True,,0.94,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 5",-0.06,,,-0.062579,,,True,,1.043,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 6",0.15,,,0.154088,,,True,,1.027,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, column 7",0.03,,,0.026027,,,True,,0.868,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 1",0.12,,,0.121422,,,True,,1.012,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 2",0.10,,,0.10432,,,True,,1.043,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 3",0.11,,,0.107872,,,True,,0.981,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 4",0.11,,,0.1067,,,True,,0.97,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 5",0.10,,,0.099092,,,True,,0.991,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 6",0.09,,,0.094508,,,True,,1.05,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x middle third, error, column 7",0.12,,,0.118477,,,True,,0.987,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 1",0.02,,,0.019791,,,True,,0.99,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 2",-0.02,,,-0.017089,,,True,,0.854,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 3",-0.20,,,-0.200059,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 4",0.08,,,0.084181,,,True,,1.052,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 5",-0.27,,,-0.266424,,,True,,0.987,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 6",0.03,,,0.031608,,,True,,1.054,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, column 7",-0.16,,,-0.156573,,,True,,0.979,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 1",0.12,,,0.123263,,,True,,1.027,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 2",0.12,,,0.121485,,,True,,1.012,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 3",0.12,,,0.119661,,,True,,0.997,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 4",0.12,,,0.121152,,,True,,1.01,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 5",0.12,,,0.120203,,,True,,1.002,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 6",0.11,,,0.109263,,,True,,0.993,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"x top third, error, column 7",0.12,,,0.118552,,,True,,0.988,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 1",-0.06,,,-0.064124,,,True,,1.069,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 2",0.10,,,0.103006,,,True,,1.03,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 3",-0.02,,,-0.019443,,,True,,0.972,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 4",-0.09,,,-0.088091,,,True,,0.979,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 5",0.07,,,0.070095,,,True,,1.001,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 6",-0.06,,,-0.061149,,,True,,1.019,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, column 7",-0.04,,,-0.044756,,,True,,1.119,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 1",0.08,,,0.082183,,,True,,1.027,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 2",0.08,,,0.076076,,,True,,0.951,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 3",0.08,,,0.076731,,,True,,0.959,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 4",0.08,,,0.077044,,,True,,0.963,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 5",0.07,,,0.070917,,,True,,1.013,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 6",0.07,,,0.068574,,,True,,0.98,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Middle third, error, column 7",0.09,,,0.087431,,,True,,0.971,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 1",-0.01,,,-0.014,,,True,,1.4,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 2",0.18,,,0.176139,,,True,,0.979,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 3",0.15,,,0.147495,,,True,,0.983,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 4",-0.03,,,-0.030146,,,True,,1.005,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 5",0.21,,,0.211834,,,True,,1.009,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 6",0.02,,,0.017421,,,True,,0.871,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, column 7",0.14,,,0.139406,,,True,,0.996,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 1",0.09,,,0.091683,,,True,,1.019,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 2",0.08,,,0.083713,,,True,,1.046,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 3",0.08,,,0.082152,,,True,,1.027,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 4",0.08,,,0.081343,,,True,,1.017,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 5",0.08,,,0.080705,,,True,,1.009,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 6",0.07,,,0.074838,,,True,,1.069,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Top third, error, column 7",0.08,,,0.08029,,,True,,1.004,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1939,,,1939.0,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1926,,,1926.0,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",2006,,,2006.0,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1948,,,1948.0,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",2011,,,2011.0,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",1874,,,1874.0,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 7",1889,,,1889.0,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 1",0.36,,,0.356303,,,True,,0.99,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 2",1.35,,,1.349363,,,True,,1.0,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 3",0.46,,,0.458831,,,True,,0.997,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 4",1.01,,,1.008613,,,True,,0.999,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 5",0.34,,,0.338201,,,True,,0.995,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 6",0.80,,,0.796602,,,True,,0.996,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, bottom third, column 7",0.66,,,0.663056,,,True,,1.005,Exact,Table B.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",0.88,,,0.882157,,,True,,1.002,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",-34.82,,,-34.815317,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",0.11,,,0.109673,,,True,,0.997,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 7",-0.08,,,-0.078777,,,True,,0.985,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 9",-0.06,,,-0.063727,,,True,,1.062,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.02,,,0.018114,,,True,,0.906,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",2.94,,,2.941215,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.05,,,0.054285,,,True,,1.086,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 7",0.03,,,0.026867,,,True,,0.896,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 9",0.02,,,0.018396,,,True,,0.92,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 2",0.89,,,0.887201,,,True,,0.997,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 4",-36.43,,,-36.434753,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 6",0.12,,,0.123886,,,True,,1.032,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 8",-0.08,,,-0.078491,,,True,,0.981,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 10",-0.06,,,-0.062689,,,True,,1.045,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 2",0.03,,,0.027661,,,True,,0.922,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 4",3.33,,,3.325849,,,True,,0.999,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 6",0.06,,,0.063906,,,True,,1.065,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 8",0.03,,,0.029081,,,True,,0.969,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 10",0.02,,,0.021551,,,True,,1.078,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 2",0.88,,,0.884175,,,True,,1.005,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 4",-33.17,,,-33.172484,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 6",0.10,,,0.09727,,,True,,0.973,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 8",-0.08,,,-0.083192,,,True,,1.04,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 10",-0.06,,,-0.056266,,,True,,0.938,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 2",0.02,,,0.016129,,,True,,0.806,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 4",4.04,,,4.037152,,,True,,0.999,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 6",0.07,,,0.065354,,,True,,0.934,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 8",0.04,,,0.035283,,,True,,0.882,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 10",0.02,,,0.023696,,,True,,1.185,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",2001,,,2001.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",2001,,,2001.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1879,,,1879.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1879,,,1879.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",1941,,,1941.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",1941,,,1941.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 7",1954,,,1954.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 8",1954,,,1954.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 9",1953,,,1953.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"girls, column 10",1953,,,1953.0,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 1",0.02,,,0.021678,,,True,,1.084,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 2",0.02,,,0.021678,,,True,,1.084,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 3",103.77,,,103.774323,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 4",103.77,,,103.774323,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 5",0.31,,,0.312321,,,True,,1.007,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 6",0.31,,,0.312321,,,True,,1.007,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 7",0.37,,,0.369291,,,True,,0.998,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 8",0.37,,,0.369291,,,True,,0.998,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 9",0.18,,,0.179961,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 10",0.18,,,0.179961,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 2",0.92,,,0.919756,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 4",0.46,,,0.455027,,,True,,0.989,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 6",0.71,,,0.709945,,,True,,1.0,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 8",0.89,,,0.893578,,,True,,1.004,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"paid = free, p, column 10",0.80,,,0.800716,,,True,,1.001,Exact,Table B.1,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 1",-0.28,,,-0.277217,,,True,,0.99,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 2",-0.43,,,-0.425907,,,True,,0.99,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 3",-0.28,,,-0.277217,,,True,,0.99,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 4",-1.45,,,-1.44584,,,True,,0.997,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 5",-1.55,,,-1.548908,,,True,,0.999,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 6",-1.45,,,-1.44584,,,True,,0.997,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 7",-34.82,,,-34.815317,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 8",-41.98,,,-41.978463,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 9",-32.79,,,-32.785105,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 10",0.11,,,0.108123,,,True,,0.983,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 11",0.08,,,0.078023,,,True,,0.975,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 12",0.15,,,0.154714,,,True,,1.031,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 13",0.03,,,0.026841,,,True,,0.895,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 14",-0.03,,,-0.034636,,,True,,1.155,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, column 15",0.06,,,0.055767,,,True,,0.929,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 1",0.08,,,0.081316,,,True,,1.016,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 2",0.08,,,0.075623,,,True,,0.945,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 3",0.08,,,0.081316,,,True,,1.016,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 4",0.10,,,0.100109,,,True,,1.001,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 5",0.10,,,0.095806,,,True,,0.958,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 6",0.10,,,0.100109,,,True,,1.001,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 7",2.94,,,2.941215,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 8",2.36,,,2.35972,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 9",2.92,,,2.922427,,,True,,1.001,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 10",0.06,,,0.056559,,,True,,0.943,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 11",0.06,,,0.05698,,,True,,0.95,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 12",0.05,,,0.053917,,,True,,1.078,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 13",0.05,,,0.05385,,,True,,1.077,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 14",0.05,,,0.049618,,,True,,0.992,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"Bicycle, error, column 15",0.05,,,0.052786,,,True,,1.056,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 1",1952,,,1952.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 2",1923,,,1923.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 3",1952,,,1952.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 4",1952,,,1952.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 5",1927,,,1927.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 6",1952,,,1952.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 7",1879,,,1879.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 8",1845,,,1845.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 9",1841,,,1841.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 10",2001,,,2001.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 11",1982,,,1982.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 12",1973,,,1973.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 13",2001,,,2001.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 14",1963,,,1963.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"girls, column 15",1986,,,1986.0,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 1",0.04,,,0.040938,,,True,,1.023,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 2",0.06,,,0.056996,,,True,,0.95,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 3",0.04,,,0.040938,,,True,,1.023,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 4",0.20,,,0.200195,,,True,,1.001,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 5",0.24,,,0.236194,,,True,,0.984,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 6",0.20,,,0.200195,,,True,,1.001,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 7",0.13,,,0.12889,,,True,,0.991,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 8",0.22,,,0.223695,,,True,,1.017,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 9",0.12,,,0.116415,,,True,,0.97,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 10",0.34,,,0.340731,,,True,,1.002,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 11",0.33,,,0.32565,,,True,,0.987,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 12",0.34,,,0.342066,,,True,,1.006,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 13",0.35,,,0.350087,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 14",0.30,,,0.30319,,,True,,1.011,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"R squared, column 15",0.35,,,0.350751,,,True,,1.002,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 1",1.01,,,1.012634,,,True,,1.003,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 2",1.01,,,1.012634,,,True,,1.003,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 3",1.01,,,1.012634,,,True,,1.003,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 4",2.19,,,2.187561,,,True,,0.999,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 5",2.19,,,2.185798,,,True,,0.998,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 6",2.19,,,2.187561,,,True,,0.999,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 7",103.77,,,103.774323,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 8",103.70,,,103.697792,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 9",103.77,,,103.774323,,,True,,1.0,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 10",0.00,,,0.001539,,,True,,,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 11",0.00,,,0.001539,,,True,,,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 12",0.00,,,0.001539,,,True,,,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 13",0.00,,,0.001056,,,True,,,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 14",0.00,,,0.001056,,,True,,,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"control mean, column 15",0.00,,,0.001056,,,True,,,Exact,Table A.6,judged at the printed digits; read from the authors' result files
+P1,"No payment, column 1",-0.0514,,,-0.051433,,,True,,1.001,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"No payment, error, column 1",0.0220,,,0.022042,,,True,,1.002,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Payment, column 1",-0.0115,,,-0.011466,,,True,,0.997,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Payment, error, column 1",0.0261,,,0.026113,,,True,,1.0,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Constant, column 1",0.100,,,0.100339,,,True,,1.003,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Constant, error, column 1",0.0135,,,0.013483,,,True,,0.999,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Observations, column 1",2467,,,2467.0,,,True,,1.0,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Control mean, column 1",0.100,,,0.100339,,,True,,1.003,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"No Payment Arm mean, column 1",0.049,,,0.048906,,,True,,0.998,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Payment Arm mean, column 1",0.089,,,0.088873,,,True,,0.999,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Payment Arm = Control (p-value), column 1",0.662,,,0.661562,,,True,,0.999,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"No Payment Arm = Control (p-value), column 1",0.022,,,0.021694,,,True,,0.986,Exact,Table A.5,judged at the printed digits; read from the authors' result files
+P1,"Payment Arm = No Payment Arm (p-value), column 1",0.161,,,0.161336,,,True,,1.002,Exact,Table A.5,judged at the printed digits; read from the authors' result files

@@ -1,0 +1,60 @@
+plan,what,coef,se,p,lo,hi,n,note
+H,headline: bicycle school,-0.2851,0.08518,0.00116,-0.45417,-0.11603,1952,
+P2,girls and schools: no bicycle,,,,,,1354,"55 schools; 0.7578 have an answer on missed days, weighted 0.8428; 88 had left school"
+P2,girls and schools: free,,,,,,499,"20 schools; 0.8196 have an answer on missed days, weighted 0.9020; 25 had left school"
+P2,girls and schools: paid,,,,,,614,"25 schools; 0.8420 have an answer on missed days, weighted 0.8696; 24 had left school"
+P2,whole numbers: days missed before,,,,,,2469,over 99% of all girls
+P2,whole numbers: teasing before,,,,,,2469,over 99% of all girls
+P2,whole numbers: length of the way before,,,,,,2469,0.93 of all girls
+P2,whole numbers: days missed after,,,,,,1956,over 99% of all girls
+P2,rows that repeat another row in every answer from before,,,,,,0,"302 columns, rows with at least 50 answers"
+P2,ids that repeat,,,,,,0,
+P2,girls whose two group marks disagree,,,,,,5,
+P2,"before the bicycles, difference: days missed before",0.04352,0.08915,0.62655,-0.13342,0.22045,2467,no weights
+P2,"before the bicycles, difference: teased before (0 or 1)",-0.02379,0.02824,0.40155,-0.07983,0.03225,2464,no weights
+P2,"before the bicycles, difference: minutes to school before",-5.26793,3.86599,0.17615,-12.94085,2.40498,2467,no weights
+P2,"before the bicycles, difference: age",0.01625,0.07583,0.83073,-0.13426,0.16676,2467,no weights
+P2,"before the bicycles, difference: grade",0.0683,0.03203,0.03553,0.00472,0.13187,2467,no weights
+P2,"before the bicycles, difference: wealth index",0.17598,0.12568,0.16463,-0.07346,0.42542,2467,no weights
+P3,errors without districts,-0.2851,0.08517,0.00115,-0.45409,-0.11612,1952,
+P3,"jackknife, one school left out",-0.2851,0.0855,0.00121,-0.4548,-0.1154,1952,
+P4,"9,999 reorderings of the schools inside districts",-0.28109,,0.0016,,,1952,group taken from the school
+P5,no weights,-0.32809,0.08484,0.0002,-0.49647,-0.15971,1952,
+P6,without days missed before,-0.27961,0.08882,0.00218,-0.45589,-0.10333,1952,
+P6,only girls whose answer from before was not filled in,-0.28042,0.08574,0.00149,-0.4506,-0.11024,1943,
+P6,district marks,-0.28893,0.08096,0.00056,-0.4496,-0.12826,1952,
+P6,the authors' eleven controls,-0.27722,0.08132,0.00095,-0.43861,-0.11583,1952,
+P7,missed any day,-0.09387,0.03104,0.00319,-0.15547,-0.03228,1952,
+P7,missed two days or more,-0.09382,0.02513,0.00032,-0.14369,-0.04395,1952,
+P7,"count model (Poisson), log ratio",-0.33569,0.0979,0.00089,-0.53001,-0.14138,1952,ratio 0.7148 (0.5886 to 0.8682)
+P7,"days missed, weighted average: no bicycle",0.99386,,,,,1025,any day 0.4554
+P7,"days missed, weighted average: bicycle",0.71425,,,,,926,any day 0.3635
+P8,questions on absence first,-0.19532,0.09725,0.04738,-0.38833,-0.00231,1000,
+P8,questions on bicycles first,-0.38419,0.1163,0.00134,-0.61501,-0.15336,952,
+P8,"difference: absence first, less bicycles first",0.1841,0.12918,0.15733,-0.07229,0.44049,1952,
+P9,authors’ bound: highest answers in bicycle schools cut,-0.42591,0.07562,,,,1923,
+P9,authors’ bound: lowest answers in bicycle schools cut,-0.27722,0.08132,,,,1952,
+P9,girls who left school count as missing 5 days,-0.36542,0.11042,0.00131,-0.58457,-0.14627,2089,
+P9,has an answer on missed days (weighted),0.04346,0.02579,0.09513,-0.00772,0.09464,2134,
+P9,left school,-0.02001,0.01672,0.23418,-0.05319,0.01317,2448,
+P10,"school records, 2019, first count",-3.76604,0.92393,9e-05,-5.60002,-1.93205,1644,
+P10,"has a record: school records, 2019, first count",0.07362,0.03001,0.01594,0.01406,0.13319,2467,
+P10,"school records, 2019, second count",-3.40401,0.78995,4e-05,-4.97206,-1.83597,1641,
+P10,"has a record: school records, 2019, second count",0.0742,0.02994,0.01494,0.01477,0.13363,2467,
+P11,leave out each school: lowest,-0.30632,,,,,,
+P11,leave out each school: highest,-0.25001,,,,,,
+P11,without district 1,-0.21261,0.10818,0.05385,-0.42886,0.00363,1256,
+P11,only district 1,-0.407,0.12892,0.00327,-0.66872,-0.14528,696,
+P11,without district 2,-0.33186,0.09804,0.00112,-0.52705,-0.13668,1577,
+P11,only district 2,-0.11742,0.13691,0.4018,-0.40398,0.16914,375,
+P11,without district 3,-0.303,0.09786,0.00311,-0.49921,-0.1068,1071,
+P11,only district 3,-0.26814,0.13363,0.0511,-0.53763,0.00134,881,
+P12,Holm over six outcomes: latedays,,,0.0,,,,before the correction 0.00000
+P12,Holm over six outcomes: missdays,,,0.00582,,,,before the correction 0.00116
+P12,Holm over six outcomes: z_maths,,,0.18601,,,,before the correction 0.04650
+P12,Holm over six outcomes: grade_trans2018,,,0.32646,,,,before the correction 0.10882
+P12,Holm over six outcomes: status_drop,,,0.46836,,,,before the correction 0.23418
+P12,Holm over six outcomes: z_eng,,,0.46836,,,,before the correction 0.45877
+P13,paid bicycle,-0.2763,0.09536,0.00465,-0.46555,-0.08704,1952,
+P13,free bicycle,-0.28723,0.10099,0.00543,-0.48766,-0.08681,1952,
+P13,paid less free,0.01094,0.09825,0.91159,-0.18407,0.20594,1952,
