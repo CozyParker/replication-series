@@ -95,7 +95,7 @@
   "published_date": "2026-12-30",
   "updated_date": "2026-12-30",
   "corrections": [],
-  "linkedin_url": "",
+  "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:share:7544021076369031168/",
   "summary": [
     "A central bank moves markets by what it does with the interest rate today. The paper says that it also moves them by making the future of rates more certain or less certain. The authors read uncertainty from option prices and follow it over 197 meeting days of the Federal Reserve. When uncertainty falls, long-term interest rates fall too: by 0.68 points for one point less uncertainty, beyond the surprise in the decision itself. A typical change is only 0.025 points, so a typical effect is about 0.02 points. We get the same number. All 162 printed numbers that we compared match.",
     "For long-term rates the result passes most of our checks. It holds without any single meeting and with other ways to measure the surprise. It is weaker, and not clear, without the 15 meetings with the largest changes (0.47) and without the years with rates near zero (0.35). The authors say that it seems especially strong in those years, which fits.",

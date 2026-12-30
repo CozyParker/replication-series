@@ -105,7 +105,7 @@
   "published_date": "2026-12-30",
   "updated_date": "2026-12-30",
   "corrections": [],
-  "linkedin_url": "",
+  "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:share:7544020456752877568/",
   "summary": [
     "Each month a survey in the United States asks how prices will change. Some people say “at the same rate as now”, but cannot name that rate. A 2025 study finds that there are fewer of them when inflation is high.",
     "We rebuilt this from the raw survey file, and all 252 numbers we checked match. Then we allowed for slow change over time. In the American data the link is then smaller and not clear with a straight trend, and gone with a curved one. This is a strict test, because inflation itself fell slowly. In the euro area the link holds better.",
