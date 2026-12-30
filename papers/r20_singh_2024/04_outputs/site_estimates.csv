@@ -1,0 +1,10 @@
+check,variable,coef,se,N
+math gap,points,19.7274,4.4115,1650
+math paper,points,17.0617,1.0392,770
+math tablet,points,-2.6657,4.3197,880
+telugu gap,points,15.9867,3.6635,1640
+telugu paper,points,11.8344,1.2569,770
+telugu tablet,points,-4.1523,3.4715,870
+english gap,points,17.7001,2.9114,1662
+english paper,points,15.3084,1.7961,770
+english tablet,points,-2.3916,2.3305,892

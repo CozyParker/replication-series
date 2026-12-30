@@ -1,0 +1,650 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,"mathematics: official minus retest score, paper minus tablet schools",19.73,4.412,1650,19.7274,4.4115,1650,True,True,1.0,Exact,"Table 2, panel B, column 1 (author's result table in the package)",raw files and own code; judged at the printed digits
+P1,"paper, column 1",28.48,,,28.47537,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper se, column 1",1.068,,,1.06803,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper, column 2",21.49,,,21.49012,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper se, column 2",1.026,,,1.02606,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper, column 3",28.55,,,28.54948,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper se, column 3",1.233,,,1.23337,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper, column 4",27.55,,,27.54953,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper se, column 4",0.985,,,0.98527,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper, column 5",20.94,,,20.94262,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper se, column 5",0.876,,,0.87565,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper, column 6",27.28,,,27.27945,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper se, column 6",1.073,,,1.07303,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const, column 1",49.36,,,49.35822,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const se, column 1",0.881,,,0.88079,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const, column 2",56.88,,,56.87882,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const se, column 2",0.831,,,0.83087,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const, column 3",48.24,,,48.23557,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const se, column 3",0.741,,,0.74093,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const, column 4",49.67,,,49.66781,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const se, column 4",0.443,,,0.44262,,,True,,0.999,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const, column 5",57.06,,,57.06277,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const se, column 5",0.404,,,0.40381,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const, column 6",48.66,,,48.65813,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"const se, column 6",0.402,,,0.402,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"n, column 1",37660.0,,,37660.0,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"n, column 2",37481.0,,,37481.0,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"n, column 3",37849.0,,,37849.0,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"n, column 4",37660.0,,,37660.0,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"n, column 5",37481.0,,,37481.0,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"n, column 6",37849.0,,,37849.0,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"r2, column 1",0.256,,,0.25619,,,True,,1.001,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"r2, column 2",0.172,,,0.17234,,,True,,1.002,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"r2, column 3",0.276,,,0.27571,,,True,,0.999,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"r2, column 4",0.307,,,0.30703,,,True,,1.0,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"r2, column 5",0.227,,,0.2267,,,True,,0.999,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"r2, column 6",0.329,,,0.32926,,,True,,1.001,Exact,Table 2A (author's result table in the package),judged at the printed digits
+P1,"paper, column 2",15.99,,,15.98672,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper se, column 2",3.664,,,3.66352,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper, column 3",17.7,,,17.70007,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper se, column 3",2.911,,,2.91137,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper, column 4",20.36,,,20.36095,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper se, column 4",3.345,,,3.34528,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper, column 5",13.96,,,13.95618,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper se, column 5",2.771,,,2.77068,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper, column 6",18.22,,,18.22389,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper se, column 6",2.437,,,2.43705,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const, column 1",-2.666,,,-2.66572,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const se, column 1",4.292,,,4.29172,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const, column 2",-4.152,,,-4.1523,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const se, column 2",3.449,,,3.44907,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const, column 3",-2.392,,,-2.39163,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const se, column 3",2.315,,,2.3154,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const, column 4",-2.96,,,-2.9602,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const se, column 4",2.145,,,2.14533,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const, column 5",-3.215,,,-3.21467,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const se, column 5",1.744,,,1.74379,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const, column 6",-2.647,,,-2.64659,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"const se, column 6",1.503,,,1.50293,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"n, column 2",1640.0,,,1640.0,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"n, column 3",1662.0,,,1662.0,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"n, column 4",1648.0,,,1648.0,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"n, column 5",1638.0,,,1638.0,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"n, column 6",1660.0,,,1660.0,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"r2, column 1",0.131,,,0.13114,,,True,,1.001,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"r2, column 2",0.093,,,0.09287,,,True,,0.999,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"r2, column 3",0.112,,,0.11227,,,True,,1.002,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"r2, column 4",0.203,,,0.20281,,,True,,0.999,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"r2, column 5",0.153,,,0.15317,,,True,,1.001,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"r2, column 6",0.163,,,0.16294,,,True,,1.0,Exact,Table 2B (author's result table in the package),judged at the printed digits
+P1,"paper, column 1",0.386,,,0.38587,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper se, column 1",0.0195,,,0.01951,,,True,,1.001,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper, column 2",0.354,,,0.35393,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper se, column 2",0.0203,,,0.02028,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper, column 3",0.358,,,0.35783,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper se, column 3",0.0201,,,0.02006,,,True,,0.998,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper, column 4",0.382,,,0.38171,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper se, column 4",0.0193,,,0.0193,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper, column 5",0.35,,,0.35026,,,True,,1.001,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper se, column 5",0.0201,,,0.02009,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper, column 6",0.351,,,0.35148,,,True,,1.001,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper se, column 6",0.0193,,,0.01926,,,True,,0.998,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const, column 1",0.0454,,,0.04537,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const se, column 1",0.00735,,,0.00735,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const, column 2",0.0519,,,0.05194,,,True,,1.001,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const se, column 2",0.00748,,,0.00748,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const, column 3",0.0227,,,0.02267,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const se, column 3",0.00508,,,0.00508,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const, column 4",0.0467,,,0.04666,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const se, column 4",0.00629,,,0.00629,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const, column 5",0.0531,,,0.05308,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const se, column 5",0.00604,,,0.00604,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const, column 6",0.0246,,,0.02464,,,True,,1.002,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"const se, column 6",0.0052,,,0.0052,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"n, column 1",2424.0,,,2424.0,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"n, column 2",2424.0,,,2424.0,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"n, column 3",2425.0,,,2425.0,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"n, column 4",2424.0,,,2424.0,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"n, column 5",2424.0,,,2424.0,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"n, column 6",2425.0,,,2425.0,,,True,,1.0,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"r2, column 1",0.231,,,0.23119,,,True,,1.001,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"r2, column 2",0.198,,,0.19771,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"r2, column 3",0.237,,,0.23675,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"r2, column 4",0.268,,,0.26782,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"r2, column 5",0.237,,,0.23686,,,True,,0.999,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"r2, column 6",0.267,,,0.26728,,,True,,1.001,Exact,Table 2C (author's result table in the package),judged at the printed digits
+P1,"paper, column 1",10.43,,,10.43493,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper se, column 1",2.813,,,2.81276,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper, column 2",7.611,,,7.61071,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper se, column 2",2.771,,,2.77114,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper, column 3",11.25,,,11.25311,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper se, column 3",3.866,,,3.86583,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper, column 4",12.45,,,12.45256,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper se, column 4",3.091,,,3.09123,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper, column 5",11.29,,,11.28897,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper se, column 5",2.361,,,2.36129,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper, column 6",10.1,,,10.10453,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"paper se, column 6",3.168,,,3.16804,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const, column 1",51.34,,,51.33996,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const se, column 1",2.2,,,2.19962,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const, column 2",60.44,,,60.43582,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const se, column 2",2.21,,,2.21049,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const, column 3",52.41,,,52.41031,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const se, column 3",2.608,,,2.60798,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const, column 4",50.41,,,50.40897,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const se, column 4",2.231,,,2.23136,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const, column 5",58.74,,,58.73908,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const se, column 5",1.924,,,1.92376,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const, column 6",52.97,,,52.96965,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"const se, column 6",2.343,,,2.34292,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"n, column 1",1650.0,,,1650.0,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"n, column 2",1640.0,,,1640.0,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"n, column 3",1662.0,,,1662.0,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"n, column 4",1648.0,,,1648.0,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"n, column 5",1638.0,,,1638.0,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"n, column 6",1660.0,,,1660.0,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"r2, column 1",0.055,,,0.05532,,,True,,1.006,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"r2, column 2",0.028,,,0.02789,,,True,,0.996,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"r2, column 3",0.054,,,0.0543,,,True,,1.006,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"r2, column 4",0.088,,,0.08843,,,True,,1.005,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"r2, column 5",0.073,,,0.07253,,,True,,0.994,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"r2, column 6",0.123,,,0.12305,,,True,,1.0,Exact,Table A1 (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 1",-23.94,,,-23.93985,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 1",1.021,,,1.02144,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"private, column 1",3.109,,,3.10916,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"private se, column 1",1.386,,,1.38607,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"privatetablet, column 1",-8.727,,,-8.72679,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"privatetablet se, column 1",1.701,,,1.70095,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"const, column 1",74.98,,,74.97526,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"const se, column 1",0.871,,,0.87108,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"n, column 1",37660.0,,,37660.0,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"r2, column 1",0.314,,,0.31378,,,True,,0.999,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 1",0.448,,,0.44764,,,True,,0.999,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"school mean, column 1",0.252,,,0.25158,,,True,,0.998,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 2",-24.7,,,-24.70139,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 2",1.109,,,1.10861,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"enrolment_g4, column 2",0.00202,,,0.00202,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"enrolment_g4 se, column 2",0.0172,,,0.01716,,,True,,0.998,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"enrolmenttablet, column 2",-0.082,,,-0.08202,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"enrolmenttablet se, column 2",0.0225,,,0.0225,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"const, column 2",76.03,,,76.03136,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"const se, column 2",0.932,,,0.93213,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"n, column 2",37660.0,,,37660.0,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"r2, column 2",0.311,,,0.31139,,,True,,1.001,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 2",33.73,,,33.72608,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"school mean, column 2",17.64,,,17.63843,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 3",-27.48,,,-27.47943,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 3",1.259,,,1.25912,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"inspections, column 3",0.0587,,,0.05871,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"inspections se, column 3",0.109,,,0.10949,,,True,,1.004,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"inspectionstablet, column 3",0.07,,,0.06997,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"inspectionstablet se, column 3",0.137,,,0.13743,,,True,,1.003,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"const, column 3",75.69,,,75.69312,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"const se, column 3",0.94,,,0.94037,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"n, column 3",37660.0,,,37660.0,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"r2, column 3",0.307,,,0.30656,,,True,,0.999,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 3",4.328,,,4.32783,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"school mean, column 3",5.023,,,5.02318,,,True,,1.0,Exact,Table A2 math (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 1",-17.39,,,-17.38762,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 1",0.901,,,0.90057,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"private, column 1",2.688,,,2.68787,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"private se, column 1",1.261,,,1.26055,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"privatetablet, column 1",-7.834,,,-7.83368,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"privatetablet se, column 1",1.591,,,1.59132,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"const, column 1",76.92,,,76.9225,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"const se, column 1",0.738,,,0.73828,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"n, column 1",37481.0,,,37481.0,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"r2, column 1",0.226,,,0.22576,,,True,,0.999,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 1",0.446,,,0.44649,,,True,,1.001,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"school mean, column 1",0.253,,,0.25275,,,True,,0.999,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 2",-17.86,,,-17.85853,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 2",1.053,,,1.05263,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"enrolment_g4, column 2",-0.00125,,,-0.00125,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"enrolment_g4 se, column 2",0.0186,,,0.0186,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"enrolmenttablet, column 2",-0.0811,,,-0.08112,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"enrolmenttablet se, column 2",0.0231,,,0.02308,,,True,,0.999,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"const, column 2",77.95,,,77.94777,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"const se, column 2",0.899,,,0.89947,,,True,,1.001,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"n, column 2",37481.0,,,37481.0,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"r2, column 2",0.225,,,0.22479,,,True,,0.999,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 2",33.61,,,33.61428,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"school mean, column 2",17.66,,,17.66257,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 3",-19.96,,,-19.96447,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 3",1.143,,,1.14305,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"inspections, column 3",0.134,,,0.13405,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"inspections se, column 3",0.1,,,0.10027,,,True,,1.003,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"inspectionstablet, column 3",-0.0551,,,-0.05514,,,True,,1.001,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"inspectionstablet se, column 3",0.124,,,0.12437,,,True,,1.003,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"const, column 3",77.12,,,77.11544,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"const se, column 3",0.861,,,0.86121,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"n, column 3",37481.0,,,37481.0,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"r2, column 3",0.219,,,0.21882,,,True,,0.999,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 3",4.334,,,4.33428,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"school mean, column 3",5.022,,,5.02202,,,True,,1.0,Exact,Table A2 telugu (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 1",-24.31,,,-24.30625,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 1",1.051,,,1.05074,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"private, column 1",6.214,,,6.21422,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"private se, column 1",1.596,,,1.59647,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"privatetablet, column 1",-3.209,,,-3.20864,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"privatetablet se, column 1",1.888,,,1.88844,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"const, column 1",73.57,,,73.57254,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"const se, column 1",0.873,,,0.87333,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"n, column 1",37849.0,,,37849.0,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"r2, column 1",0.311,,,0.31119,,,True,,1.001,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 1",0.448,,,0.44781,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"school mean, column 1",0.255,,,0.25493,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 2",-24.38,,,-24.38041,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 2",1.079,,,1.07868,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"enrolment_g4, column 2",0.0527,,,0.05272,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"enrolment_g4 se, column 2",0.0225,,,0.02246,,,True,,0.998,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"enrolmenttablet, column 2",-0.0192,,,-0.01923,,,True,,1.002,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"enrolmenttablet se, column 2",0.0245,,,0.02446,,,True,,0.998,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"const, column 2",74.1,,,74.0973,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"const se, column 2",0.951,,,0.95146,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"n, column 2",37849.0,,,37849.0,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"r2, column 2",0.308,,,0.3083,,,True,,1.001,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 2",33.82,,,33.81503,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"school mean, column 2",17.81,,,17.81468,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"tabletdata, column 3",-23.6,,,-23.60291,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"tabletdata se, column 3",1.226,,,1.22616,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"inspections, column 3",-0.0342,,,-0.0342,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"inspections se, column 3",0.0921,,,0.09208,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"inspectionstablet, column 3",-0.249,,,-0.24881,,,True,,0.999,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"inspectionstablet se, column 3",0.113,,,0.11329,,,True,,1.003,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"const, column 3",75.81,,,75.80714,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"const se, column 3",0.941,,,0.94126,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"n, column 3",37849.0,,,37849.0,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"r2, column 3",0.308,,,0.30769,,,True,,0.999,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"pupil mean, column 3",4.342,,,4.34178,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"school mean, column 3",5.044,,,5.04403,,,True,,1.0,Exact,Table A2 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column class_meanscore",10.2,,,10.178730010986328,,,True,,0.998,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column class_std",4.9,,,4.879220008850098,,,True,,0.996,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column index_homogeneity",0.61,,,0.6148300170898438,,,True,,1.008,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column non_response_rate",0.11,,,0.1138600036501884,,,True,,1.035,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 0",2.24,,,2.23684,,,True,,0.999,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 0",17.0,,,17.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 1",20.18,,,20.1791,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 1",338.0,,,338.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 2",14.58,,,14.57906,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 2",355.0,,,355.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column class_meanscore",16.3,,,16.262449264526367,,,True,,0.998,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column class_std",4.0,,,3.950089931488037,,,True,,0.988,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column index_homogeneity",0.38,,,0.3804300129413605,,,True,,1.001,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column non_response_rate",0.11,,,0.1103599965572357,,,True,,1.003,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 0",12.76,,,12.76316,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 0",97.0,,,97.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 1",9.13,,,9.13433,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 1",153.0,,,153.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 2",10.27,,,10.26694,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 2",250.0,,,250.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column class_meanscore",10.4,,,10.37654972076416,,,True,,0.998,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column class_std",4.5,,,4.45596981048584,,,True,,0.99,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column index_homogeneity",0.54,,,0.5433700084686279,,,True,,1.006,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column non_response_rate",0.23,,,0.2311400026082992,,,True,,1.005,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 0",2.5,,,2.5,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 0",19.0,,,19.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 1",6.21,,,6.20896,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 1",104.0,,,104.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 2",5.05,,,5.05133,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 2",123.0,,,123.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column class_meanscore",21.2,,,21.15604019165039,,,True,,0.998,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column class_std",1.9,,,1.8821099996566768,,,True,,0.991,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column index_homogeneity",0.14,,,0.1399399936199188,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column non_response_rate",0.02,,,0.0180699992924928,,,True,,0.903,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 0",43.03,,,43.02632,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 0",327.0,,,327.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 1",4.54,,,4.53731,,,True,,0.999,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 1",76.0,,,76.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 2",16.55,,,16.55031,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 2",403.0,,,403.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column class_meanscore",17.4,,,17.44244956970215,,,True,,1.002,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column class_std",3.8,,,3.8183300495147705,,,True,,1.005,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column index_homogeneity",0.33,,,0.3349399864673614,,,True,,1.015,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column non_response_rate",0.03,,,0.0281099993735551,,,True,,0.937,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 0",31.45,,,31.44737,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 0",239.0,,,239.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 1",15.58,,,15.58209,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 1",261.0,,,261.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 2",20.53,,,20.53388,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 2",500.0,,,500.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column class_meanscore",11.4,,,11.402079582214355,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column class_std",4.7,,,4.743239879608154,,,True,,1.009,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column index_homogeneity",0.56,,,0.5598000288009644,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column non_response_rate",0.04,,,0.0356100015342235,,,True,,0.89,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 0",8.03,,,8.02632,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 0",61.0,,,61.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 1",44.36,,,44.35821,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 1",743.0,,,743.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 2",33.02,,,33.01848,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 2",804.0,,,804.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column class_meanscore",14.5,,,14.525569915771484,,,True,,1.002,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column class_std",4.0,,,4.003680229187012,,,True,,1.001,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column index_homogeneity",0.43,,,0.4329200088977813,,,True,,1.007,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column non_response_rate",0.06,,,0.0601300001144409,,,True,,1.002,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column share 0",100.0,,,100.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column count 0",760.0,,,760.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column share 1",100.0,,,100.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column count 1",1675.0,,,1675.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column share 2",100.0,,,100.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"all, column count 2",2435.0,,,2435.0,,,True,,1.0,Exact,Table D1 math (author's result table in the package),judged at the printed digits
+P1,"type 1, column class_meanscore",12.5,,,12.48455047607422,,,True,,0.999,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column class_std",5.6,,,5.601970195770264,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column index_homogeneity",0.52,,,0.5242099761962891,,,True,,1.008,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column non_response_rate",0.19,,,0.1892099976539611,,,True,,0.996,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 0",3.29,,,3.28947,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 0",25.0,,,25.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 1",9.79,,,9.79104,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 1",164.0,,,164.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 2",7.76,,,7.76181,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 2",189.0,,,189.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column class_meanscore",18.6,,,18.641490936279297,,,True,,1.002,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column class_std",3.3,,,3.276979923248291,,,True,,0.993,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column index_homogeneity",0.27,,,0.2725799977779388,,,True,,1.01,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column non_response_rate",0.02,,,0.0234500002115964,,,True,,1.173,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 0",33.16,,,33.15789,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 0",252.0,,,252.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 1",15.46,,,15.46269,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 1",259.0,,,259.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 2",20.99,,,20.98563,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 2",511.0,,,511.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column class_meanscore",11.1,,,11.073060035705566,,,True,,0.998,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column class_std",4.8,,,4.83119010925293,,,True,,1.006,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column index_homogeneity",0.6,,,0.5992900133132935,,,True,,0.999,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column non_response_rate",0.06,,,0.0554200001060962,,,True,,0.924,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 0",3.29,,,3.28947,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 0",25.0,,,25.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 1",31.28,,,31.28358,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 1",524.0,,,524.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 2",22.55,,,22.5462,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 2",549.0,,,549.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column class_meanscore",21.3,,,21.34556007385254,,,True,,1.002,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column class_std",1.5,,,1.4974299669265747,,,True,,0.998,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column index_homogeneity",0.11,,,0.1061199977993965,,,True,,0.965,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column non_response_rate",0.01,,,0.0090199997648596,,,True,,0.902,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 0",40.66,,,40.65789,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 0",309.0,,,309.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 1",5.19,,,5.19403,,,True,,1.001,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 1",87.0,,,87.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 2",16.26,,,16.26283,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 2",396.0,,,396.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column class_meanscore",14.7,,,14.68047046661377,,,True,,0.999,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column class_std",4.5,,,4.48222017288208,,,True,,0.996,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column index_homogeneity",0.46,,,0.4582200050354004,,,True,,0.996,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column non_response_rate",0.02,,,0.0205099992454051,,,True,,1.025,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 0",10.79,,,10.78947,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 0",82.0,,,82.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 1",25.07,,,25.07463,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 1",420.0,,,420.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 2",20.62,,,20.61602,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 2",502.0,,,502.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column class_meanscore",16.2,,,16.169950485229492,,,True,,0.998,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column class_std",4.7,,,4.748410224914551,,,True,,1.01,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column index_homogeneity",0.4,,,0.4003199934959411,,,True,,1.001,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column non_response_rate",0.09,,,0.090219996869564,,,True,,1.002,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 0",8.82,,,8.81579,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 0",67.0,,,67.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 1",13.19,,,13.19403,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 1",221.0,,,221.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 2",11.83,,,11.82752,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 2",288.0,,,288.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column class_meanscore",15.8,,,15.788040161132812,,,True,,0.999,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column class_std",3.9,,,3.940959930419922,,,True,,1.011,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column index_homogeneity",0.39,,,0.392080008983612,,,True,,1.005,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column non_response_rate",0.05,,,0.0484700016677379,,,True,,0.969,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column share 0",100.0,,,100.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column count 0",760.0,,,760.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column share 1",100.0,,,100.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column count 1",1675.0,,,1675.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column share 2",100.0,,,100.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"all, column count 2",2435.0,,,2435.0,,,True,,1.0,Exact,Table D1 telugu (author's result table in the package),judged at the printed digits
+P1,"type 1, column class_meanscore",9.0,,,9.039520263671877,,,True,,1.004,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column class_std",4.3,,,4.308390140533447,,,True,,1.002,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column index_homogeneity",0.62,,,0.6198899745941162,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column non_response_rate",0.09,,,0.0941699966788292,,,True,,1.046,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 0",2.37,,,2.36842,,,True,,0.999,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 0",18.0,,,18.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 1",20.64,,,20.64439,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 1",346.0,,,346.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column share 2",14.94,,,14.94253,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 1, column count 2",364.0,,,364.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column class_meanscore",13.4,,,13.433560371398926,,,True,,1.003,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column class_std",4.6,,,4.563660144805908,,,True,,0.992,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column index_homogeneity",0.48,,,0.478549987077713,,,True,,0.997,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column non_response_rate",0.04,,,0.0356899984180927,,,True,,0.892,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 0",14.34,,,14.34211,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 0",109.0,,,109.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 1",23.63,,,23.62768,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 1",396.0,,,396.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column share 2",20.73,,,20.73071,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 2, column count 2",505.0,,,505.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column class_meanscore",17.7,,,17.741649627685547,,,True,,1.002,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column class_std",3.7,,,3.73088002204895,,,True,,1.008,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column index_homogeneity",0.31,,,0.3069300055503845,,,True,,0.99,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column non_response_rate",0.03,,,0.0256399996578693,,,True,,0.855,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 0",35.0,,,35.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 0",266.0,,,266.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 1",12.23,,,12.2315,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 1",205.0,,,205.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column share 2",19.33,,,19.33498,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 3, column count 2",471.0,,,471.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column class_meanscore",21.2,,,21.21731948852539,,,True,,1.001,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column class_std",1.5,,,1.54816997051239,,,True,,1.032,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column index_homogeneity",0.11,,,0.1124399974942207,,,True,,1.022,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column non_response_rate",0.01,,,0.009519999846816,,,True,,0.952,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 0",37.89,,,37.89474,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 0",288.0,,,288.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 1",2.27,,,2.2673,,,True,,0.999,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 1",38.0,,,38.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column share 2",13.38,,,13.38259,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 4, column count 2",326.0,,,326.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column class_meanscore",13.3,,,13.292969703674316,,,True,,0.999,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column class_std",6.3,,,6.285329818725586,,,True,,0.998,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column index_homogeneity",0.47,,,0.4715499877929687,,,True,,1.003,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column non_response_rate",0.15,,,0.1526300013065338,,,True,,1.018,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 0",6.84,,,6.84211,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 0",52.0,,,52.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 1",9.25,,,9.24821,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 1",155.0,,,155.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column share 2",8.5,,,8.49754,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 5, column count 2",207.0,,,207.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column class_meanscore",9.1,,,9.093299865722656,,,True,,0.999,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column class_std",2.8,,,2.766129970550537,,,True,,0.988,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column index_homogeneity",0.57,,,0.567110002040863,,,True,,0.995,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column non_response_rate",0.03,,,0.0283499993383884,,,True,,0.945,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 0",3.55,,,3.55263,,,True,,1.001,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 0",27.0,,,27.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 1",31.98,,,31.98091,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 1",536.0,,,536.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column share 2",23.11,,,23.11166,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"type 6, column count 2",563.0,,,563.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column class_meanscore",13.6,,,13.636560440063477,,,True,,1.003,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column class_std",3.7,,,3.691809892654419,,,True,,0.998,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column index_homogeneity",0.44,,,0.4373599886894226,,,True,,0.994,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column non_response_rate",0.05,,,0.0472199991345405,,,True,,0.944,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column share 0",100.0,,,100.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column count 0",760.0,,,760.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column share 1",100.0,,,100.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column count 1",1676.0,,,1676.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column share 2",100.0,,,100.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"all, column count 2",2436.0,,,2436.0,,,True,,1.0,Exact,Table D1 english (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column tablet 1",18.08,,,18.08012,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column paper 1",17.11,,,17.11326,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column diff 1",0.97,,,0.96686,,,True,,0.997,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column diff se 1",1.34,,,1.33586,,,True,,0.997,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column tablet 1",88.51,,,88.51395,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column paper 1",84.82,,,84.81725,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column diff 1",3.7,,,3.6967,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column diff se 1",6.41,,,6.41233,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column tablet 1",0.8,,,0.79881,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column paper 1",0.8,,,0.80438,,,True,,1.005,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column diff 1",-0.01,,,-0.00556,,,True,,0.556,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column diff se 1",0.05,,,0.04679,,,True,,0.936,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column tablet 1",0.2,,,0.20119,,,True,,1.006,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column paper 1",0.2,,,0.19562,,,True,,0.978,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column diff 1",0.01,,,0.00556,,,True,,0.556,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column diff se 1",0.05,,,0.04679,,,True,,0.936,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column tablet 1",0.86,,,0.86231,,,True,,1.003,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column paper 1",0.85,,,0.84685,,,True,,0.996,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column diff 1",0.02,,,0.01547,,,True,,0.773,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column diff se 1",0.07,,,0.06848,,,True,,0.978,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column tablet 1",0.17,,,0.16558,,,True,,0.974,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column paper 1",0.18,,,0.18147,,,True,,1.008,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column diff 1",-0.02,,,-0.01589,,,True,,0.795,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column diff se 1",0.05,,,0.05096,,,True,,1.019,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column tablet 1",0.83,,,0.83442,,,True,,1.005,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column paper 1",0.82,,,0.81853,,,True,,0.998,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column diff 1",0.02,,,0.01589,,,True,,0.795,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column diff se 1",0.05,,,0.05096,,,True,,1.019,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column tablet 1",3.6,,,3.60059,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column paper 1",3.49,,,3.48649,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column diff 1",0.11,,,0.11411,,,True,,1.037,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column diff se 1",0.16,,,0.16475,,,True,,1.03,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column tablet 1",2.93,,,2.93472,,,True,,1.002,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column paper 1",2.73,,,2.73359,,,True,,1.001,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column diff 1",0.2,,,0.20113,,,True,,1.006,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column diff se 1",0.18,,,0.17926,,,True,,0.996,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column tablet 1",0.98,,,0.98338,,,True,,1.003,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column paper 1",0.98,,,0.97941,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column diff 1",0.0,,,0.00397,,,True,,,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column diff se 1",0.01,,,0.00654,,,True,,0.654,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column tablet 1",0.24,,,0.23501,,,True,,0.979,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column paper 1",0.24,,,0.2381,,,True,,0.992,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column diff 1",-0.0,,,-0.00308,,,False,,,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column diff se 1",0.04,,,0.03954,,,True,,0.988,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column tablet 1",0.57,,,0.57033,,,True,,1.001,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column paper 1",0.57,,,0.574,,,True,,1.007,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column diff 1",-0.0,,,-0.00368,,,False,,,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column diff se 1",0.03,,,0.03291,,,True,,1.097,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column tablet 1",0.45,,,0.45282,,,True,,1.006,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column paper 1",0.47,,,0.46847,,,True,,0.997,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column diff 1",-0.02,,,-0.01565,,,True,,0.782,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column diff se 1",0.03,,,0.03498,,,True,,1.166,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column tablet 1",1.92,,,1.92404,,,True,,1.002,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column paper 1",1.91,,,1.90734,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column diff 1",0.02,,,0.0167,,,True,,0.835,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column diff se 1",0.2,,,0.2008,,,True,,1.004,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column tablet 1",3.16,,,3.1638,,,True,,1.001,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column paper 1",3.06,,,3.05663,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column diff 1",0.11,,,0.10717,,,True,,0.974,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column diff se 1",0.37,,,0.3675,,,True,,0.993,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column tablet 1",1685.0,,,1685.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column paper 1",777.0,,,777.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column all 1",2462.0,,,2462.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column tablet 2",17.94,,,17.94274,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column paper 2",17.4,,,17.40495,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column diff 2",0.54,,,0.53779,,,True,,0.996,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column diff se 2",1.31,,,1.31493,,,True,,1.004,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column tablet 2",88.03,,,88.03483,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column paper 2",85.83,,,85.83073,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column diff 2",2.2,,,2.2041,,,True,,1.002,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column diff se 2",6.32,,,6.31692,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column tablet 2",0.8,,,0.80342,,,True,,1.004,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column paper 2",0.79,,,0.79427,,,True,,1.005,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column diff 2",0.01,,,0.00915,,,True,,0.915,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column diff se 2",0.05,,,0.04547,,,True,,0.909,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column tablet 2",0.2,,,0.19658,,,True,,0.983,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column paper 2",0.21,,,0.20573,,,True,,0.98,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column diff 2",-0.01,,,-0.00915,,,True,,0.915,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column diff se 2",0.05,,,0.04547,,,True,,0.909,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column tablet 2",0.86,,,0.86187,,,True,,1.002,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column paper 2",0.85,,,0.84766,,,True,,0.997,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column diff 2",0.01,,,0.01421,,,True,,1.421,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column diff se 2",0.07,,,0.06641,,,True,,0.949,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column tablet 2",0.16,,,0.16411,,,True,,1.026,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column paper 2",0.18,,,0.1849,,,True,,1.027,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column diff 2",-0.02,,,-0.02079,,,True,,1.039,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column diff se 2",0.05,,,0.05033,,,True,,1.007,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column tablet 2",0.84,,,0.83589,,,True,,0.995,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column paper 2",0.82,,,0.8151,,,True,,0.994,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column diff 2",0.02,,,0.02079,,,True,,1.039,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column diff se 2",0.05,,,0.05033,,,True,,1.007,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column tablet 2",3.62,,,3.61688,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column paper 2",3.45,,,3.44922,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column diff 2",0.17,,,0.16766,,,True,,0.986,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column diff se 2",0.16,,,0.15983,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column tablet 2",2.9,,,2.89906,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column paper 2",2.81,,,2.8099,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column diff 2",0.09,,,0.08916,,,True,,0.991,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column diff se 2",0.18,,,0.18203,,,True,,1.011,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column tablet 2",0.98,,,0.98465,,,True,,1.005,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column paper 2",0.98,,,0.97656,,,True,,0.996,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column diff 2",0.01,,,0.00809,,,True,,0.809,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column diff se 2",0.01,,,0.00672,,,True,,0.672,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column tablet 2",0.23,,,0.22845,,,True,,0.993,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column paper 2",0.25,,,0.2526,,,True,,1.01,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column diff 2",-0.02,,,-0.02415,,,True,,1.208,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column diff se 2",0.04,,,0.038,,,True,,0.95,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column tablet 2",0.56,,,0.56375,,,True,,1.007,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column paper 2",0.59,,,0.58854,,,True,,0.998,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column diff 2",-0.02,,,-0.02479,,,True,,1.24,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column diff se 2",0.03,,,0.03206,,,True,,1.069,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column tablet 2",0.46,,,0.4575,,,True,,0.995,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column paper 2",0.46,,,0.45833,,,True,,0.996,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column diff 2",-0.0,,,-0.00084,,,False,,,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column diff se 2",0.04,,,0.0355,,,True,,0.887,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column tablet 2",1.93,,,1.93034,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column paper 2",1.89,,,1.89323,,,True,,1.002,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column diff 2",0.04,,,0.03711,,,True,,0.928,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column diff se 2",0.2,,,0.20489,,,True,,1.024,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column tablet 2",3.2,,,3.19953,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column paper 2",2.98,,,2.97656,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column diff 2",0.22,,,0.22297,,,True,,1.014,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column diff se 2",0.36,,,0.36398,,,True,,1.011,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column tablet 2",1694.0,,,1694.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column paper 2",768.0,,,768.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column all 2",2462.0,,,2462.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column tablet 3",20.22,,,20.21667,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column paper 3",18.22,,,18.21667,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column diff 3",2.0,,,2.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Class4_total, column diff se 3",3.71,,,3.70585,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column tablet 3",102.17,,,102.16667,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column paper 3",96.18,,,96.18333,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column diff 3",5.98,,,5.98333,,,True,,1.001,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"Primary_total, column diff se 3",19.72,,,19.72393,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column tablet 3",0.58,,,0.58333,,,True,,1.006,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column paper 3",0.58,,,0.58333,,,True,,1.006,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column diff 3",0.0,,,0.0,,,True,,,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"govt, column diff se 3",0.13,,,0.13372,,,True,,1.029,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column tablet 3",0.42,,,0.41667,,,True,,0.992,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column paper 3",0.42,,,0.41667,,,True,,0.992,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column diff 3",0.0,,,0.0,,,True,,,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"private, column diff se 3",0.13,,,0.13372,,,True,,1.029,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column tablet 3",0.77,,,0.76667,,,True,,0.996,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column paper 3",0.87,,,0.86667,,,True,,0.996,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column diff 3",-0.1,,,-0.1,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rural, column diff se 3",0.13,,,0.13269,,,True,,1.021,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column tablet 3",0.27,,,0.26667,,,True,,0.988,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column paper 3",0.4,,,0.4,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column diff 3",-0.13,,,-0.13333,,,True,,1.026,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"eng, column diff se 3",0.13,,,0.12761,,,True,,0.982,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column tablet 3",0.73,,,0.73333,,,True,,1.005,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column paper 3",0.6,,,0.6,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column diff 3",0.13,,,0.13333,,,True,,1.026,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"tel, column diff se 3",0.13,,,0.12761,,,True,,0.982,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column tablet 3",3.67,,,3.66667,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column paper 3",3.87,,,3.86667,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column diff 3",-0.2,,,-0.2,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"rooms, column diff se 3",0.49,,,0.49396,,,True,,1.008,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column tablet 3",3.33,,,3.33333,,,True,,1.001,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column paper 3",2.83,,,2.83333,,,True,,1.001,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column diff 3",0.5,,,0.5,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"toilets, column diff se 3",0.53,,,0.52762,,,True,,0.996,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column tablet 3",0.97,,,0.96667,,,True,,0.997,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column paper 3",0.98,,,0.98333,,,True,,1.003,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column diff 3",-0.02,,,-0.01667,,,True,,0.834,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"elec, column diff se 3",0.03,,,0.0278,,,True,,0.927,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column tablet 3",0.38,,,0.38333,,,True,,1.009,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column paper 3",0.35,,,0.35,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column diff 3",0.03,,,0.03333,,,True,,1.111,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"hm, column diff se 3",0.11,,,0.10645,,,True,,0.968,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column tablet 3",0.62,,,0.61667,,,True,,0.995,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column paper 3",0.7,,,0.7,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column diff 3",-0.08,,,-0.08333,,,True,,1.042,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"play, column diff se 3",0.09,,,0.08931,,,True,,0.992,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column tablet 3",0.42,,,0.41667,,,True,,0.992,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column paper 3",0.47,,,0.46667,,,True,,0.993,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column diff 3",-0.05,,,-0.05,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"nowall, column diff se 3",0.1,,,0.10168,,,True,,1.017,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column tablet 3",1.92,,,1.91667,,,True,,0.998,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column paper 3",1.52,,,1.51667,,,True,,0.998,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column diff 3",0.4,,,0.4,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"brc, column diff se 3",0.53,,,0.53027,,,True,,1.001,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column tablet 3",2.98,,,2.98333,,,True,,1.001,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column paper 3",2.27,,,2.26667,,,True,,0.999,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column diff 3",0.72,,,0.71667,,,True,,0.995,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"crc, column diff se 3",0.85,,,0.84585,,,True,,0.995,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column tablet 3",60.0,,,60.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column paper 3",60.0,,,60.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits
+P1,"schools, column all 3",120.0,,,120.0,,,True,,1.0,Exact,Table 1 (author's result table in the package),judged at the printed digits

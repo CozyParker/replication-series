@@ -1,0 +1,113 @@
+check,what,n,b,se,p,lo,hi,groups
+P2,retest rows Class 4,2162.0,,,,,,
+P2,retest rows without a pupil id,406.0,,,,,,
+P2,repeated ids dropped,71.0,,,,,,
+P2,tablet: schools drawn for a retest,60.0,,,,,,
+P2,tablet: schools in the retest file,57.0,,,,,,
+P2,tablet: share of retest rows without id,1098.0,0.1257,,,,,
+P2,tablet: pupils with official test in drawn schools,1172.0,,,,,,
+P2,tablet: share of them matched to the retest,1172.0,0.779,,,,,
+P2,"tablet: official maths score, matched minus not",1172.0,-0.9658,,,,,
+P2,tablet: schools with matched pupils,58.0,,,,,,
+P2,paper: schools drawn for a retest,60.0,,,,,,
+P2,paper: schools in the retest file,60.0,,,,,,
+P2,paper: share of retest rows without id,1064.0,0.2519,,,,,
+P2,paper: pupils with official test in drawn schools,1043.0,,,,,,
+P2,paper: share of them matched to the retest,1043.0,0.7373,,,,,
+P2,"paper: official maths score, matched minus not",1043.0,-0.0764,,,,,
+P2,paper: schools with matched pupils,57.0,,,,,,
+P2,"share matched, paper minus tablet",2215.0,-0.0417,0.0331,0.2144,-0.1084,0.025,45.0
+main,math,1650.0,19.7274,4.4115,0.0001,10.8475,28.6073,47.0
+main,"math, within blocks",1648.0,20.3609,3.3453,0.0,13.619,27.1029,45.0
+P4,math: by the lot,1650.0,19.7274,4.4115,0.0001,10.8475,28.6073,47.0
+P4,math: lot moves kind of test,1650.0,1.0,0.0,0.0,1.0,1.0,47.0
+P4,math: lot as instrument (ratio),,19.7274,,,,,
+P4,math: without schools whose test differs from the lot,1650.0,19.7274,4.4115,0.0001,10.8475,28.6073,47.0
+main,telugu,1640.0,15.9867,3.6635,0.0001,8.6124,23.361,47.0
+main,"telugu, within blocks",1638.0,13.9562,2.7707,0.0,8.3722,19.5401,45.0
+P4,telugu: by the lot,1640.0,15.9867,3.6635,0.0001,8.6124,23.361,47.0
+P4,telugu: lot moves kind of test,1640.0,1.0,0.0,0.0,1.0,1.0,47.0
+P4,telugu: lot as instrument (ratio),,15.9867,,,,,
+P4,telugu: without schools whose test differs from the lot,1640.0,15.9867,3.6635,0.0001,8.6124,23.361,47.0
+main,english,1662.0,17.7001,2.9114,0.0,11.8398,23.5604,47.0
+main,"english, within blocks",1660.0,18.2239,2.4371,0.0,13.3123,23.1355,45.0
+P4,english: by the lot,1662.0,17.7001,2.9114,0.0,11.8398,23.5604,47.0
+P4,english: lot moves kind of test,1662.0,1.0,0.0,0.0,1.0,1.0,47.0
+P4,english: lot as instrument (ratio),,17.7001,,,,,
+P4,english: without schools whose test differs from the lot,1662.0,17.7001,2.9114,0.0,11.8398,23.5604,47.0
+P5,joint test of 13 school traits,2462.0,0.9056,,0.5476,,,
+P5,"math: retest score, paper minus tablet, pupils",1684.0,10.1064,2.4452,0.0001,5.1845,15.0283,47.0
+P5,"math: retest score, paper minus tablet, schools",115.0,10.3763,2.8268,0.0006,4.6862,16.0663,47.0
+P7,math: schools with equal weight,115.0,20.033,3.6237,0.0,12.7389,27.3271,47.0
+P7,math: official score with the retest score held equal,1650.0,27.1483,3.672,0.0,19.7569,34.5397,47.0
+P5,"telugu: retest score, paper minus tablet, pupils",1684.0,7.484,2.6349,0.0067,2.1801,12.7878,47.0
+P5,"telugu: retest score, paper minus tablet, schools",115.0,9.1923,2.9236,0.0029,3.3075,15.0772,47.0
+P7,telugu: schools with equal weight,115.0,14.6348,3.447,0.0001,7.6963,21.5732,47.0
+P7,telugu: official score with the retest score held equal,1640.0,20.9924,3.6022,0.0,13.7416,28.2432,47.0
+P5,"english: retest score, paper minus tablet, pupils",1684.0,11.065,3.601,0.0036,3.8165,18.3134,47.0
+P5,"english: retest score, paper minus tablet, schools",115.0,11.1227,3.0168,0.0006,5.0502,17.1951,47.0
+P7,english: schools with equal weight,115.0,15.1611,3.5099,0.0001,8.0959,22.2263,47.0
+P7,english: official score with the retest score held equal,1662.0,24.9756,3.6042,0.0,17.7208,32.2305,47.0
+P3,"math: by the lot, share of new lots as far out",9999.0,19.7274,,0.0014,-14.1769,12.8492,
+P3,"telugu: by the lot, share of new lots as far out",9999.0,15.9867,,0.0018,-11.5374,11.0531,
+P3,"english: by the lot, share of new lots as far out",9999.0,17.7001,,0.0001,-10.158,10.4458,
+P7,math: wild cluster bootstrap,,,,0.0039,,,47.0
+P7,"math: clusters in the retest, paper",18.0,,,,,,
+P7,"math: clusters in the retest, tablet",29.0,,,,,,
+P7,telugu: wild cluster bootstrap,,,,0.0043,,,47.0
+P7,"telugu: clusters in the retest, paper",18.0,,,,,,
+P7,"telugu: clusters in the retest, tablet",29.0,,,,,,
+P7,english: wild cluster bootstrap,,,,0.0001,,,47.0
+P7,"english: clusters in the retest, paper",18.0,,,,,,
+P7,"english: clusters in the retest, tablet",29.0,,,,,,
+P6,english: Holm,,,,0.0,,,
+P6,math: Holm,,,,0.0001,,,
+P6,telugu: Holm,,,,0.0001,,,
+P8,math: tablet test minus retest,880.0,-2.6657,4.3197,0.5421,-11.5142,6.1827,29.0
+P8,math: paper test minus retest,770.0,17.0617,1.0392,0.0,14.8693,19.2541,18.0
+P9,math: government,496.0,16.5406,5.5765,0.0052,5.2515,27.8297,39.0
+P9,math: private,1154.0,21.0231,5.5141,0.001,9.5559,32.4902,22.0
+P9,math: private minus government,1650.0,4.4824,7.4218,0.5488,-10.4569,19.4218,47.0
+P10,math: third 1 of the retest score,622.0,21.1782,5.0722,0.0002,10.91,31.4464,39.0
+P10,math: third 2 of the retest score,581.0,29.8661,4.1319,0.0,21.5276,38.2046,43.0
+P10,math: third 3 of the retest score,447.0,26.22,3.7098,0.0,18.7222,33.7178,41.0
+P10,"math: third 1, room left below 100 (points)",622.0,67.4973,,,,,
+P10,"math: third 2, room left below 100 (points)",581.0,39.3574,,,,,
+P10,"math: third 3, room left below 100 (points)",447.0,16.5641,,,,,
+P13,math: in standard deviations of the retest in tablet schools,,0.8827,,,0.4854,1.28,
+P13,math: smallest gap with 80% power,,12.3523,,,,,
+P13,math: percent above the retest in paper schools,,27.6191,,,,,
+P8,telugu: tablet test minus retest,870.0,-4.1523,3.4715,0.2417,-11.2634,2.9588,29.0
+P8,telugu: paper test minus retest,770.0,11.8344,1.2569,0.0,9.1827,14.4862,18.0
+P9,telugu: government,495.0,13.1519,3.9807,0.0021,5.0934,21.2105,39.0
+P9,telugu: private,1145.0,17.4265,4.5137,0.0009,8.0397,26.8133,22.0
+P9,telugu: private minus government,1640.0,4.2745,5.5224,0.4429,-6.8415,15.3906,47.0
+P10,telugu: third 1 of the retest score,591.0,20.629,4.306,0.0,11.945,29.3129,44.0
+P10,telugu: third 2 of the retest score,578.0,20.8496,3.3834,0.0,14.0215,27.6776,43.0
+P10,telugu: third 3 of the retest score,471.0,20.1117,3.9416,0.0,12.1515,28.072,42.0
+P10,"telugu: third 1, room left below 100 (points)",591.0,61.8373,,,,,
+P10,"telugu: third 2, room left below 100 (points)",578.0,30.1615,,,,,
+P10,"telugu: third 3, room left below 100 (points)",471.0,10.713,,,,,
+P13,telugu: in standard deviations of the retest in tablet schools,,0.6837,,,0.3683,0.9991,
+P13,telugu: smallest gap with 80% power,,10.2579,,,,,
+P13,telugu: percent above the retest in paper schools,,17.3917,,,,,
+P8,english: tablet test minus retest,892.0,-2.3916,2.3305,0.3136,-7.1654,2.3821,29.0
+P8,english: paper test minus retest,770.0,15.3084,1.7961,0.0,11.5189,19.098,18.0
+P9,english: government,504.0,17.138,6.5677,0.0129,3.8423,30.4337,39.0
+P9,english: private,1158.0,17.7863,2.8646,0.0,11.829,23.7435,22.0
+P9,english: private minus government,1662.0,0.6483,7.0852,0.9275,-13.6135,14.9101,47.0
+P10,english: third 1 of the retest score,638.0,22.6732,3.9787,0.0,14.6547,30.6918,45.0
+P10,english: third 2 of the retest score,511.0,24.6207,3.6634,0.0,17.2166,32.0247,41.0
+P10,english: third 3 of the retest score,513.0,24.9447,4.682,0.0,15.419,34.4703,34.0
+P10,"english: third 1, room left below 100 (points)",638.0,67.3785,,,,,
+P10,"english: third 2, room left below 100 (points)",511.0,40.256,,,,,
+P10,"english: third 3, room left below 100 (points)",513.0,13.3934,,,,,
+P13,english: in standard deviations of the retest in tablet schools,,0.754,,,0.5044,1.0037,
+P13,english: smallest gap with 80% power,,8.1518,,,,,
+P13,english: percent above the retest in paper schools,,24.0459,,,,,
+P11,"math: paper, questions above the retest",24.0,24.0,,,4.026,48.5714,
+P11,"math: tablet, questions above the retest",24.0,5.0,,,-11.5909,18.9773,
+P11,"telugu: paper, questions above the retest",24.0,23.0,,,-5.7143,27.5325,
+P11,"telugu: tablet, questions above the retest",24.0,3.0,,,-13.5632,7.5862,
+P11,"english: paper, questions above the retest",30.0,29.0,,,-5.2632,24.2857,
+P11,"english: tablet, questions above the retest",30.0,10.0,,,-10.8744,15.4709,

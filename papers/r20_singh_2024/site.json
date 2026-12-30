@@ -1,0 +1,116 @@
+{
+  "published": false,
+  "slug": "school-scores-paper-or-tablet",
+  "short_cite": "Singh (2024)",
+  "paper_title": "Improving Administrative Data at Scale: Experimental Evidence on Digital Testing in Indian Schools",
+  "journal": "Economic Journal, 2024",
+  "paper_url": "https://riseprogramme.org/sites/default/files/2020-11/RISE_WP-042-Singh.pdf",
+  "theme": "Development economics",
+  "unit": "pupils",
+  "question": "Do tests on tablets give truer school scores than tests on paper?",
+  "main_limit": "This is one district of Andhra Pradesh in one year. The person who brings the tablets may matter, and not only the tablet. Pupils in paper schools also did better in the independent second test, and we cannot prove why. We could not open the journal's page; we compared with the author's result tables in the data package.",
+  "guide": "replicate-check-official-scores",
+  "one": "In Andhra Pradesh, official maths scores were 17 points too high when school staff gave the test on paper. With tablets brought by a person from outside, the average is close to the second test, but in our own look, added later, single schools can still be far off. All 651 numbers we checked match the author's tables.",
+  "landing": {
+    "big": "+17 points",
+    "text": "is how much too high the official maths scores were when school staff in Andhra Pradesh gave the test on paper. With tablets brought by a person from outside, the average was close to an independent second test. A single school can still be far off."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Governments use school tests to see what children know. Can we believe the scores?",
+      "Andhra Pradesh, 2019. Chance decided if schools took the official test on paper or on tablets. An independent team tested some of the same children again.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "19.7",
+      "points: how much more the official maths scores overstate on paper than on tablets.",
+      "On paper the scores are 17 points above the second test. With tablets they are 3 points below, which is not clear.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "19.7",
+      "Our own code gives the same number from the raw files.",
+      "All 651 numbers we checked match the author's tables. In 9,999 new draws of the groups, 0.14% gave a difference as large.",
+      "gn"
+    ],
+    [
+      "One school at a time",
+      "30 of 49",
+      "tablet schools are more than 10 points off in maths: 20 too low and 10 too high.",
+      "Our own look, added later. Nearby tablet schools tend to be off in the same direction. On paper 38 of 49 are too high. The second test has errors too.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "With tablets brought by a person from outside, the average was much closer to the second test. We cannot tell which of the two matters.",
+      "For a single school, be careful with either kind of test. We do not say that any school or teacher cheated.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "On paper, the official scores are too high",
+    "subtitle": "Official score minus the score of the same pupils in an independent second test, in points.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "points",
+    "se_column": "se",
+    "axis": [
+      -13,
+      30
+    ],
+    "ticks": [
+      -10,
+      0,
+      10,
+      20
+    ],
+    "digits": 1,
+    "headline_check": "math gap",
+    "headline_label": "Maths: paper minus tablet, our estimate",
+    "rows": [
+      {
+        "check": "math paper",
+        "label": "Maths, on paper"
+      },
+      {
+        "check": "math tablet",
+        "label": "Maths, on tablets"
+      },
+      {
+        "check": "telugu paper",
+        "label": "Telugu, on paper"
+      },
+      {
+        "check": "telugu tablet",
+        "label": "Telugu, on tablets"
+      },
+      {
+        "check": "english paper",
+        "label": "English, on paper"
+      },
+      {
+        "check": "english tablet",
+        "label": "English, on tablets"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. The first two rows show the difference between the two kinds of test. The rows below show each kind against the second test. The row 'Published in the paper' is the author's result table in the data package.",
+    "source": "Data: Singh, Zenodo 10727363, CC BY 4.0 (Creative Commons Attribution)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "Governments use school tests to see what children know. A study in one district of Andhra Pradesh asked if the scores can be believed. Chance decided which groups of schools gave the test on paper, by their own staff, and which took it on tablets that a person from outside the school brought. In 117 schools an independent team then tested the same children again. On paper, the official maths scores were 17 points too high. With tablets, the average was close to the second test, with a wide interval (from 11.5 points too low to 6.2 too high).",
+    "We rebuilt the study, and all 651 numbers we checked match the author's tables. The result is strong in every planned check. One weak point: pupils in paper schools also did better in the second test, and we cannot prove why.",
+    "We also looked at single schools, after we had seen the results. With tablets, errors go both ways and cancel out in the average: 10 of 49 schools are more than 10 points too high in maths, and 20 are too low. Schools of the same group tend to be off in the same direction. So the average is close, but the score of one school may not be.",
+    "Last, we asked if too-high scores are a habit that neighbouring schools share. By the rule we set before, our test speaks against it. A weak habit is still possible, and the test has a second reading, because nearby tablet tests share errors."
+  ],
+  "visuals": {
+    "art": "tablets"
+  }
+}

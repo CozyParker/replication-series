@@ -1,5 +1,29 @@
 [
   {
+    "slug": "school-scores-paper-or-tablet-video",
+    "short": "Paper or tablet?",
+    "youtube": "",
+    "title": "Can we believe school test scores? Paper or tablet, a study in India, checked",
+    "published_date": "2026-12-30",
+    "seconds": 73,
+    "image": "video-school-scores-paper-or-tablet-video.webp",
+    "text": "We rebuilt a study on school tests on paper and on tablets, then looked at single schools.",
+    "paper": "school-scores-paper-or-tablet",
+    "transcript": "Children take a test at school. Can we believe the score? A study in India tested the same children twice. Chance decided how schools took the official test. In some, school staff gave it on paper. In others, a person from outside the school brought tablets. Then, in 117 schools, an independent team tested the same children again. On paper, the official maths scores were 17 points too high. With tablets, the average was close to the second test. That is a difference of almost 20 points. We rebuilt it. All 651 numbers we checked match the author's tables. But the average hides something. We looked at single schools. With tablets, some scores were far too high, and others far too low. The errors cancel out. So an average can be close, while the score of one school is far off. Is bending the scores a habit that neighbouring schools share? Our own test speaks against it. Nearby schools with paper tests were less alike than nearby schools with tablets. This is one district, in one year. And we do not know what happened in any single school. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "is-the-official-number-true",
+    "short": "Is it true?",
+    "youtube": "",
+    "title": "Is the official number true? Check it in five steps",
+    "published_date": "2026-12-30",
+    "seconds": 66,
+    "image": "video-is-the-official-number-true.webp",
+    "text": "Match an official score with a second test, then look at single schools.",
+    "guide": "replicate-check-official-scores",
+    "transcript": "An official number looks good. But is it true? You can check it in five short steps, with a second measurement. Step one. Get the data. In India, the same children took an official maths test, and then a second test by an independent team. Step two. Match each child's two scores, and take the gap: official minus second. That works for 1,650 children. Step three. Compare the gaps. In schools with paper tests, it is plus 17 points. In schools with tablets, it is minus 3. The difference is 19.73, the same as the author's. Step four. Count groups, not children. Children in nearby schools are alike. Count every child alone, and the tablet result looks four times as sure as it is. Step five. Look at single schools. With tablets, 10 of 49 schools are more than 10 points too high. And 20 are more than 10 points too low. So a right average does not make every number right. Check both. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "mothers-should-work-less-video",
     "short": "“Mothers should work less”",
     "youtube": "",

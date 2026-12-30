@@ -156,3 +156,19 @@ r18-12,r18,2026-12-30,before,Wrong label,The guide said that a p-value of 0.14 c
 r18-13,r18,2026-12-30,before,Left out,The page and one LinkedIn text gave the headline without saying that it is about age 30 with a young child.,audit,Added.
 r18-14,r18,2026-12-30,before,Unclear,Step four of the guide video showed -2.6 hours without saying that it is for girls and boys together. The headline for girls is -2.6 too.,audit,Said on screen and in the text.
 r18-15,r18,2026-12-30,before,Wrong statement,The page said that we compared 10 papers. Most of them were not opened.,audit,Corrected.
+r20-01,r20,2026-12-30,before,Coding error,"Our first version lost 11 schools that are not in the school list, so some numbers of Table D1 did not match.",self,Fixed before the audit. All 651 numbers match.
+r20-02,r20,2026-12-30,before,Wrong statement,We logged an error that did not happen. Our note said that a planned check had used a wrong column. The column was right.,audit,"The note is corrected, and this row says what was wrong with it."
+r20-03,r20,2026-12-30,before,Left out,The planned checks looked at averages only. They did not ask how far off a single school is.,self,"Added after the results and labelled as added later: with tablets, single schools can still be far from the retest."
+r20-04,r20,2026-12-30,before,Rule missed,"The code held the number of one school, though our rule is to name none.",audit,Removed. The code reads it from the author's file.
+r20-05,r20,2026-12-30,before,Wrong statement,"We said that 47 groups and 115 schools have a second test. It is 45 and 113. Two pupils were matched to wrong schools, most likely through wrong pupil numbers.",audit,Corrected. The result without the two is given and is almost the same (19.71 against 19.73).
+r20-06,r20,2026-12-30,before,Left out,"We had found that tablet schools of one group are off in the same direction, but did not report it. It gives a second reading of our own theory test.",audit,"Added, with both readings."
+r20-07,r20,2026-12-30,before,Misleading wording,"We did not say that the copying seen by observers, and the point on ranks, come from another state, Madhya Pradesh.",audit,Corrected.
+r20-08,r20,2026-12-30,before,Left out,"Parts of four planned checks were missing from the write-up, for example that the share of odd classes depends on the random start of the method.",audit,Added.
+r20-09,r20,2026-12-30,before,Rule missed,"One count of schools below five was shown, though our notes said that none was.",audit,"Now written as fewer than 5, also in the output files."
+r20-10,r20,2026-12-30,before,Wrong statement,"We gave 2,443 schools for a result that uses 2,432.",audit,Corrected.
+r20-11,r20,2026-12-30,before,Wrong statement,We wrote that the second test took place in 120 schools. 120 were drawn and 117 took part. The first audit had passed the sentence.,audit,"Corrected in all texts, the video and the write-up."
+r20-12,r20,2026-12-30,before,Misleading wording,A card on the page said that it matters who gives the test. The study cannot separate the tablet from the person who brings it.,audit,Reworded.
+r20-13,r20,2026-12-30,before,Misleading wording,The video said that our own test of the theory says no. The result is weaker than that and has a second reading.,audit,"Now: speaks against it, with the second reading."
+r20-14,r20,2026-12-30,before,Left out,The bars of the paper schools did not say that the grey ones include a few schools that are too low.,audit,Added in the picture and the video.
+r20-15,r20,2026-12-30,before,Left out,Three texts named the tablets without the person from outside who brought them.,audit,Added.
+r20-16,r20,2026-12-30,before,Missing label,The guide video did not say that the look at single schools is ours and was added later.,audit,Added on screen.

@@ -652,5 +652,59 @@
    "What people who did not answer the second survey would have said.",
    "Which version of the AI model carried out the audit."
   ]
+ },
+ {
+  "id": "r20",
+  "slug": "school-scores-paper-or-tablet",
+  "ai": [
+   "Found 10 papers and chose this one. Most of the others were not opened. The theory was settled after reading the working paper and before opening the data.",
+   "Wrote and locked the identification file and the test plan before any regression.",
+   "Wrote all the code and ran every estimate.",
+   "Drafted the write-up, guide, posts and pictures.",
+   "Audited its own work in a separate session. The first check of the numbers and the write-up failed on eight points. All were fixed, and the second check passed."
+  ],
+  "human": [
+   "Varun set the steps and rules for this and later papers, and asked for them to run without approval up to publication.",
+   "No person chose the theory, the paper or the method.",
+   "No record shows a person changing a number."
+  ],
+  "checks": [
+   [
+    "Same AI, separate audit",
+    "Separate code for the main result and most checks, written after seeing ours; a rerun of all scripts; and every number in the write-up",
+    "Failed at first: the estimates were right, but eight statements, planned results or privacy points had to be fixed. We fixed them, and the second check passed."
+   ],
+   [
+    "Same AI, separate audit",
+    "Every number and claim in the post, the videos, the guide and the page",
+    "Passed on the second check. The first check failed on six points in the post, the picture, both videos, their texts, the guide and the page. All were fixed."
+   ],
+   [
+    "Varun",
+    "No check of the method or the numbers recorded",
+    "None"
+   ],
+   [
+    "Any other person",
+    "No check recorded",
+    "None"
+   ],
+   [
+    "Different AI",
+    "Not done",
+    "None"
+   ],
+   [
+    "Original author",
+    "Not contacted",
+    "None"
+   ]
+  ],
+  "gaps": [
+   "The journal's page. Our tools could not open it. We read the 2020 working paper through a web tool, with gaps.",
+   "Why pupils in paper schools also did better in the second test.",
+   "What happened in any single school.",
+   "Which version of the AI model carried out the audit."
+  ]
  }
 ]

@@ -1,0 +1,652 @@
+table,row,column,printed,ours,match
+2A,paper,1,28.48,28.47537,True
+2A,paper se,1,1.068,1.06803,True
+2A,paper,2,21.49,21.49012,True
+2A,paper se,2,1.026,1.02606,True
+2A,paper,3,28.55,28.54948,True
+2A,paper se,3,1.233,1.23337,True
+2A,paper,4,27.55,27.54953,True
+2A,paper se,4,0.985,0.98527,True
+2A,paper,5,20.94,20.94262,True
+2A,paper se,5,0.876,0.87565,True
+2A,paper,6,27.28,27.27945,True
+2A,paper se,6,1.073,1.07303,True
+2A,const,1,49.36,49.35822,True
+2A,const se,1,0.881,0.88079,True
+2A,const,2,56.88,56.87882,True
+2A,const se,2,0.831,0.83087,True
+2A,const,3,48.24,48.23557,True
+2A,const se,3,0.741,0.74093,True
+2A,const,4,49.67,49.66781,True
+2A,const se,4,0.443,0.44262,True
+2A,const,5,57.06,57.06277,True
+2A,const se,5,0.404,0.40381,True
+2A,const,6,48.66,48.65813,True
+2A,const se,6,0.402,0.402,True
+2A,n,1,37660.0,37660.0,True
+2A,n,2,37481.0,37481.0,True
+2A,n,3,37849.0,37849.0,True
+2A,n,4,37660.0,37660.0,True
+2A,n,5,37481.0,37481.0,True
+2A,n,6,37849.0,37849.0,True
+2A,r2,1,0.256,0.25619,True
+2A,r2,2,0.172,0.17234,True
+2A,r2,3,0.276,0.27571,True
+2A,r2,4,0.307,0.30703,True
+2A,r2,5,0.227,0.2267,True
+2A,r2,6,0.329,0.32926,True
+2B,paper,1,19.73,19.72741,True
+2B,paper se,1,4.412,4.41152,True
+2B,paper,2,15.99,15.98672,True
+2B,paper se,2,3.664,3.66352,True
+2B,paper,3,17.7,17.70007,True
+2B,paper se,3,2.911,2.91137,True
+2B,paper,4,20.36,20.36095,True
+2B,paper se,4,3.345,3.34528,True
+2B,paper,5,13.96,13.95618,True
+2B,paper se,5,2.771,2.77068,True
+2B,paper,6,18.22,18.22389,True
+2B,paper se,6,2.437,2.43705,True
+2B,const,1,-2.666,-2.66572,True
+2B,const se,1,4.292,4.29172,True
+2B,const,2,-4.152,-4.1523,True
+2B,const se,2,3.449,3.44907,True
+2B,const,3,-2.392,-2.39163,True
+2B,const se,3,2.315,2.3154,True
+2B,const,4,-2.96,-2.9602,True
+2B,const se,4,2.145,2.14533,True
+2B,const,5,-3.215,-3.21467,True
+2B,const se,5,1.744,1.74379,True
+2B,const,6,-2.647,-2.64659,True
+2B,const se,6,1.503,1.50293,True
+2B,n,1,1650.0,1650.0,True
+2B,n,2,1640.0,1640.0,True
+2B,n,3,1662.0,1662.0,True
+2B,n,4,1648.0,1648.0,True
+2B,n,5,1638.0,1638.0,True
+2B,n,6,1660.0,1660.0,True
+2B,r2,1,0.131,0.13114,True
+2B,r2,2,0.093,0.09287,True
+2B,r2,3,0.112,0.11227,True
+2B,r2,4,0.203,0.20281,True
+2B,r2,5,0.153,0.15317,True
+2B,r2,6,0.163,0.16294,True
+2C,paper,1,0.386,0.38587,True
+2C,paper se,1,0.0195,0.01951,True
+2C,paper,2,0.354,0.35393,True
+2C,paper se,2,0.0203,0.02028,True
+2C,paper,3,0.358,0.35783,True
+2C,paper se,3,0.0201,0.02006,True
+2C,paper,4,0.382,0.38171,True
+2C,paper se,4,0.0193,0.0193,True
+2C,paper,5,0.35,0.35026,True
+2C,paper se,5,0.0201,0.02009,True
+2C,paper,6,0.351,0.35148,True
+2C,paper se,6,0.0193,0.01926,True
+2C,const,1,0.0454,0.04537,True
+2C,const se,1,0.00735,0.00735,True
+2C,const,2,0.0519,0.05194,True
+2C,const se,2,0.00748,0.00748,True
+2C,const,3,0.0227,0.02267,True
+2C,const se,3,0.00508,0.00508,True
+2C,const,4,0.0467,0.04666,True
+2C,const se,4,0.00629,0.00629,True
+2C,const,5,0.0531,0.05308,True
+2C,const se,5,0.00604,0.00604,True
+2C,const,6,0.0246,0.02464,True
+2C,const se,6,0.0052,0.0052,True
+2C,n,1,2424.0,2424.0,True
+2C,n,2,2424.0,2424.0,True
+2C,n,3,2425.0,2425.0,True
+2C,n,4,2424.0,2424.0,True
+2C,n,5,2424.0,2424.0,True
+2C,n,6,2425.0,2425.0,True
+2C,r2,1,0.231,0.23119,True
+2C,r2,2,0.198,0.19771,True
+2C,r2,3,0.237,0.23675,True
+2C,r2,4,0.268,0.26782,True
+2C,r2,5,0.237,0.23686,True
+2C,r2,6,0.267,0.26728,True
+A1,paper,1,10.43,10.43493,True
+A1,paper se,1,2.813,2.81276,True
+A1,paper,2,7.611,7.61071,True
+A1,paper se,2,2.771,2.77114,True
+A1,paper,3,11.25,11.25311,True
+A1,paper se,3,3.866,3.86583,True
+A1,paper,4,12.45,12.45256,True
+A1,paper se,4,3.091,3.09123,True
+A1,paper,5,11.29,11.28897,True
+A1,paper se,5,2.361,2.36129,True
+A1,paper,6,10.1,10.10453,True
+A1,paper se,6,3.168,3.16804,True
+A1,const,1,51.34,51.33996,True
+A1,const se,1,2.2,2.19962,True
+A1,const,2,60.44,60.43582,True
+A1,const se,2,2.21,2.21049,True
+A1,const,3,52.41,52.41031,True
+A1,const se,3,2.608,2.60798,True
+A1,const,4,50.41,50.40897,True
+A1,const se,4,2.231,2.23136,True
+A1,const,5,58.74,58.73908,True
+A1,const se,5,1.924,1.92376,True
+A1,const,6,52.97,52.96965,True
+A1,const se,6,2.343,2.34292,True
+A1,n,1,1650.0,1650.0,True
+A1,n,2,1640.0,1640.0,True
+A1,n,3,1662.0,1662.0,True
+A1,n,4,1648.0,1648.0,True
+A1,n,5,1638.0,1638.0,True
+A1,n,6,1660.0,1660.0,True
+A1,r2,1,0.055,0.05532,True
+A1,r2,2,0.028,0.02789,True
+A1,r2,3,0.054,0.0543,True
+A1,r2,4,0.088,0.08843,True
+A1,r2,5,0.073,0.07253,True
+A1,r2,6,0.123,0.12305,True
+A2 math,tabletdata,1,-23.94,-23.93985,True
+A2 math,tabletdata se,1,1.021,1.02144,True
+A2 math,private,1,3.109,3.10916,True
+A2 math,private se,1,1.386,1.38607,True
+A2 math,privatetablet,1,-8.727,-8.72679,True
+A2 math,privatetablet se,1,1.701,1.70095,True
+A2 math,const,1,74.98,74.97526,True
+A2 math,const se,1,0.871,0.87108,True
+A2 math,n,1,37660.0,37660.0,True
+A2 math,r2,1,0.314,0.31378,True
+A2 math,pupil mean,1,0.448,0.44764,True
+A2 math,school mean,1,0.252,0.25158,True
+A2 math,tabletdata,2,-24.7,-24.70139,True
+A2 math,tabletdata se,2,1.109,1.10861,True
+A2 math,enrolment_g4,2,0.00202,0.00202,True
+A2 math,enrolment_g4 se,2,0.0172,0.01716,True
+A2 math,enrolmenttablet,2,-0.082,-0.08202,True
+A2 math,enrolmenttablet se,2,0.0225,0.0225,True
+A2 math,const,2,76.03,76.03136,True
+A2 math,const se,2,0.932,0.93213,True
+A2 math,n,2,37660.0,37660.0,True
+A2 math,r2,2,0.311,0.31139,True
+A2 math,pupil mean,2,33.73,33.72608,True
+A2 math,school mean,2,17.64,17.63843,True
+A2 math,tabletdata,3,-27.48,-27.47943,True
+A2 math,tabletdata se,3,1.259,1.25912,True
+A2 math,inspections,3,0.0587,0.05871,True
+A2 math,inspections se,3,0.109,0.10949,True
+A2 math,inspectionstablet,3,0.07,0.06997,True
+A2 math,inspectionstablet se,3,0.137,0.13743,True
+A2 math,const,3,75.69,75.69312,True
+A2 math,const se,3,0.94,0.94037,True
+A2 math,n,3,37660.0,37660.0,True
+A2 math,r2,3,0.307,0.30656,True
+A2 math,pupil mean,3,4.328,4.32783,True
+A2 math,school mean,3,5.023,5.02318,True
+A2 telugu,tabletdata,1,-17.39,-17.38762,True
+A2 telugu,tabletdata se,1,0.901,0.90057,True
+A2 telugu,private,1,2.688,2.68787,True
+A2 telugu,private se,1,1.261,1.26055,True
+A2 telugu,privatetablet,1,-7.834,-7.83368,True
+A2 telugu,privatetablet se,1,1.591,1.59132,True
+A2 telugu,const,1,76.92,76.9225,True
+A2 telugu,const se,1,0.738,0.73828,True
+A2 telugu,n,1,37481.0,37481.0,True
+A2 telugu,r2,1,0.226,0.22576,True
+A2 telugu,pupil mean,1,0.446,0.44649,True
+A2 telugu,school mean,1,0.253,0.25275,True
+A2 telugu,tabletdata,2,-17.86,-17.85853,True
+A2 telugu,tabletdata se,2,1.053,1.05263,True
+A2 telugu,enrolment_g4,2,-0.00125,-0.00125,True
+A2 telugu,enrolment_g4 se,2,0.0186,0.0186,True
+A2 telugu,enrolmenttablet,2,-0.0811,-0.08112,True
+A2 telugu,enrolmenttablet se,2,0.0231,0.02308,True
+A2 telugu,const,2,77.95,77.94777,True
+A2 telugu,const se,2,0.899,0.89947,True
+A2 telugu,n,2,37481.0,37481.0,True
+A2 telugu,r2,2,0.225,0.22479,True
+A2 telugu,pupil mean,2,33.61,33.61428,True
+A2 telugu,school mean,2,17.66,17.66257,True
+A2 telugu,tabletdata,3,-19.96,-19.96447,True
+A2 telugu,tabletdata se,3,1.143,1.14305,True
+A2 telugu,inspections,3,0.134,0.13405,True
+A2 telugu,inspections se,3,0.1,0.10027,True
+A2 telugu,inspectionstablet,3,-0.0551,-0.05514,True
+A2 telugu,inspectionstablet se,3,0.124,0.12437,True
+A2 telugu,const,3,77.12,77.11544,True
+A2 telugu,const se,3,0.861,0.86121,True
+A2 telugu,n,3,37481.0,37481.0,True
+A2 telugu,r2,3,0.219,0.21882,True
+A2 telugu,pupil mean,3,4.334,4.33428,True
+A2 telugu,school mean,3,5.022,5.02202,True
+A2 english,tabletdata,1,-24.31,-24.30625,True
+A2 english,tabletdata se,1,1.051,1.05074,True
+A2 english,private,1,6.214,6.21422,True
+A2 english,private se,1,1.596,1.59647,True
+A2 english,privatetablet,1,-3.209,-3.20864,True
+A2 english,privatetablet se,1,1.888,1.88844,True
+A2 english,const,1,73.57,73.57254,True
+A2 english,const se,1,0.873,0.87333,True
+A2 english,n,1,37849.0,37849.0,True
+A2 english,r2,1,0.311,0.31119,True
+A2 english,pupil mean,1,0.448,0.44781,True
+A2 english,school mean,1,0.255,0.25493,True
+A2 english,tabletdata,2,-24.38,-24.38041,True
+A2 english,tabletdata se,2,1.079,1.07868,True
+A2 english,enrolment_g4,2,0.0527,0.05272,True
+A2 english,enrolment_g4 se,2,0.0225,0.02246,True
+A2 english,enrolmenttablet,2,-0.0192,-0.01923,True
+A2 english,enrolmenttablet se,2,0.0245,0.02446,True
+A2 english,const,2,74.1,74.0973,True
+A2 english,const se,2,0.951,0.95146,True
+A2 english,n,2,37849.0,37849.0,True
+A2 english,r2,2,0.308,0.3083,True
+A2 english,pupil mean,2,33.82,33.81503,True
+A2 english,school mean,2,17.81,17.81468,True
+A2 english,tabletdata,3,-23.6,-23.60291,True
+A2 english,tabletdata se,3,1.226,1.22616,True
+A2 english,inspections,3,-0.0342,-0.0342,True
+A2 english,inspections se,3,0.0921,0.09208,True
+A2 english,inspectionstablet,3,-0.249,-0.24881,True
+A2 english,inspectionstablet se,3,0.113,0.11329,True
+A2 english,const,3,75.81,75.80714,True
+A2 english,const se,3,0.941,0.94126,True
+A2 english,n,3,37849.0,37849.0,True
+A2 english,r2,3,0.308,0.30769,True
+A2 english,pupil mean,3,4.342,4.34178,True
+A2 english,school mean,3,5.044,5.04403,True
+D1 math,type 1,class_meanscore,10.2,10.178730010986328,True
+D1 math,type 1,class_std,4.9,4.879220008850098,True
+D1 math,type 1,index_homogeneity,0.61,0.6148300170898438,True
+D1 math,type 1,non_response_rate,0.11,0.11386000365018845,True
+D1 math,type 1,share 0,2.24,2.23684,True
+D1 math,type 1,count 0,17.0,17.0,True
+D1 math,type 1,share 1,20.18,20.1791,True
+D1 math,type 1,count 1,338.0,338.0,True
+D1 math,type 1,share 2,14.58,14.57906,True
+D1 math,type 1,count 2,355.0,355.0,True
+D1 math,type 2,class_meanscore,16.3,16.262449264526367,True
+D1 math,type 2,class_std,4.0,3.950089931488037,True
+D1 math,type 2,index_homogeneity,0.38,0.3804300129413605,True
+D1 math,type 2,non_response_rate,0.11,0.11035999655723572,True
+D1 math,type 2,share 0,12.76,12.76316,True
+D1 math,type 2,count 0,97.0,97.0,True
+D1 math,type 2,share 1,9.13,9.13433,True
+D1 math,type 2,count 1,153.0,153.0,True
+D1 math,type 2,share 2,10.27,10.26694,True
+D1 math,type 2,count 2,250.0,250.0,True
+D1 math,type 3,class_meanscore,10.4,10.37654972076416,True
+D1 math,type 3,class_std,4.5,4.45596981048584,True
+D1 math,type 3,index_homogeneity,0.54,0.5433700084686279,True
+D1 math,type 3,non_response_rate,0.23,0.23114000260829926,True
+D1 math,type 3,share 0,2.5,2.5,True
+D1 math,type 3,count 0,19.0,19.0,True
+D1 math,type 3,share 1,6.21,6.20896,True
+D1 math,type 3,count 1,104.0,104.0,True
+D1 math,type 3,share 2,5.05,5.05133,True
+D1 math,type 3,count 2,123.0,123.0,True
+D1 math,type 4,class_meanscore,21.2,21.15604019165039,True
+D1 math,type 4,class_std,1.9,1.8821099996566772,True
+D1 math,type 4,index_homogeneity,0.14,0.13993999361991882,True
+D1 math,type 4,non_response_rate,0.02,0.018069999292492867,True
+D1 math,type 4,share 0,43.03,43.02632,True
+D1 math,type 4,count 0,327.0,327.0,True
+D1 math,type 4,share 1,4.54,4.53731,True
+D1 math,type 4,count 1,76.0,76.0,True
+D1 math,type 4,share 2,16.55,16.55031,True
+D1 math,type 4,count 2,403.0,403.0,True
+D1 math,type 5,class_meanscore,17.4,17.44244956970215,True
+D1 math,type 5,class_std,3.8,3.8183300495147705,True
+D1 math,type 5,index_homogeneity,0.33,0.33493998646736145,True
+D1 math,type 5,non_response_rate,0.03,0.028109999373555183,True
+D1 math,type 5,share 0,31.45,31.44737,True
+D1 math,type 5,count 0,239.0,239.0,True
+D1 math,type 5,share 1,15.58,15.58209,True
+D1 math,type 5,count 1,261.0,261.0,True
+D1 math,type 5,share 2,20.53,20.53388,True
+D1 math,type 5,count 2,500.0,500.0,True
+D1 math,type 6,class_meanscore,11.4,11.402079582214355,True
+D1 math,type 6,class_std,4.7,4.743239879608154,True
+D1 math,type 6,index_homogeneity,0.56,0.5598000288009644,True
+D1 math,type 6,non_response_rate,0.04,0.035610001534223557,True
+D1 math,type 6,share 0,8.03,8.02632,True
+D1 math,type 6,count 0,61.0,61.0,True
+D1 math,type 6,share 1,44.36,44.35821,True
+D1 math,type 6,count 1,743.0,743.0,True
+D1 math,type 6,share 2,33.02,33.01848,True
+D1 math,type 6,count 2,804.0,804.0,True
+D1 math,all,class_meanscore,14.5,14.525569915771484,True
+D1 math,all,class_std,4.0,4.003680229187012,True
+D1 math,all,index_homogeneity,0.43,0.43292000889778137,True
+D1 math,all,non_response_rate,0.06,0.06013000011444092,True
+D1 math,all,share 0,100.0,100.0,True
+D1 math,all,count 0,760.0,760.0,True
+D1 math,all,share 1,100.0,100.0,True
+D1 math,all,count 1,1675.0,1675.0,True
+D1 math,all,share 2,100.0,100.0,True
+D1 math,all,count 2,2435.0,2435.0,True
+D1 telugu,type 1,class_meanscore,12.5,12.484550476074219,True
+D1 telugu,type 1,class_std,5.6,5.601970195770264,True
+D1 telugu,type 1,index_homogeneity,0.52,0.5242099761962891,True
+D1 telugu,type 1,non_response_rate,0.19,0.18920999765396118,True
+D1 telugu,type 1,share 0,3.29,3.28947,True
+D1 telugu,type 1,count 0,25.0,25.0,True
+D1 telugu,type 1,share 1,9.79,9.79104,True
+D1 telugu,type 1,count 1,164.0,164.0,True
+D1 telugu,type 1,share 2,7.76,7.76181,True
+D1 telugu,type 1,count 2,189.0,189.0,True
+D1 telugu,type 2,class_meanscore,18.6,18.641490936279297,True
+D1 telugu,type 2,class_std,3.3,3.276979923248291,True
+D1 telugu,type 2,index_homogeneity,0.27,0.27257999777793884,True
+D1 telugu,type 2,non_response_rate,0.02,0.02345000021159649,True
+D1 telugu,type 2,share 0,33.16,33.15789,True
+D1 telugu,type 2,count 0,252.0,252.0,True
+D1 telugu,type 2,share 1,15.46,15.46269,True
+D1 telugu,type 2,count 1,259.0,259.0,True
+D1 telugu,type 2,share 2,20.99,20.98563,True
+D1 telugu,type 2,count 2,511.0,511.0,True
+D1 telugu,type 3,class_meanscore,11.1,11.073060035705566,True
+D1 telugu,type 3,class_std,4.8,4.83119010925293,True
+D1 telugu,type 3,index_homogeneity,0.6,0.5992900133132935,True
+D1 telugu,type 3,non_response_rate,0.06,0.05542000010609627,True
+D1 telugu,type 3,share 0,3.29,3.28947,True
+D1 telugu,type 3,count 0,25.0,25.0,True
+D1 telugu,type 3,share 1,31.28,31.28358,True
+D1 telugu,type 3,count 1,524.0,524.0,True
+D1 telugu,type 3,share 2,22.55,22.5462,True
+D1 telugu,type 3,count 2,549.0,549.0,True
+D1 telugu,type 4,class_meanscore,21.3,21.34556007385254,True
+D1 telugu,type 4,class_std,1.5,1.4974299669265747,True
+D1 telugu,type 4,index_homogeneity,0.11,0.10611999779939651,True
+D1 telugu,type 4,non_response_rate,0.01,0.009019999764859676,True
+D1 telugu,type 4,share 0,40.66,40.65789,True
+D1 telugu,type 4,count 0,309.0,309.0,True
+D1 telugu,type 4,share 1,5.19,5.19403,True
+D1 telugu,type 4,count 1,87.0,87.0,True
+D1 telugu,type 4,share 2,16.26,16.26283,True
+D1 telugu,type 4,count 2,396.0,396.0,True
+D1 telugu,type 5,class_meanscore,14.7,14.68047046661377,True
+D1 telugu,type 5,class_std,4.5,4.48222017288208,True
+D1 telugu,type 5,index_homogeneity,0.46,0.4582200050354004,True
+D1 telugu,type 5,non_response_rate,0.02,0.020509999245405197,True
+D1 telugu,type 5,share 0,10.79,10.78947,True
+D1 telugu,type 5,count 0,82.0,82.0,True
+D1 telugu,type 5,share 1,25.07,25.07463,True
+D1 telugu,type 5,count 1,420.0,420.0,True
+D1 telugu,type 5,share 2,20.62,20.61602,True
+D1 telugu,type 5,count 2,502.0,502.0,True
+D1 telugu,type 6,class_meanscore,16.2,16.169950485229492,True
+D1 telugu,type 6,class_std,4.7,4.748410224914551,True
+D1 telugu,type 6,index_homogeneity,0.4,0.40031999349594116,True
+D1 telugu,type 6,non_response_rate,0.09,0.09021999686956406,True
+D1 telugu,type 6,share 0,8.82,8.81579,True
+D1 telugu,type 6,count 0,67.0,67.0,True
+D1 telugu,type 6,share 1,13.19,13.19403,True
+D1 telugu,type 6,count 1,221.0,221.0,True
+D1 telugu,type 6,share 2,11.83,11.82752,True
+D1 telugu,type 6,count 2,288.0,288.0,True
+D1 telugu,all,class_meanscore,15.8,15.788040161132812,True
+D1 telugu,all,class_std,3.9,3.940959930419922,True
+D1 telugu,all,index_homogeneity,0.39,0.39208000898361206,True
+D1 telugu,all,non_response_rate,0.05,0.04847000166773796,True
+D1 telugu,all,share 0,100.0,100.0,True
+D1 telugu,all,count 0,760.0,760.0,True
+D1 telugu,all,share 1,100.0,100.0,True
+D1 telugu,all,count 1,1675.0,1675.0,True
+D1 telugu,all,share 2,100.0,100.0,True
+D1 telugu,all,count 2,2435.0,2435.0,True
+D1 english,type 1,class_meanscore,9.0,9.039520263671875,True
+D1 english,type 1,class_std,4.3,4.308390140533447,True
+D1 english,type 1,index_homogeneity,0.62,0.6198899745941162,True
+D1 english,type 1,non_response_rate,0.09,0.0941699966788292,True
+D1 english,type 1,share 0,2.37,2.36842,True
+D1 english,type 1,count 0,18.0,18.0,True
+D1 english,type 1,share 1,20.64,20.64439,True
+D1 english,type 1,count 1,346.0,346.0,True
+D1 english,type 1,share 2,14.94,14.94253,True
+D1 english,type 1,count 2,364.0,364.0,True
+D1 english,type 2,class_meanscore,13.4,13.433560371398926,True
+D1 english,type 2,class_std,4.6,4.563660144805908,True
+D1 english,type 2,index_homogeneity,0.48,0.478549987077713,True
+D1 english,type 2,non_response_rate,0.04,0.03568999841809273,True
+D1 english,type 2,share 0,14.34,14.34211,True
+D1 english,type 2,count 0,109.0,109.0,True
+D1 english,type 2,share 1,23.63,23.62768,True
+D1 english,type 2,count 1,396.0,396.0,True
+D1 english,type 2,share 2,20.73,20.73071,True
+D1 english,type 2,count 2,505.0,505.0,True
+D1 english,type 3,class_meanscore,17.7,17.741649627685547,True
+D1 english,type 3,class_std,3.7,3.73088002204895,True
+D1 english,type 3,index_homogeneity,0.31,0.3069300055503845,True
+D1 english,type 3,non_response_rate,0.03,0.02563999965786934,True
+D1 english,type 3,share 0,35.0,35.0,True
+D1 english,type 3,count 0,266.0,266.0,True
+D1 english,type 3,share 1,12.23,12.2315,True
+D1 english,type 3,count 1,205.0,205.0,True
+D1 english,type 3,share 2,19.33,19.33498,True
+D1 english,type 3,count 2,471.0,471.0,True
+D1 english,type 4,class_meanscore,21.2,21.21731948852539,True
+D1 english,type 4,class_std,1.5,1.5481699705123901,True
+D1 english,type 4,index_homogeneity,0.11,0.11243999749422073,True
+D1 english,type 4,non_response_rate,0.01,0.009519999846816063,True
+D1 english,type 4,share 0,37.89,37.89474,True
+D1 english,type 4,count 0,288.0,288.0,True
+D1 english,type 4,share 1,2.27,2.2673,True
+D1 english,type 4,count 1,38.0,38.0,True
+D1 english,type 4,share 2,13.38,13.38259,True
+D1 english,type 4,count 2,326.0,326.0,True
+D1 english,type 5,class_meanscore,13.3,13.292969703674316,True
+D1 english,type 5,class_std,6.3,6.285329818725586,True
+D1 english,type 5,index_homogeneity,0.47,0.47154998779296875,True
+D1 english,type 5,non_response_rate,0.15,0.1526300013065338,True
+D1 english,type 5,share 0,6.84,6.84211,True
+D1 english,type 5,count 0,52.0,52.0,True
+D1 english,type 5,share 1,9.25,9.24821,True
+D1 english,type 5,count 1,155.0,155.0,True
+D1 english,type 5,share 2,8.5,8.49754,True
+D1 english,type 5,count 2,207.0,207.0,True
+D1 english,type 6,class_meanscore,9.1,9.093299865722656,True
+D1 english,type 6,class_std,2.8,2.766129970550537,True
+D1 english,type 6,index_homogeneity,0.57,0.567110002040863,True
+D1 english,type 6,non_response_rate,0.03,0.028349999338388443,True
+D1 english,type 6,share 0,3.55,3.55263,True
+D1 english,type 6,count 0,27.0,27.0,True
+D1 english,type 6,share 1,31.98,31.98091,True
+D1 english,type 6,count 1,536.0,536.0,True
+D1 english,type 6,share 2,23.11,23.11166,True
+D1 english,type 6,count 2,563.0,563.0,True
+D1 english,all,class_meanscore,13.6,13.636560440063477,True
+D1 english,all,class_std,3.7,3.691809892654419,True
+D1 english,all,index_homogeneity,0.44,0.4373599886894226,True
+D1 english,all,non_response_rate,0.05,0.04721999913454056,True
+D1 english,all,share 0,100.0,100.0,True
+D1 english,all,count 0,760.0,760.0,True
+D1 english,all,share 1,100.0,100.0,True
+D1 english,all,count 1,1676.0,1676.0,True
+D1 english,all,share 2,100.0,100.0,True
+D1 english,all,count 2,2436.0,2436.0,True
+1,Class4_total,tablet 1,18.08,18.08012,True
+1,Class4_total,paper 1,17.11,17.11326,True
+1,Class4_total,diff 1,0.97,0.96686,True
+1,Class4_total,diff se 1,1.34,1.33586,True
+1,Primary_total,tablet 1,88.51,88.51395,True
+1,Primary_total,paper 1,84.82,84.81725,True
+1,Primary_total,diff 1,3.7,3.6967,True
+1,Primary_total,diff se 1,6.41,6.41233,True
+1,govt,tablet 1,0.8,0.79881,True
+1,govt,paper 1,0.8,0.80438,True
+1,govt,diff 1,-0.01,-0.00556,True
+1,govt,diff se 1,0.05,0.04679,True
+1,private,tablet 1,0.2,0.20119,True
+1,private,paper 1,0.2,0.19562,True
+1,private,diff 1,0.01,0.00556,True
+1,private,diff se 1,0.05,0.04679,True
+1,rural,tablet 1,0.86,0.86231,True
+1,rural,paper 1,0.85,0.84685,True
+1,rural,diff 1,0.02,0.01547,True
+1,rural,diff se 1,0.07,0.06848,True
+1,eng,tablet 1,0.17,0.16558,True
+1,eng,paper 1,0.18,0.18147,True
+1,eng,diff 1,-0.02,-0.01589,True
+1,eng,diff se 1,0.05,0.05096,True
+1,tel,tablet 1,0.83,0.83442,True
+1,tel,paper 1,0.82,0.81853,True
+1,tel,diff 1,0.02,0.01589,True
+1,tel,diff se 1,0.05,0.05096,True
+1,rooms,tablet 1,3.6,3.60059,True
+1,rooms,paper 1,3.49,3.48649,True
+1,rooms,diff 1,0.11,0.11411,True
+1,rooms,diff se 1,0.16,0.16475,True
+1,toilets,tablet 1,2.93,2.93472,True
+1,toilets,paper 1,2.73,2.73359,True
+1,toilets,diff 1,0.2,0.20113,True
+1,toilets,diff se 1,0.18,0.17926,True
+1,elec,tablet 1,0.98,0.98338,True
+1,elec,paper 1,0.98,0.97941,True
+1,elec,diff 1,0.0,0.00397,True
+1,elec,diff se 1,0.01,0.00654,True
+1,hm,tablet 1,0.24,0.23501,True
+1,hm,paper 1,0.24,0.2381,True
+1,hm,diff 1,-0.0,-0.00308,True
+1,hm,diff se 1,0.04,0.03954,True
+1,play,tablet 1,0.57,0.57033,True
+1,play,paper 1,0.57,0.574,True
+1,play,diff 1,-0.0,-0.00368,True
+1,play,diff se 1,0.03,0.03291,True
+1,nowall,tablet 1,0.45,0.45282,True
+1,nowall,paper 1,0.47,0.46847,True
+1,nowall,diff 1,-0.02,-0.01565,True
+1,nowall,diff se 1,0.03,0.03498,True
+1,brc,tablet 1,1.92,1.92404,True
+1,brc,paper 1,1.91,1.90734,True
+1,brc,diff 1,0.02,0.0167,True
+1,brc,diff se 1,0.2,0.2008,True
+1,crc,tablet 1,3.16,3.1638,True
+1,crc,paper 1,3.06,3.05663,True
+1,crc,diff 1,0.11,0.10717,True
+1,crc,diff se 1,0.37,0.3675,True
+1,schools,tablet 1,1685.0,1685.0,True
+1,schools,paper 1,777.0,777.0,True
+1,schools,all 1,2462.0,2462.0,True
+1,Class4_total,tablet 2,17.94,17.94274,True
+1,Class4_total,paper 2,17.4,17.40495,True
+1,Class4_total,diff 2,0.54,0.53779,True
+1,Class4_total,diff se 2,1.31,1.31493,True
+1,Primary_total,tablet 2,88.03,88.03483,True
+1,Primary_total,paper 2,85.83,85.83073,True
+1,Primary_total,diff 2,2.2,2.2041,True
+1,Primary_total,diff se 2,6.32,6.31692,True
+1,govt,tablet 2,0.8,0.80342,True
+1,govt,paper 2,0.79,0.79427,True
+1,govt,diff 2,0.01,0.00915,True
+1,govt,diff se 2,0.05,0.04547,True
+1,private,tablet 2,0.2,0.19658,True
+1,private,paper 2,0.21,0.20573,True
+1,private,diff 2,-0.01,-0.00915,True
+1,private,diff se 2,0.05,0.04547,True
+1,rural,tablet 2,0.86,0.86187,True
+1,rural,paper 2,0.85,0.84766,True
+1,rural,diff 2,0.01,0.01421,True
+1,rural,diff se 2,0.07,0.06641,True
+1,eng,tablet 2,0.16,0.16411,True
+1,eng,paper 2,0.18,0.1849,True
+1,eng,diff 2,-0.02,-0.02079,True
+1,eng,diff se 2,0.05,0.05033,True
+1,tel,tablet 2,0.84,0.83589,True
+1,tel,paper 2,0.82,0.8151,True
+1,tel,diff 2,0.02,0.02079,True
+1,tel,diff se 2,0.05,0.05033,True
+1,rooms,tablet 2,3.62,3.61688,True
+1,rooms,paper 2,3.45,3.44922,True
+1,rooms,diff 2,0.17,0.16766,True
+1,rooms,diff se 2,0.16,0.15983,True
+1,toilets,tablet 2,2.9,2.89906,True
+1,toilets,paper 2,2.81,2.8099,True
+1,toilets,diff 2,0.09,0.08916,True
+1,toilets,diff se 2,0.18,0.18203,True
+1,elec,tablet 2,0.98,0.98465,True
+1,elec,paper 2,0.98,0.97656,True
+1,elec,diff 2,0.01,0.00809,True
+1,elec,diff se 2,0.01,0.00672,True
+1,hm,tablet 2,0.23,0.22845,True
+1,hm,paper 2,0.25,0.2526,True
+1,hm,diff 2,-0.02,-0.02415,True
+1,hm,diff se 2,0.04,0.038,True
+1,play,tablet 2,0.56,0.56375,True
+1,play,paper 2,0.59,0.58854,True
+1,play,diff 2,-0.02,-0.02479,True
+1,play,diff se 2,0.03,0.03206,True
+1,nowall,tablet 2,0.46,0.4575,True
+1,nowall,paper 2,0.46,0.45833,True
+1,nowall,diff 2,-0.0,-0.00084,True
+1,nowall,diff se 2,0.04,0.0355,True
+1,brc,tablet 2,1.93,1.93034,True
+1,brc,paper 2,1.89,1.89323,True
+1,brc,diff 2,0.04,0.03711,True
+1,brc,diff se 2,0.2,0.20489,True
+1,crc,tablet 2,3.2,3.19953,True
+1,crc,paper 2,2.98,2.97656,True
+1,crc,diff 2,0.22,0.22297,True
+1,crc,diff se 2,0.36,0.36398,True
+1,schools,tablet 2,1694.0,1694.0,True
+1,schools,paper 2,768.0,768.0,True
+1,schools,all 2,2462.0,2462.0,True
+1,Class4_total,tablet 3,20.22,20.21667,True
+1,Class4_total,paper 3,18.22,18.21667,True
+1,Class4_total,diff 3,2.0,2.0,True
+1,Class4_total,diff se 3,3.71,3.70585,True
+1,Primary_total,tablet 3,102.17,102.16667,True
+1,Primary_total,paper 3,96.18,96.18333,True
+1,Primary_total,diff 3,5.98,5.98333,True
+1,Primary_total,diff se 3,19.72,19.72393,True
+1,govt,tablet 3,0.58,0.58333,True
+1,govt,paper 3,0.58,0.58333,True
+1,govt,diff 3,0.0,0.0,True
+1,govt,diff se 3,0.13,0.13372,True
+1,private,tablet 3,0.42,0.41667,True
+1,private,paper 3,0.42,0.41667,True
+1,private,diff 3,0.0,0.0,True
+1,private,diff se 3,0.13,0.13372,True
+1,rural,tablet 3,0.77,0.76667,True
+1,rural,paper 3,0.87,0.86667,True
+1,rural,diff 3,-0.1,-0.1,True
+1,rural,diff se 3,0.13,0.13269,True
+1,eng,tablet 3,0.27,0.26667,True
+1,eng,paper 3,0.4,0.4,True
+1,eng,diff 3,-0.13,-0.13333,True
+1,eng,diff se 3,0.13,0.12761,True
+1,tel,tablet 3,0.73,0.73333,True
+1,tel,paper 3,0.6,0.6,True
+1,tel,diff 3,0.13,0.13333,True
+1,tel,diff se 3,0.13,0.12761,True
+1,rooms,tablet 3,3.67,3.66667,True
+1,rooms,paper 3,3.87,3.86667,True
+1,rooms,diff 3,-0.2,-0.2,True
+1,rooms,diff se 3,0.49,0.49396,True
+1,toilets,tablet 3,3.33,3.33333,True
+1,toilets,paper 3,2.83,2.83333,True
+1,toilets,diff 3,0.5,0.5,True
+1,toilets,diff se 3,0.53,0.52762,True
+1,elec,tablet 3,0.97,0.96667,True
+1,elec,paper 3,0.98,0.98333,True
+1,elec,diff 3,-0.02,-0.01667,True
+1,elec,diff se 3,0.03,0.0278,True
+1,hm,tablet 3,0.38,0.38333,True
+1,hm,paper 3,0.35,0.35,True
+1,hm,diff 3,0.03,0.03333,True
+1,hm,diff se 3,0.11,0.10645,True
+1,play,tablet 3,0.62,0.61667,True
+1,play,paper 3,0.7,0.7,True
+1,play,diff 3,-0.08,-0.08333,True
+1,play,diff se 3,0.09,0.08931,True
+1,nowall,tablet 3,0.42,0.41667,True
+1,nowall,paper 3,0.47,0.46667,True
+1,nowall,diff 3,-0.05,-0.05,True
+1,nowall,diff se 3,0.1,0.10168,True
+1,brc,tablet 3,1.92,1.91667,True
+1,brc,paper 3,1.52,1.51667,True
+1,brc,diff 3,0.4,0.4,True
+1,brc,diff se 3,0.53,0.53027,True
+1,crc,tablet 3,2.98,2.98333,True
+1,crc,paper 3,2.27,2.26667,True
+1,crc,diff 3,0.72,0.71667,True
+1,crc,diff se 3,0.85,0.84585,True
+1,schools,tablet 3,60.0,60.0,True
+1,schools,paper 3,60.0,60.0,True
+1,schools,all 3,120.0,120.0,True

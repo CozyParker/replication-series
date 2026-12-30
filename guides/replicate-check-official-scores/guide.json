@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-check-official-scores",
+  "title": "How to check an official number with a second measurement",
+  "short": "Is the official number true?",
+  "facts": "Five steps, four small files, one short script",
+  "main_trap": "A right average can hide single numbers that are far off, in both directions.",
+  "summary": "In India, an independent team tested children again after the official school test. Match the two scores on your own computer, and see how far you can trust the official one. You need a download of 57 MB (megabytes) and about 45 lines of Python.",
+  "data_url": "https://zenodo.org/records/10727363",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

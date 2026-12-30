@@ -1,0 +1,32 @@
+what,b,se,lo,hi,n,groups,n2,p
+matched pupils whose official school was not drawn,2.0,,,,,,,
+math: main result without them,19.7059,4.4185,10.8011,28.6107,1648.0,45.0,,
+telugu: main result without them,15.984,3.6708,8.586,23.3819,1638.0,45.0,,
+english: main result without them,17.6894,2.9151,11.8143,23.5645,1660.0,45.0,,
+schools and groups without them,113.0,,,,17.0,45.0,28.0,
+"paper schools: retest rows without a number, in schools with none at all",50.0,,,,fewer than 5,,1064.0,
+"tablet schools: retest rows without a number, in schools with none at all",0.0,,,,fewer than 5,,1098.0,
+ap_paper_pooled: rows,12753.0,,,,,,,
+ap_tablet_pooled: rows,26215.0,,,,,,,
+"math, paper schools: likeness of the error within groups",-0.0016,,,,46.0,14.0,,0.4755
+"math, tablet schools: likeness of the error within groups",0.3406,,,,36.0,11.0,,0.0252
+"math, paper schools: likeness of the retest within groups",0.1473,,,,46.0,14.0,,0.1486
+"math, tablet schools: likeness of the retest within groups",0.2798,,,,36.0,11.0,,0.05
+"math, paper schools: likeness of the official within groups",0.0267,,,,46.0,14.0,,0.402
+"math, tablet schools: likeness of the official within groups",0.3824,,,,36.0,11.0,,0.0127
+"telugu, paper schools: likeness of the error within groups",-0.0256,,,,46.0,14.0,,0.5485
+"telugu, tablet schools: likeness of the error within groups",0.5413,,,,36.0,11.0,,0.0005
+"telugu, paper schools: likeness of the retest within groups",0.1727,,,,46.0,14.0,,0.1157
+"telugu, tablet schools: likeness of the retest within groups",0.1868,,,,36.0,11.0,,0.1272
+"telugu, paper schools: likeness of the official within groups",0.0711,,,,46.0,14.0,,0.2824
+"telugu, tablet schools: likeness of the official within groups",0.3643,,,,36.0,11.0,,0.017
+"english, paper schools: likeness of the error within groups",-0.0731,,,,46.0,14.0,,0.6823
+"english, tablet schools: likeness of the error within groups",0.2965,,,,38.0,12.0,,0.0353
+"english, paper schools: likeness of the retest within groups",0.0859,,,,46.0,14.0,,0.2562
+"english, tablet schools: likeness of the retest within groups",0.0547,,,,38.0,12.0,,0.3467
+"english, paper schools: likeness of the official within groups",-0.0121,,,,46.0,14.0,,0.4971
+"english, tablet schools: likeness of the official within groups",0.2273,,,,38.0,12.0,,0.0829
+"math: six groups, 100 single starts, paper classes flagged, percent",36.1842,,32.8947,43.0263,,,,
+"telugu: six groups, 100 single starts, paper classes flagged, percent",40.7895,,38.0263,51.4474,,,,
+"english: six groups, 100 single starts, paper classes flagged, percent",38.0263,,36.5789,38.5526,,,,
+T1: one-sided share doubled,0.0289,,,,,,,0.0672
