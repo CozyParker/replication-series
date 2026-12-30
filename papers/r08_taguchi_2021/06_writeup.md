@@ -63,6 +63,8 @@ OLS on logs compares typical projects and gives a gap of about 91%. PPML on doll
 - **Counting each project once.** Some projects are recorded in several years. With one record per project, the gap is 29%, not 24%. Repeated Brazilian records drove our first replication. They do not drive this one. If each country's own average is removed as well, the gap is 25% and the p-value is 0.11.
 - **Leaving out one country at a time.** The estimate changes little, from 0.169 to 0.282, but its precision does. The p-value is above 0.05 in 73 of the 120 runs.
 - **Adding sector and contract type.** The estimate is 0.279 (p = 0.007).
+- **Including very small projects.** The main sample keeps projects of at least USD 1 million. With the smaller ones included, there are 7,594 records and the estimate is 0.219 instead of 0.212 (p = 0.04).
+- **A second way to get the p-value.** For the log version by OLS, we also ran a wild cluster bootstrap, a method that re-draws the data by country. The p-value is 0.0001, so the gap on logs stays significant.
 
 ### An extension we tested
 We asked whether development banks matter more where local banks lend little. We fixed the test in writing before running any regression. In 6,315 projects from 114 countries, the size gap does not shrink as private credit deepens. It grows (+0.069 per 10 points of credit, p = 0.003), and that growth comes from China. Without China it is 0.015 (p = 0.67). Within countries over time there is no clear change (p = 0.49). The idea is not supported in this data. This does not show that it is false.
