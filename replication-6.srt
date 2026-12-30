@@ -1,0 +1,211 @@
+1
+00:00:00,500 --> 00:00:01,820
+Four maps of India.
+
+2
+00:00:01,820 --> 00:00:03,260
+One shows old battles.
+
+3
+00:00:03,260 --> 00:00:04,371
+Three are random.
+
+4
+00:00:04,541 --> 00:00:06,421
+Random maps can fool a study.
+
+5
+00:00:06,421 --> 00:00:07,541
+So how sure can we be
+
+6
+00:00:07,541 --> 00:00:08,571
+of a real one?
+
+7
+00:00:08,991 --> 00:00:10,071
+War destroys.
+
+8
+00:00:10,071 --> 00:00:11,351
+But a ruler under threat
+
+9
+00:00:11,351 --> 00:00:12,311
+also builds.
+
+10
+00:00:12,311 --> 00:00:14,311
+Taxes, officials, an army.
+
+11
+00:00:14,311 --> 00:00:15,885
+These can outlast the war.
+
+12
+00:00:16,055 --> 00:00:17,215
+So a study asked:
+
+13
+00:00:17,215 --> 00:00:18,735
+are districts near old battles
+
+14
+00:00:18,735 --> 00:00:19,657
+richer today?
+
+15
+00:00:20,077 --> 00:00:21,237
+It counts land battles
+
+16
+00:00:21,237 --> 00:00:24,917
+from the year 1000 to 1757.
+
+17
+00:00:24,917 --> 00:00:26,757
+Then it measures light at night,
+
+18
+00:00:26,757 --> 00:00:27,991
+seen from space.
+
+19
+00:00:28,161 --> 00:00:29,161
+It compares districts
+
+20
+00:00:29,161 --> 00:00:30,281
+of the same state,
+
+21
+00:00:30,281 --> 00:00:32,341
+with equal population density.
+
+22
+00:00:32,761 --> 00:00:34,401
+We ran it with our own code.
+
+23
+00:00:34,401 --> 00:00:36,961
+The study says 1.465.
+
+24
+00:00:36,961 --> 00:00:39,056
+We get 1.465.
+
+25
+00:00:39,226 --> 00:00:40,546
+Districts near more battles
+
+26
+00:00:40,546 --> 00:00:41,598
+are brighter today.
+
+27
+00:00:42,018 --> 00:00:43,365
+Now the random maps.
+
+28
+00:00:43,365 --> 00:00:44,778
+Neighbours look alike,
+
+29
+00:00:44,778 --> 00:00:46,058
+so many smooth patterns
+
+30
+00:00:46,058 --> 00:00:47,178
+can look important.
+
+31
+00:00:47,178 --> 00:00:48,378
+We drew two thousand,
+
+32
+00:00:48,378 --> 00:00:49,939
+and ran the same test.
+
+33
+00:00:50,109 --> 00:00:51,589
+About one in five passed.
+
+34
+00:00:51,589 --> 00:00:53,028
+It should be one in twenty.
+
+35
+00:00:53,198 --> 00:00:54,118
+But the real map
+
+36
+00:00:54,118 --> 00:00:55,953
+beat 99% of them.
+
+37
+00:00:56,373 --> 00:00:57,533
+Two weak spots.
+
+38
+00:00:57,533 --> 00:00:58,893
+Leave out Uttar Pradesh,
+
+39
+00:00:58,893 --> 00:01:00,013
+and almost half of the link
+
+40
+00:01:00,013 --> 00:01:00,754
+is gone.
+
+41
+00:01:00,924 --> 00:01:02,084
+And in the strictest test,
+
+42
+00:01:02,084 --> 00:01:03,364
+which counts whole states,
+
+43
+00:01:03,364 --> 00:01:04,884
+it no longer passes.
+
+44
+00:01:04,884 --> 00:01:06,498
+The authors say so too.
+
+45
+00:01:06,918 --> 00:01:07,758
+So did war make
+
+46
+00:01:07,758 --> 00:01:09,198
+these places richer?
+
+47
+00:01:09,198 --> 00:01:10,398
+We cannot say.
+
+48
+00:01:10,398 --> 00:01:11,518
+Battles may have been fought
+
+49
+00:01:11,518 --> 00:01:12,558
+near places that were
+
+50
+00:01:12,558 --> 00:01:13,641
+already settled.
+
+51
+00:01:14,161 --> 00:01:15,721
+The full write-up, the code,
+
+52
+00:01:15,721 --> 00:01:16,521
+and every limit
+
+53
+00:01:16,521 --> 00:01:17,711
+are on our website.

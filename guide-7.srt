@@ -1,0 +1,151 @@
+1
+00:00:00,500 --> 00:00:02,380
+You find a gap between two groups.
+
+2
+00:00:02,380 --> 00:00:03,420
+Could it be luck?
+
+3
+00:00:03,420 --> 00:00:04,140
+Here is a test
+
+4
+00:00:04,140 --> 00:00:05,341
+you can do yourself.
+
+5
+00:00:05,511 --> 00:00:06,511
+Five short steps,
+
+6
+00:00:06,511 --> 00:00:07,961
+with two small files.
+
+7
+00:00:08,381 --> 00:00:09,141
+Step one.
+
+8
+00:00:09,141 --> 00:00:11,061
+Get the paper and the data.
+
+9
+00:00:11,061 --> 00:00:12,581
+The study asks if women
+
+10
+00:00:12,581 --> 00:00:14,101
+on reserved seats have less say
+
+11
+00:00:14,101 --> 00:00:15,484
+in their village council.
+
+12
+00:00:15,654 --> 00:00:16,494
+The number to match
+
+13
+00:00:16,494 --> 00:00:19,173
+is minus 0.105.
+
+14
+00:00:19,593 --> 00:00:21,713
+Step two. One number per village.
+
+15
+00:00:21,713 --> 00:00:23,873
+About six people answered in each.
+
+16
+00:00:23,873 --> 00:00:25,553
+They judge the same president,
+
+17
+00:00:25,553 --> 00:00:27,083
+so average them first.
+
+18
+00:00:27,503 --> 00:00:29,383
+Step three. Match the number.
+
+19
+00:00:29,383 --> 00:00:32,583
+The paper says minus 0.105.
+
+20
+00:00:32,583 --> 00:00:35,226
+We get minus 0.105.
+
+21
+00:00:35,646 --> 00:00:37,526
+Step four. Draw the lot again.
+
+22
+00:00:37,526 --> 00:00:38,726
+Shuffle which villages
+
+23
+00:00:38,726 --> 00:00:39,846
+have the reserved seat,
+
+24
+00:00:39,846 --> 00:00:40,966
+and measure the gap.
+
+25
+00:00:40,966 --> 00:00:42,776
+Do it ten thousand times.
+
+26
+00:00:42,946 --> 00:00:44,426
+Only two draws were as large
+
+27
+00:00:44,426 --> 00:00:45,626
+as the real gap.
+
+28
+00:00:45,626 --> 00:00:47,728
+So luck is a poor explanation.
+
+29
+00:00:48,148 --> 00:00:49,068
+Step five.
+
+30
+00:00:49,068 --> 00:00:50,668
+Ask who is being compared.
+
+31
+00:00:50,668 --> 00:00:52,348
+Women who won without a quota
+
+32
+00:00:52,348 --> 00:00:53,468
+get about the same score
+
+33
+00:00:53,468 --> 00:00:55,427
+as women on reserved seats.
+
+34
+00:00:55,847 --> 00:00:57,407
+So luck is unlikely.
+
+35
+00:00:57,407 --> 00:00:58,527
+But that does not tell you
+
+36
+00:00:58,527 --> 00:00:59,660
+the real cause.
+
+37
+00:01:00,180 --> 00:01:01,740
+The full guide, with all the code,
+
+38
+00:01:01,740 --> 00:01:02,995
+is on our website.

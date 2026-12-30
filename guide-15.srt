@@ -1,0 +1,135 @@
+1
+00:00:00,500 --> 00:00:02,460
+A lot put people into two groups.
+
+2
+00:00:02,460 --> 00:00:03,900
+Now the groups differ.
+
+3
+00:00:03,900 --> 00:00:05,922
+Is that the effect, or bad luck?
+
+4
+00:00:06,092 --> 00:00:06,772
+You can check it
+
+5
+00:00:06,772 --> 00:00:08,142
+in five short steps.
+
+6
+00:00:08,562 --> 00:00:10,282
+Step one. Get the data.
+
+7
+00:00:10,282 --> 00:00:13,082
+In India, 472 people sent money
+
+8
+00:00:13,082 --> 00:00:14,922
+to a stranger, twice.
+
+9
+00:00:14,922 --> 00:00:16,282
+First without a name.
+
+10
+00:00:16,282 --> 00:00:17,002
+Then with the name
+
+11
+00:00:17,002 --> 00:00:18,664
+of a woman or a man.
+
+12
+00:00:19,084 --> 00:00:20,804
+Step two. Compare the groups
+
+13
+00:00:20,804 --> 00:00:21,764
+after the name.
+
+14
+00:00:21,764 --> 00:00:24,724
+Women got 1.90 rupees less,
+
+15
+00:00:24,724 --> 00:00:26,609
+the same number as in the paper.
+
+16
+00:00:27,029 --> 00:00:29,069
+Step three. Draw the lot again,
+
+17
+00:00:29,069 --> 00:00:32,749
+9,999 times, on the computer.
+
+18
+00:00:32,749 --> 00:00:35,549
+Only about 2.5% of the new draws
+
+19
+00:00:35,549 --> 00:00:37,069
+give a gap as large.
+
+20
+00:00:37,069 --> 00:00:38,302
+That looks solid.
+
+21
+00:00:38,722 --> 00:00:40,682
+Step four. Look before.
+
+22
+00:00:40,682 --> 00:00:43,002
+In the first round nobody knew a name.
+
+23
+00:00:43,002 --> 00:00:44,762
+But the people who later drew a woman
+
+24
+00:00:44,762 --> 00:00:45,642
+had already sent
+
+25
+00:00:45,642 --> 00:00:47,905
+1.48 rupees less.
+
+26
+00:00:48,325 --> 00:00:49,165
+Step five.
+
+27
+00:00:49,165 --> 00:00:50,845
+Hold the first round equal.
+
+28
+00:00:50,845 --> 00:00:53,565
+Now the gap is 1.08 rupees,
+
+29
+00:00:53,565 --> 00:00:54,968
+and that is not clear.
+
+30
+00:00:55,388 --> 00:00:56,228
+So a fair lot
+
+31
+00:00:56,228 --> 00:00:57,908
+can still be an unlucky one.
+
+32
+00:00:57,908 --> 00:00:59,696
+Always look at the time before.
+
+33
+00:01:02,716 --> 00:01:04,276
+The full guide, with all the code,
+
+34
+00:01:04,276 --> 00:01:05,530
+is on our website.

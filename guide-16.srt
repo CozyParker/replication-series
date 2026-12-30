@@ -1,0 +1,139 @@
+1
+00:00:00,500 --> 00:00:01,340
+A result can hang
+
+2
+00:00:01,340 --> 00:00:02,300
+on a single day.
+
+3
+00:00:02,300 --> 00:00:03,351
+Does yours?
+
+4
+00:00:03,521 --> 00:00:04,201
+You can find out
+
+5
+00:00:04,201 --> 00:00:05,599
+in five short steps.
+
+6
+00:00:06,019 --> 00:00:07,899
+Step one. Get the data.
+
+7
+00:00:07,899 --> 00:00:10,779
+One small file has 197 meetings
+
+8
+00:00:10,779 --> 00:00:12,139
+of the Federal Reserve,
+
+9
+00:00:12,139 --> 00:00:13,899
+and how shares and interest rates
+
+10
+00:00:13,899 --> 00:00:15,625
+moved on each of those days.
+
+11
+00:00:16,045 --> 00:00:16,805
+Step two.
+
+12
+00:00:16,805 --> 00:00:18,245
+Match the paper's number.
+
+13
+00:00:18,245 --> 00:00:20,325
+When uncertainty is one point higher,
+
+14
+00:00:20,325 --> 00:00:22,965
+shares are 8.66% lower.
+
+15
+00:00:22,965 --> 00:00:24,025
+We get the same.
+
+16
+00:00:26,045 --> 00:00:26,805
+Step three.
+
+17
+00:00:26,805 --> 00:00:28,245
+Leave out one day at a time,
+
+18
+00:00:28,245 --> 00:00:29,365
+and run it again.
+
+19
+00:00:29,365 --> 00:00:31,845
+That gives 197 results.
+
+20
+00:00:31,845 --> 00:00:33,925
+Almost all are close to the first.
+
+21
+00:00:33,925 --> 00:00:35,290
+One is far away.
+
+22
+00:00:35,910 --> 00:00:37,790
+Step four. Look at that day.
+
+23
+00:00:37,790 --> 00:00:39,950
+On 9 August 2011,
+
+24
+00:00:39,950 --> 00:00:42,670
+shares rose by almost 5%.
+
+25
+00:00:42,670 --> 00:00:43,790
+But the day before,
+
+26
+00:00:43,790 --> 00:00:46,261
+they had fallen by almost 7%.
+
+27
+00:00:48,281 --> 00:00:50,161
+Step five. Report both.
+
+28
+00:00:50,161 --> 00:00:52,561
+With the day, it is −8.7.
+
+29
+00:00:52,561 --> 00:00:54,401
+Without it, −3.8.
+
+30
+00:00:54,401 --> 00:00:55,572
+Neither is clear.
+
+31
+00:00:59,992 --> 00:01:01,392
+Do not just delete the day.
+
+32
+00:01:01,392 --> 00:01:02,352
+It is real.
+
+33
+00:01:02,352 --> 00:01:04,060
+Say what it does to the result.
+
+34
+00:01:06,880 --> 00:01:08,440
+The full guide, with all the code,
+
+35
+00:01:08,440 --> 00:01:09,695
+is on our website.

@@ -1,0 +1,155 @@
+1
+00:00:00,500 --> 00:00:01,420
+Can a central bank
+
+2
+00:00:01,420 --> 00:00:02,539
+calm the markets?
+
+3
+00:00:02,709 --> 00:00:03,949
+A study of the Federal Reserve
+
+4
+00:00:03,949 --> 00:00:05,569
+says yes. We checked it.
+
+5
+00:00:05,989 --> 00:00:07,149
+The Federal Reserve sets
+
+6
+00:00:07,149 --> 00:00:09,309
+interest rates in the United States.
+
+7
+00:00:09,309 --> 00:00:10,909
+After most of its meetings,
+
+8
+00:00:10,909 --> 00:00:13,149
+the future of those rates looks clearer.
+
+9
+00:00:13,149 --> 00:00:14,638
+Uncertainty falls.
+
+10
+00:00:15,058 --> 00:00:16,778
+On those days, the study says,
+
+11
+00:00:16,778 --> 00:00:18,698
+long-term interest rates fall too,
+
+12
+00:00:18,698 --> 00:00:20,415
+and shares tend to rise.
+
+13
+00:00:20,835 --> 00:00:21,755
+We rebuilt it.
+
+14
+00:00:21,755 --> 00:00:23,355
+For long-term rates, we get
+
+15
+00:00:23,355 --> 00:00:25,115
+the same number as the paper.
+
+16
+00:00:25,115 --> 00:00:27,122
+And it passes most of our checks.
+
+17
+00:00:31,342 --> 00:00:32,582
+But look at shares.
+
+18
+00:00:32,582 --> 00:00:36,182
+One day stands out: 9 August 2011.
+
+19
+00:00:36,182 --> 00:00:37,702
+The Federal Reserve signalled
+
+20
+00:00:37,702 --> 00:00:39,222
+a long time of low rates,
+
+21
+00:00:39,222 --> 00:00:41,964
+and shares rose by almost 5%.
+
+22
+00:00:42,284 --> 00:00:43,284
+But the day before,
+
+23
+00:00:43,284 --> 00:00:45,764
+they had fallen by almost 7%.
+
+24
+00:00:45,764 --> 00:00:47,663
+So part of this may be a rebound.
+
+25
+00:00:47,983 --> 00:00:49,303
+The link with shares was not
+
+26
+00:00:49,303 --> 00:00:50,903
+quite clear to begin with.
+
+27
+00:00:50,903 --> 00:00:52,103
+Without that one day,
+
+28
+00:00:52,103 --> 00:00:54,030
+it is less than half as strong.
+
+29
+00:00:55,650 --> 00:00:57,930
+And on ordinary days, without a meeting,
+
+30
+00:00:57,930 --> 00:00:59,370
+markets and uncertainty
+
+31
+00:00:59,370 --> 00:01:00,730
+move together too.
+
+32
+00:01:00,730 --> 00:01:02,330
+What is special about meetings is
+
+33
+00:01:02,330 --> 00:01:04,468
+that uncertainty usually falls.
+
+34
+00:01:05,488 --> 00:01:07,048
+They move on the same day.
+
+35
+00:01:07,048 --> 00:01:07,928
+That does not prove
+
+36
+00:01:07,928 --> 00:01:09,328
+which one moves the other.
+
+37
+00:01:12,348 --> 00:01:13,908
+The full write-up, the code,
+
+38
+00:01:13,908 --> 00:01:14,708
+and every limit
+
+39
+00:01:14,708 --> 00:01:15,897
+are on our website.

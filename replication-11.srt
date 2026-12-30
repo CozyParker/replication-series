@@ -1,0 +1,191 @@
+1
+00:00:00,500 --> 00:00:01,740
+Police set up checkpoints
+
+2
+00:00:01,740 --> 00:00:03,420
+to stop drunk drivers.
+
+3
+00:00:03,420 --> 00:00:05,020
+Should they stay at the best place,
+
+4
+00:00:05,020 --> 00:00:06,164
+or keep moving?
+
+5
+00:00:06,334 --> 00:00:08,134
+In India, a lot decided,
+
+6
+00:00:08,134 --> 00:00:09,417
+so that we can compare.
+
+7
+00:00:09,837 --> 00:00:11,317
+A study in Rajasthan
+
+8
+00:00:11,317 --> 00:00:14,517
+split 183 police stations by lot.
+
+9
+00:00:14,517 --> 00:00:15,957
+In some, the checkpoint
+
+10
+00:00:15,957 --> 00:00:17,717
+was always at the same place.
+
+11
+00:00:17,717 --> 00:00:20,277
+In others, it rotated between three.
+
+12
+00:00:20,277 --> 00:00:21,535
+And some got none.
+
+13
+00:00:21,955 --> 00:00:23,275
+With rotating checkpoints
+
+14
+00:00:23,275 --> 00:00:25,275
+run by a station's own staff,
+
+15
+00:00:25,275 --> 00:00:28,235
+accidents at night fell by 35%.
+
+16
+00:00:28,235 --> 00:00:31,115
+Over both kinds of teams, by 30%.
+
+17
+00:00:31,115 --> 00:00:32,155
+With fixed ones,
+
+18
+00:00:32,155 --> 00:00:33,772
+there is no clear change.
+
+19
+00:00:33,942 --> 00:00:34,942
+We rebuilt it.
+
+20
+00:00:34,942 --> 00:00:37,804
+All 376 numbers we checked match.
+
+21
+00:00:38,224 --> 00:00:39,064
+Could it be luck?
+
+22
+00:00:39,064 --> 00:00:40,264
+We drew the lots again,
+
+23
+00:00:40,264 --> 00:00:41,704
+2,000 times.
+
+24
+00:00:41,704 --> 00:00:42,984
+Only three draws gave
+
+25
+00:00:42,984 --> 00:00:44,404
+an effect as large.
+
+26
+00:00:44,824 --> 00:00:45,824
+But the size depends
+
+27
+00:00:45,824 --> 00:00:47,344
+on what counts as night.
+
+28
+00:00:47,344 --> 00:00:48,704
+The paper uses a mark
+
+29
+00:00:48,704 --> 00:00:50,064
+in the police files.
+
+30
+00:00:50,064 --> 00:00:52,064
+If we count by the hour written there,
+
+31
+00:00:52,064 --> 00:00:53,504
+the fall looks smaller,
+
+32
+00:00:53,504 --> 00:00:54,384
+about a fifth,
+
+33
+00:00:54,384 --> 00:00:55,824
+but it is still clear.
+
+34
+00:00:55,824 --> 00:00:57,441
+We added this look later.
+
+35
+00:00:57,861 --> 00:00:58,941
+Where did it help most?
+
+36
+00:00:58,941 --> 00:00:59,981
+Where many accidents
+
+37
+00:00:59,981 --> 00:01:01,101
+had happened before.
+
+38
+00:01:01,101 --> 00:01:01,981
+But mainly because
+
+39
+00:01:01,981 --> 00:01:03,501
+there was more to prevent.
+
+40
+00:01:03,501 --> 00:01:06,059
+In percent, we see no clear difference.
+
+41
+00:01:06,480 --> 00:01:07,399
+Two limits.
+
+42
+00:01:07,399 --> 00:01:08,680
+Fewer deaths are likely,
+
+43
+00:01:08,680 --> 00:01:09,879
+but not certain.
+
+44
+00:01:09,879 --> 00:01:11,320
+And for day and night together,
+
+45
+00:01:11,320 --> 00:01:12,844
+we see no clear change.
+
+46
+00:01:13,364 --> 00:01:14,924
+The full write-up, the code,
+
+47
+00:01:14,924 --> 00:01:15,724
+and every limit
+
+48
+00:01:15,724 --> 00:01:16,914
+are on our website.

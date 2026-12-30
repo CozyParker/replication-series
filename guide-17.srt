@@ -1,0 +1,123 @@
+1
+00:00:00,500 --> 00:00:02,460
+An effect can be zero after two weeks,
+
+2
+00:00:02,460 --> 00:00:04,140
+and large after two months.
+
+3
+00:00:04,140 --> 00:00:05,150
+Would you see it?
+
+4
+00:00:05,319 --> 00:00:05,840
+You can check
+
+5
+00:00:05,840 --> 00:00:07,230
+in five short steps.
+
+6
+00:00:07,650 --> 00:00:09,370
+Step one. Get the data.
+
+7
+00:00:09,370 --> 00:00:10,570
+One small file,
+
+8
+00:00:10,570 --> 00:00:13,610
+with over 1,200 men in Malawi.
+
+9
+00:00:13,610 --> 00:00:15,050
+Some were offered an appointment
+
+10
+00:00:15,050 --> 00:00:16,491
+for a free health test.
+
+11
+00:00:17,712 --> 00:00:19,991
+Step two. Match the paper's number.
+
+12
+00:00:19,991 --> 00:00:20,951
+With an appointment,
+
+13
+00:00:20,951 --> 00:00:22,791
+26% took the test.
+
+14
+00:00:22,791 --> 00:00:24,871
+Without an offer, 11%.
+
+15
+00:00:24,871 --> 00:00:26,595
+That is 15 points more.
+
+16
+00:00:28,615 --> 00:00:30,095
+Step three. Count the days,
+
+17
+00:00:30,095 --> 00:00:31,704
+from the survey to the test.
+
+18
+00:00:34,124 --> 00:00:36,084
+Step four. Run the same comparison
+
+19
+00:00:36,084 --> 00:00:37,924
+again for each point in time.
+
+20
+00:00:37,924 --> 00:00:39,844
+After two weeks, there is nothing.
+
+21
+00:00:39,844 --> 00:00:41,604
+After a month, 9 points.
+
+22
+00:00:41,604 --> 00:00:42,995
+At the end, 15.
+
+23
+00:00:45,415 --> 00:00:47,375
+Step five. Keep everyone in.
+
+24
+00:00:47,375 --> 00:00:49,375
+Do not compare only those who came.
+
+25
+00:00:49,375 --> 00:00:50,655
+An appointment brings in
+
+26
+00:00:50,655 --> 00:00:51,469
+different men.
+
+27
+00:00:55,289 --> 00:00:56,529
+And say when you looked.
+
+28
+00:00:56,529 --> 00:00:57,889
+A study that stops early
+
+29
+00:00:57,889 --> 00:00:59,162
+can miss the effect.
+
+30
+00:01:01,982 --> 00:01:03,542
+The full guide, with all the code,
+
+31
+00:01:03,542 --> 00:01:04,797
+is on our website.

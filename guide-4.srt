@@ -1,0 +1,159 @@
+1
+00:00:00,500 --> 00:00:03,340
+205,201 people.
+
+2
+00:00:03,340 --> 00:00:04,860
+96 countries.
+
+3
+00:00:04,860 --> 00:00:06,772
+It sounds like strong evidence.
+
+4
+00:00:06,942 --> 00:00:07,782
+Five short steps
+
+5
+00:00:07,782 --> 00:00:09,030
+show what it rests on.
+
+6
+00:00:09,450 --> 00:00:10,210
+Step one.
+
+7
+00:00:10,210 --> 00:00:12,050
+Get the paper and the data.
+
+8
+00:00:12,050 --> 00:00:13,890
+The study links herding ancestors
+
+9
+00:00:13,890 --> 00:00:15,330
+to views on abortion.
+
+10
+00:00:15,330 --> 00:00:18,597
+The number to match is 0.049.
+
+11
+00:00:18,767 --> 00:00:20,167
+The author's file is free,
+
+12
+00:00:20,167 --> 00:00:21,695
+and needs no account.
+
+13
+00:00:22,115 --> 00:00:22,955
+Step two.
+
+14
+00:00:22,955 --> 00:00:25,195
+Compare people inside one country.
+
+15
+00:00:25,195 --> 00:00:26,875
+Take away each country's average,
+
+16
+00:00:26,875 --> 00:00:28,221
+and keep what is left.
+
+17
+00:00:28,391 --> 00:00:29,551
+People who share a language
+
+18
+00:00:29,551 --> 00:00:31,231
+share one herding score.
+
+19
+00:00:31,231 --> 00:00:32,911
+So count them as one group,
+
+20
+00:00:32,911 --> 00:00:34,947
+not as thousands of separate clues.
+
+21
+00:00:35,367 --> 00:00:37,247
+Step three. Match the number.
+
+22
+00:00:37,247 --> 00:00:39,967
+The paper says 0.049.
+
+23
+00:00:39,967 --> 00:00:42,213
+We get 0.049.
+
+24
+00:00:42,633 --> 00:00:43,393
+Step four.
+
+25
+00:00:43,393 --> 00:00:45,153
+Find the countries that carry it.
+
+26
+00:00:45,153 --> 00:00:46,433
+A country counts only
+
+27
+00:00:46,433 --> 00:00:48,440
+if its groups have different scores.
+
+28
+00:00:48,610 --> 00:00:50,650
+South Africa supplies 58%
+
+29
+00:00:50,650 --> 00:00:51,850
+of the comparison.
+
+30
+00:00:51,850 --> 00:00:54,359
+Kazakhstan, 19%.
+
+31
+00:00:54,779 --> 00:00:56,499
+Step five. Leave them out.
+
+32
+00:00:56,499 --> 00:00:59,779
+Without South Africa, 0.028.
+
+33
+00:00:59,779 --> 00:01:02,499
+Without both, 0.018.
+
+34
+00:01:02,499 --> 00:01:03,809
+And it could be zero.
+
+35
+00:01:04,229 --> 00:01:05,549
+So the match is exact,
+
+36
+00:01:05,549 --> 00:01:07,389
+but the evidence is narrow.
+
+37
+00:01:07,389 --> 00:01:08,429
+A large sample
+
+38
+00:01:08,429 --> 00:01:09,975
+is not always a broad one.
+
+39
+00:01:10,495 --> 00:01:12,055
+The full guide, with all the code,
+
+40
+00:01:12,055 --> 00:01:13,309
+is on our website.

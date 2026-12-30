@@ -1,0 +1,119 @@
+1
+00:00:00,500 --> 00:00:01,180
+Can you trust
+
+2
+00:00:01,180 --> 00:00:01,980
+what people say
+
+3
+00:00:01,980 --> 00:00:03,013
+about themselves?
+
+4
+00:00:03,183 --> 00:00:03,863
+You can check it
+
+5
+00:00:03,863 --> 00:00:05,233
+in five short steps.
+
+6
+00:00:05,653 --> 00:00:07,373
+Step one. Get the data.
+
+7
+00:00:07,373 --> 00:00:08,253
+One file,
+
+8
+00:00:08,253 --> 00:00:11,293
+with over 2,400 girls in Zambia.
+
+9
+00:00:11,293 --> 00:00:12,093
+Some of their schools
+
+10
+00:00:12,093 --> 00:00:13,253
+got bicycles.
+
+11
+00:00:14,674 --> 00:00:16,953
+Step two. Match the paper's number.
+
+12
+00:00:16,953 --> 00:00:18,553
+Girls with bicycles report
+
+13
+00:00:18,553 --> 00:00:20,713
+0.29 fewer days missed
+
+14
+00:00:20,713 --> 00:00:21,334
+a week.
+
+15
+00:00:23,554 --> 00:00:24,314
+Step three.
+
+16
+00:00:24,314 --> 00:00:25,514
+Count who gave no answer,
+
+17
+00:00:25,514 --> 00:00:26,480
+in each group.
+
+18
+00:00:29,700 --> 00:00:30,380
+Step four.
+
+19
+00:00:30,380 --> 00:00:31,660
+Ask a second source.
+
+20
+00:00:31,660 --> 00:00:33,420
+Here, the schools' own records.
+
+21
+00:00:33,420 --> 00:00:34,802
+They point the same way.
+
+22
+00:00:37,622 --> 00:00:38,462
+Step five.
+
+23
+00:00:38,462 --> 00:00:40,222
+Look at the order of the questions.
+
+24
+00:00:40,222 --> 00:00:41,902
+The two results look different.
+
+25
+00:00:41,902 --> 00:00:43,262
+So test the difference.
+
+26
+00:00:43,262 --> 00:00:44,544
+It is not clear.
+
+27
+00:00:48,764 --> 00:00:50,084
+Two numbers that look different
+
+28
+00:00:50,084 --> 00:00:51,282
+can still be chance.
+
+29
+00:00:54,502 --> 00:00:56,061
+The full guide, with all the code,
+
+30
+00:00:56,061 --> 00:00:57,316
+is on our website.

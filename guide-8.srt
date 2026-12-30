@@ -1,0 +1,179 @@
+1
+00:00:00,500 --> 00:00:01,660
+You match a published number
+
+2
+00:00:01,660 --> 00:00:02,300
+exactly.
+
+3
+00:00:02,300 --> 00:00:04,042
+Are you done? Not yet.
+
+4
+00:00:04,212 --> 00:00:05,292
+Five short steps,
+
+5
+00:00:05,292 --> 00:00:06,801
+with three small files.
+
+6
+00:00:07,221 --> 00:00:07,981
+Step one.
+
+7
+00:00:07,981 --> 00:00:09,821
+Get the paper and the data.
+
+8
+00:00:09,821 --> 00:00:11,581
+The study asks if a bank account
+
+9
+00:00:11,581 --> 00:00:12,941
+keeps food spending steady
+
+10
+00:00:12,941 --> 00:00:14,257
+when wages are not.
+
+11
+00:00:14,427 --> 00:00:15,267
+The number to match
+
+12
+00:00:15,267 --> 00:00:17,672
+is minus 0.05.
+
+13
+00:00:18,092 --> 00:00:18,852
+Step two.
+
+14
+00:00:18,852 --> 00:00:19,732
+One row for each
+
+15
+00:00:19,732 --> 00:00:20,932
+household and week.
+
+16
+00:00:20,932 --> 00:00:22,659
+Add who was offered an account.
+
+17
+00:00:23,079 --> 00:00:24,958
+Step three. Match the number.
+
+18
+00:00:24,958 --> 00:00:27,838
+The paper says minus 0.05.
+
+19
+00:00:27,838 --> 00:00:30,349
+We get minus 0.05.
+
+20
+00:00:30,769 --> 00:00:31,449
+Step four.
+
+21
+00:00:31,449 --> 00:00:33,129
+Look at the values themselves.
+
+22
+00:00:33,129 --> 00:00:34,569
+What is the lowest wage?
+
+23
+00:00:34,569 --> 00:00:36,293
+Which wage comes up most?
+
+24
+00:00:36,463 --> 00:00:38,183
+More than four in ten weeks
+
+25
+00:00:38,183 --> 00:00:40,903
+show exactly 150 rupees.
+
+26
+00:00:40,903 --> 00:00:42,343
+That is what the survey paid
+
+27
+00:00:42,343 --> 00:00:43,502
+for each interview.
+
+28
+00:00:43,672 --> 00:00:44,672
+The payment seems to be
+
+29
+00:00:44,672 --> 00:00:45,952
+counted as wage.
+
+30
+00:00:45,952 --> 00:00:47,523
+The files do not say it.
+
+31
+00:00:47,943 --> 00:00:48,863
+Step five.
+
+32
+00:00:48,863 --> 00:00:49,823
+Take the payment out,
+
+33
+00:00:49,823 --> 00:00:51,023
+and run it again.
+
+34
+00:00:51,023 --> 00:00:52,383
+Over all weeks, the difference
+
+35
+00:00:52,383 --> 00:00:54,703
+is now minus 0.01,
+
+36
+00:00:54,703 --> 00:00:56,135
+and no longer clear.
+
+37
+00:00:56,305 --> 00:00:57,545
+In weeks without a payment
+
+38
+00:00:57,545 --> 00:00:59,422
+it is still there, but fragile.
+
+39
+00:00:59,842 --> 00:01:01,162
+An exact match shows
+
+40
+00:01:01,162 --> 00:01:02,202
+that the number follows
+
+41
+00:01:02,202 --> 00:01:03,322
+from the files.
+
+42
+00:01:03,322 --> 00:01:04,202
+It does not tell you
+
+43
+00:01:04,202 --> 00:01:05,419
+what the number means.
+
+44
+00:01:05,939 --> 00:01:07,499
+The full guide, with all the code,
+
+45
+00:01:07,499 --> 00:01:08,753
+is on our website.

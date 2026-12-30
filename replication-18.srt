@@ -1,0 +1,135 @@
+1
+00:00:00,500 --> 00:00:01,260
+Does a bicycle
+
+2
+00:00:01,260 --> 00:00:02,506
+get girls to school?
+
+3
+00:00:02,676 --> 00:00:03,836
+A study in Zambia says
+
+4
+00:00:03,836 --> 00:00:05,036
+they miss fewer days.
+
+5
+00:00:05,036 --> 00:00:05,980
+We checked it.
+
+6
+00:00:06,400 --> 00:00:07,720
+The girls walk far.
+
+7
+00:00:07,720 --> 00:00:09,080
+For most, it takes more than
+
+8
+00:00:09,080 --> 00:00:10,742
+an hour and a half, one way.
+
+9
+00:00:11,162 --> 00:00:12,162
+A lot decided
+
+10
+00:00:12,162 --> 00:00:13,442
+which of 100 schools
+
+11
+00:00:13,442 --> 00:00:14,513
+got bicycles.
+
+12
+00:00:15,733 --> 00:00:17,373
+Without bicycles, girls miss
+
+13
+00:00:17,373 --> 00:00:18,973
+one day of school a week.
+
+14
+00:00:18,973 --> 00:00:21,453
+With bicycles, 0.7.
+
+15
+00:00:21,453 --> 00:00:22,733
+We rebuilt it, and get
+
+16
+00:00:22,733 --> 00:00:24,395
+the same number as the paper.
+
+17
+00:00:27,215 --> 00:00:27,895
+But this is what
+
+18
+00:00:27,895 --> 00:00:29,495
+the girls say themselves.
+
+19
+00:00:29,495 --> 00:00:30,775
+The authors also looked
+
+20
+00:00:30,775 --> 00:00:32,398
+at the schools' own records.
+
+21
+00:00:32,818 --> 00:00:34,138
+For the next year, these show
+
+22
+00:00:34,138 --> 00:00:35,543
+fewer days missed, too.
+
+23
+00:00:37,963 --> 00:00:39,683
+We also tested our own idea,
+
+24
+00:00:39,683 --> 00:00:41,683
+that a bicycle helps most the girls
+
+25
+00:00:41,683 --> 00:00:43,203
+who were teased on the way.
+
+26
+00:00:43,203 --> 00:00:44,656
+We found no support.
+
+27
+00:00:48,076 --> 00:00:49,236
+Girls who had left school
+
+28
+00:00:49,236 --> 00:00:50,436
+gave no answer.
+
+29
+00:00:50,436 --> 00:00:51,556
+With a stricter count,
+
+30
+00:00:51,556 --> 00:00:52,756
+the effect is smaller,
+
+31
+00:00:52,756 --> 00:00:53,849
+but still clear.
+
+32
+00:01:00,669 --> 00:01:02,229
+The full write-up, the code,
+
+33
+00:01:02,229 --> 00:01:03,029
+and every limit
+
+34
+00:01:03,029 --> 00:01:04,219
+are on our website.

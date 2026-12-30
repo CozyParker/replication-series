@@ -1,0 +1,203 @@
+1
+00:00:00,500 --> 00:00:02,140
+How fast are prices rising
+
+2
+00:00:02,140 --> 00:00:02,780
+right now?
+
+3
+00:00:02,780 --> 00:00:04,025
+Could you name the number?
+
+4
+00:00:04,195 --> 00:00:05,595
+And when inflation is high,
+
+5
+00:00:05,595 --> 00:00:07,022
+do more people know it?
+
+6
+00:00:07,442 --> 00:00:08,522
+Each month, a survey
+
+7
+00:00:08,522 --> 00:00:09,402
+in the United States
+
+8
+00:00:09,402 --> 00:00:11,562
+asks how prices will change.
+
+9
+00:00:11,562 --> 00:00:12,602
+Some people say:
+
+10
+00:00:12,602 --> 00:00:14,202
+at the same rate as now.
+
+11
+00:00:14,202 --> 00:00:16,004
+But they cannot name that rate.
+
+12
+00:00:16,174 --> 00:00:18,134
+A study from 2025
+
+13
+00:00:18,134 --> 00:00:20,374
+compares this share with inflation,
+
+14
+00:00:20,374 --> 00:00:22,654
+over 477 months.
+
+15
+00:00:23,074 --> 00:00:24,554
+One more point of inflation
+
+16
+00:00:24,554 --> 00:00:26,474
+goes with about one point fewer
+
+17
+00:00:26,474 --> 00:00:28,020
+who cannot name the rate.
+
+18
+00:00:28,190 --> 00:00:29,190
+We rebuilt it.
+
+19
+00:00:29,190 --> 00:00:31,989
+All 252 numbers we checked match.
+
+20
+00:00:32,409 --> 00:00:33,809
+Then we looked at the years.
+
+21
+00:00:33,809 --> 00:00:36,209
+In the 1980s, inflation was high,
+
+22
+00:00:36,209 --> 00:00:38,049
+and few could not name the rate.
+
+23
+00:00:38,049 --> 00:00:39,169
+Later it was low,
+
+24
+00:00:39,169 --> 00:00:40,411
+and more could not.
+
+25
+00:00:40,581 --> 00:00:42,061
+Take out this slow change,
+
+26
+00:00:42,061 --> 00:00:43,341
+and in the American data
+
+27
+00:00:43,341 --> 00:00:44,683
+we see no clear link.
+
+28
+00:00:45,103 --> 00:00:46,423
+But that is a strict test,
+
+29
+00:00:46,423 --> 00:00:47,703
+because inflation itself
+
+30
+00:00:47,703 --> 00:00:48,903
+fell slowly.
+
+31
+00:00:48,903 --> 00:00:50,023
+In the euro area,
+
+32
+00:00:50,023 --> 00:00:51,303
+the link holds better,
+
+33
+00:00:51,303 --> 00:00:53,194
+in tests that we added later.
+
+34
+00:00:53,614 --> 00:00:54,774
+Who can name the rate?
+
+35
+00:00:54,774 --> 00:00:55,654
+We compared people
+
+36
+00:00:55,654 --> 00:00:56,854
+in the same month.
+
+37
+00:00:56,854 --> 00:00:57,974
+Those who had lived through
+
+38
+00:00:57,974 --> 00:00:58,854
+more inflation
+
+39
+00:00:58,854 --> 00:01:00,534
+could name it more often.
+
+40
+00:01:00,534 --> 00:01:02,374
+But this result is fragile.
+
+41
+00:01:02,374 --> 00:01:04,534
+In our harder tests, added later,
+
+42
+00:01:04,534 --> 00:01:05,684
+it is not clear.
+
+43
+00:01:06,104 --> 00:01:06,944
+None of this shows
+
+44
+00:01:06,944 --> 00:01:08,464
+that the paper is wrong.
+
+45
+00:01:08,464 --> 00:01:10,704
+The authors do not claim a cause.
+
+46
+00:01:10,704 --> 00:01:11,664
+And the data end
+
+47
+00:01:11,664 --> 00:01:13,664
+in November 2021,
+
+48
+00:01:13,664 --> 00:01:15,416
+just as prices took off.
+
+49
+00:01:15,936 --> 00:01:17,496
+The full write-up, the code,
+
+50
+00:01:17,496 --> 00:01:18,296
+and every limit
+
+51
+00:01:18,296 --> 00:01:19,486
+are on our website.

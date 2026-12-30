@@ -1,0 +1,171 @@
+1
+00:00:00,500 --> 00:00:02,060
+Children take a test at school.
+
+2
+00:00:02,060 --> 00:00:03,602
+Can we believe the score?
+
+3
+00:00:03,772 --> 00:00:04,852
+A study in India
+
+4
+00:00:04,852 --> 00:00:06,852
+tested the same children twice.
+
+5
+00:00:07,272 --> 00:00:08,752
+Chance decided how schools
+
+6
+00:00:08,752 --> 00:00:10,272
+took the official test.
+
+7
+00:00:10,272 --> 00:00:11,712
+In some, school staff
+
+8
+00:00:11,712 --> 00:00:13,072
+gave it on paper.
+
+9
+00:00:13,072 --> 00:00:14,512
+In others, a person from
+
+10
+00:00:14,512 --> 00:00:16,516
+outside the school brought tablets.
+
+11
+00:00:16,936 --> 00:00:19,296
+Then, in 117 schools,
+
+12
+00:00:19,296 --> 00:00:20,416
+an independent team
+
+13
+00:00:20,416 --> 00:00:22,315
+tested the same children again.
+
+14
+00:00:22,735 --> 00:00:24,615
+On paper, the official maths scores
+
+15
+00:00:24,615 --> 00:00:26,535
+were 17 points too high.
+
+16
+00:00:26,535 --> 00:00:28,295
+With tablets, the average was
+
+17
+00:00:28,295 --> 00:00:29,826
+close to the second test.
+
+18
+00:00:30,096 --> 00:00:30,776
+That is a difference
+
+19
+00:00:30,776 --> 00:00:32,296
+of almost 20 points.
+
+20
+00:00:32,296 --> 00:00:33,496
+We rebuilt it.
+
+21
+00:00:33,496 --> 00:00:35,896
+All 651 numbers we checked
+
+22
+00:00:35,896 --> 00:00:37,544
+match the author's tables.
+
+23
+00:00:37,964 --> 00:00:39,524
+But the average hides something.
+
+24
+00:00:39,524 --> 00:00:41,044
+We looked at single schools.
+
+25
+00:00:41,044 --> 00:00:42,564
+With tablets, some scores
+
+26
+00:00:42,564 --> 00:00:43,684
+were far too high,
+
+27
+00:00:43,684 --> 00:00:45,364
+and others far too low.
+
+28
+00:00:45,364 --> 00:00:46,930
+The errors cancel out.
+
+29
+00:00:47,200 --> 00:00:48,680
+So an average can be close,
+
+30
+00:00:48,680 --> 00:00:49,960
+while the score of one school
+
+31
+00:00:49,960 --> 00:00:50,886
+is far off.
+
+32
+00:00:51,306 --> 00:00:52,866
+Is bending the scores a habit
+
+33
+00:00:52,866 --> 00:00:54,546
+that neighbouring schools share?
+
+34
+00:00:54,546 --> 00:00:56,546
+Our own test speaks against it.
+
+35
+00:00:56,546 --> 00:00:58,386
+Nearby schools with paper tests
+
+36
+00:00:58,386 --> 00:00:59,426
+were less alike than
+
+37
+00:00:59,426 --> 00:01:01,187
+nearby schools with tablets.
+
+38
+00:01:01,607 --> 00:01:03,807
+This is one district, in one year.
+
+39
+00:01:03,807 --> 00:01:05,007
+And we do not know what happened
+
+40
+00:01:05,007 --> 00:01:06,374
+in any single school.
+
+41
+00:01:06,894 --> 00:01:08,454
+The full write-up, the code,
+
+42
+00:01:08,454 --> 00:01:09,254
+and every limit
+
+43
+00:01:09,254 --> 00:01:10,444
+are on our website.

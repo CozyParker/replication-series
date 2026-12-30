@@ -1,0 +1,151 @@
+1
+00:00:00,500 --> 00:00:01,900
+An official number looks good.
+
+2
+00:00:01,900 --> 00:00:03,019
+But is it true?
+
+3
+00:00:03,189 --> 00:00:05,229
+You can check it in five short steps,
+
+4
+00:00:05,229 --> 00:00:06,665
+with a second measurement.
+
+5
+00:00:07,085 --> 00:00:08,965
+Step one. Get the data.
+
+6
+00:00:08,965 --> 00:00:10,565
+In India, the same children
+
+7
+00:00:10,565 --> 00:00:12,245
+took an official maths test,
+
+8
+00:00:12,245 --> 00:00:13,445
+and then a second test
+
+9
+00:00:13,445 --> 00:00:14,991
+by an independent team.
+
+10
+00:00:15,411 --> 00:00:16,251
+Step two.
+
+11
+00:00:16,251 --> 00:00:18,091
+Match each child's two scores,
+
+12
+00:00:18,091 --> 00:00:19,131
+and take the gap:
+
+13
+00:00:19,131 --> 00:00:20,811
+official minus second.
+
+14
+00:00:20,811 --> 00:00:23,844
+That works for 1,650 children.
+
+15
+00:00:24,264 --> 00:00:26,144
+Step three. Compare the gaps.
+
+16
+00:00:26,144 --> 00:00:27,824
+In schools with paper tests,
+
+17
+00:00:27,824 --> 00:00:29,664
+it is +17 points.
+
+18
+00:00:29,664 --> 00:00:31,104
+In schools with tablets,
+
+19
+00:00:31,104 --> 00:00:32,464
+it is −3.
+
+20
+00:00:32,464 --> 00:00:34,784
+The difference is 19.73,
+
+21
+00:00:34,784 --> 00:00:36,295
+the same as the author's.
+
+22
+00:00:36,715 --> 00:00:37,555
+Step four.
+
+23
+00:00:37,555 --> 00:00:39,555
+Count groups, not children.
+
+24
+00:00:39,555 --> 00:00:41,955
+Children in nearby schools are alike.
+
+25
+00:00:41,955 --> 00:00:43,555
+Count every child alone,
+
+26
+00:00:43,555 --> 00:00:44,915
+and the tablet result looks
+
+27
+00:00:44,915 --> 00:00:46,810
+four times as sure as it is.
+
+28
+00:00:47,230 --> 00:00:49,510
+Step five. Look at single schools.
+
+29
+00:00:49,510 --> 00:00:50,470
+With tablets,
+
+30
+00:00:50,470 --> 00:00:52,310
+10 of 49 schools are more than
+
+31
+00:00:52,310 --> 00:00:53,750
+10 points too high.
+
+32
+00:00:53,750 --> 00:00:54,870
+And 20 are more than
+
+33
+00:00:54,870 --> 00:00:56,287
+10 points too low.
+
+34
+00:00:56,707 --> 00:00:58,187
+So a right average does not make
+
+35
+00:00:58,187 --> 00:00:59,387
+every number right.
+
+36
+00:00:59,387 --> 00:01:00,339
+Check both.
+
+37
+00:01:00,859 --> 00:01:02,419
+The full guide, with all the code,
+
+38
+00:01:02,419 --> 00:01:03,674
+is on our website.

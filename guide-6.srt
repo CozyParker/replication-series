@@ -1,0 +1,151 @@
+1
+00:00:00,500 --> 00:00:01,420
+Two things on a map
+
+2
+00:00:01,420 --> 00:00:02,780
+can match by chance.
+
+3
+00:00:02,780 --> 00:00:04,031
+Here is how to check.
+
+4
+00:00:04,201 --> 00:00:05,201
+Five short steps,
+
+5
+00:00:05,201 --> 00:00:06,466
+with one free file.
+
+6
+00:00:06,886 --> 00:00:07,646
+Step one.
+
+7
+00:00:07,646 --> 00:00:09,566
+Get the paper and the data.
+
+8
+00:00:09,566 --> 00:00:11,726
+The study links old battles in India
+
+9
+00:00:11,726 --> 00:00:13,486
+to more light at night today.
+
+10
+00:00:13,486 --> 00:00:16,495
+The number to match is 1.465.
+
+11
+00:00:16,665 --> 00:00:18,065
+The authors' file is free,
+
+12
+00:00:18,065 --> 00:00:19,593
+and needs no account.
+
+13
+00:00:20,013 --> 00:00:22,133
+Step two. Compare like with like.
+
+14
+00:00:22,133 --> 00:00:23,173
+The same state,
+
+15
+00:00:23,173 --> 00:00:24,693
+equal population density,
+
+16
+00:00:24,693 --> 00:00:26,204
+and similar geography.
+
+17
+00:00:26,624 --> 00:00:28,424
+Step three. Match the number.
+
+18
+00:00:28,424 --> 00:00:30,904
+The paper says 1.465.
+
+19
+00:00:30,904 --> 00:00:32,985
+We get 1.465.
+
+20
+00:00:33,405 --> 00:00:35,525
+Step four. Draw fake maps.
+
+21
+00:00:35,525 --> 00:00:36,725
+Random, but smooth,
+
+22
+00:00:36,725 --> 00:00:38,245
+so that neighbours look alike.
+
+23
+00:00:38,245 --> 00:00:38,885
+Put each one
+
+24
+00:00:38,885 --> 00:00:40,301
+in place of the real map.
+
+25
+00:00:40,471 --> 00:00:42,511
+Out of a thousand, about one in five
+
+26
+00:00:42,511 --> 00:00:44,191
+passes the usual test.
+
+27
+00:00:44,191 --> 00:00:45,551
+Fewer than one in a hundred
+
+28
+00:00:45,551 --> 00:00:47,443
+is as strong as the real map.
+
+29
+00:00:47,863 --> 00:00:48,703
+Step five.
+
+30
+00:00:48,703 --> 00:00:50,703
+Leave out one state at a time.
+
+31
+00:00:50,703 --> 00:00:51,983
+Without Uttar Pradesh,
+
+32
+00:00:51,983 --> 00:00:54,610
+the link falls to 0.819.
+
+33
+00:00:55,030 --> 00:00:57,150
+The link beats almost every fake map,
+
+34
+00:00:57,150 --> 00:00:58,830
+but it leans on one state.
+
+35
+00:00:58,830 --> 00:01:00,590
+A match is the start of a check,
+
+36
+00:01:00,590 --> 00:01:01,485
+not the end.
+
+37
+00:01:02,005 --> 00:01:03,565
+The full guide, with all the code,
+
+38
+00:01:03,565 --> 00:01:04,819
+is on our website.

@@ -1,0 +1,203 @@
+1
+00:00:00,500 --> 00:00:01,980
+Many adults think that mothers
+
+2
+00:00:01,980 --> 00:00:03,980
+of young children should work less.
+
+3
+00:00:03,980 --> 00:00:05,340
+What happens when teenagers
+
+4
+00:00:05,340 --> 00:00:06,057
+hear that?
+
+5
+00:00:06,227 --> 00:00:07,867
+In Germany, chance decided
+
+6
+00:00:07,867 --> 00:00:08,715
+who heard it.
+
+7
+00:00:09,135 --> 00:00:11,735
+2,000 people aged 14 to 17
+
+8
+00:00:11,735 --> 00:00:12,615
+took part.
+
+9
+00:00:12,615 --> 00:00:13,495
+Some had to guess
+
+10
+00:00:13,495 --> 00:00:15,015
+how many adults think so.
+
+11
+00:00:15,015 --> 00:00:16,375
+Some were told the number.
+
+12
+00:00:16,375 --> 00:00:17,495
+Some got both.
+
+13
+00:00:17,495 --> 00:00:18,736
+And some got nothing.
+
+14
+00:00:19,156 --> 00:00:20,556
+Then came the question.
+
+15
+00:00:20,556 --> 00:00:21,916
+Imagine you are 30,
+
+16
+00:00:21,916 --> 00:00:23,196
+with a young child.
+
+17
+00:00:23,196 --> 00:00:24,316
+How many hours a week
+
+18
+00:00:24,316 --> 00:00:25,391
+would you like to work?
+
+19
+00:00:25,811 --> 00:00:26,891
+With the norm in mind,
+
+20
+00:00:26,891 --> 00:00:29,291
+girls want 2.6 hours less.
+
+21
+00:00:29,291 --> 00:00:31,659
+Boys want 1.8 hours less.
+
+22
+00:00:31,829 --> 00:00:32,909
+We rebuilt it.
+
+23
+00:00:32,909 --> 00:00:35,309
+All 126 numbers we checked
+
+24
+00:00:35,309 --> 00:00:37,840
+match the working paper of 2020.
+
+25
+00:00:38,260 --> 00:00:39,260
+But does it last?
+
+26
+00:00:39,260 --> 00:00:40,060
+Weeks later,
+
+27
+00:00:40,060 --> 00:00:41,740
+two in three answered again.
+
+28
+00:00:41,740 --> 00:00:43,340
+For all treated groups together,
+
+29
+00:00:43,340 --> 00:00:44,540
+the effect has shrunk,
+
+30
+00:00:44,540 --> 00:00:46,086
+and it is no longer clear.
+
+31
+00:00:46,356 --> 00:00:47,836
+The authors look only at those
+
+32
+00:00:47,836 --> 00:00:49,036
+who were told the number,
+
+33
+00:00:49,036 --> 00:00:50,396
+against everyone else.
+
+34
+00:00:50,396 --> 00:00:52,076
+They find that this effect lasts,
+
+35
+00:00:52,076 --> 00:00:53,836
+and does not clearly shrink.
+
+36
+00:00:53,836 --> 00:00:55,127
+We match that too.
+
+37
+00:00:55,547 --> 00:00:57,027
+Do people who dislike risk
+
+38
+00:00:57,027 --> 00:00:58,307
+follow the norm more?
+
+39
+00:00:58,307 --> 00:00:59,347
+Our own test gives
+
+40
+00:00:59,347 --> 00:01:00,627
+a mixed answer.
+
+41
+00:01:00,627 --> 00:01:01,987
+Among girls it looks so,
+
+42
+00:01:01,987 --> 00:01:03,667
+but the result is fragile.
+
+43
+00:01:03,667 --> 00:01:05,427
+For girls and boys together,
+
+44
+00:01:05,427 --> 00:01:06,631
+it is not clear.
+
+45
+00:01:07,051 --> 00:01:08,851
+And these are wishes of teenagers,
+
+46
+00:01:08,851 --> 00:01:09,731
+not work.
+
+47
+00:01:09,731 --> 00:01:10,451
+We cannot say
+
+48
+00:01:10,451 --> 00:01:12,166
+if their later lives change.
+
+49
+00:01:12,686 --> 00:01:14,246
+The full write-up, the code,
+
+50
+00:01:14,246 --> 00:01:15,046
+and every limit
+
+51
+00:01:15,046 --> 00:01:16,236
+are on our website.

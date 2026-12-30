@@ -1,0 +1,223 @@
+1
+00:00:00,500 --> 00:00:01,980
+You have never worked for pay.
+
+2
+00:00:01,980 --> 00:00:02,940
+Would you start a job
+
+3
+00:00:02,940 --> 00:00:04,286
+with strict rules?
+
+4
+00:00:04,456 --> 00:00:05,376
+What if you could first try
+
+5
+00:00:05,376 --> 00:00:07,133
+a flexible one, from home?
+
+6
+00:00:07,553 --> 00:00:08,873
+A study near Kolkata
+
+7
+00:00:08,873 --> 00:00:10,153
+used two lots.
+
+8
+00:00:10,153 --> 00:00:11,433
+The first offered women
+
+9
+00:00:11,433 --> 00:00:12,553
+a month of paid work,
+
+10
+00:00:12,553 --> 00:00:14,393
+from fully flexible to strict.
+
+11
+00:00:14,393 --> 00:00:15,293
+Or nothing.
+
+12
+00:00:15,463 --> 00:00:16,703
+Two to three months later,
+
+13
+00:00:16,703 --> 00:00:17,583
+a second lot
+
+14
+00:00:17,583 --> 00:00:19,015
+offered them another job.
+
+15
+00:00:19,435 --> 00:00:20,355
+Among women who had
+
+16
+00:00:20,355 --> 00:00:21,555
+never worked for pay,
+
+17
+00:00:21,555 --> 00:00:23,395
+a more flexible first job
+
+18
+00:00:23,395 --> 00:00:24,835
+raised the share who started
+
+19
+00:00:24,835 --> 00:00:25,635
+a stricter one
+
+20
+00:00:25,635 --> 00:00:26,812
+by nine points.
+
+21
+00:00:26,982 --> 00:00:27,902
+We rebuilt it.
+
+22
+00:00:27,902 --> 00:00:29,843
+All 40 numbers we checked match.
+
+23
+00:00:30,263 --> 00:00:31,583
+Then we looked at two steps.
+
+24
+00:00:31,583 --> 00:00:33,183
+First a woman says yes.
+
+25
+00:00:33,183 --> 00:00:34,279
+Then she starts.
+
+26
+00:00:34,449 --> 00:00:35,529
+We see no clear change
+
+27
+00:00:35,529 --> 00:00:36,889
+in how many said yes.
+
+28
+00:00:36,889 --> 00:00:38,262
+But more of them started.
+
+29
+00:00:38,432 --> 00:00:39,912
+So a first job seems to help
+
+30
+00:00:39,912 --> 00:00:41,432
+women go through with it.
+
+31
+00:00:41,432 --> 00:00:42,792
+That is our reading.
+
+32
+00:00:42,792 --> 00:00:44,632
+But women with another first job
+
+33
+00:00:44,632 --> 00:00:46,072
+also dropped away less,
+
+34
+00:00:46,072 --> 00:00:47,272
+though less clearly.
+
+35
+00:00:47,272 --> 00:00:48,632
+So this may not be special
+
+36
+00:00:48,632 --> 00:00:49,992
+to a flexible one.
+
+37
+00:00:49,992 --> 00:00:51,512
+We added part of this check
+
+38
+00:00:51,512 --> 00:00:53,199
+after we had seen the results.
+
+39
+00:00:53,619 --> 00:00:55,339
+How sure is the main result?
+
+40
+00:00:55,339 --> 00:00:56,619
+For all women together,
+
+41
+00:00:56,619 --> 00:00:57,819
+it is not clear.
+
+42
+00:00:57,819 --> 00:00:58,939
+And we cannot prove that
+
+43
+00:00:58,939 --> 00:01:00,691
+the two groups of women differ.
+
+44
+00:01:00,861 --> 00:01:01,621
+And it leans on
+
+45
+00:01:01,621 --> 00:01:03,145
+one kind of second job.
+
+46
+00:01:03,565 --> 00:01:04,485
+Our reading does not
+
+47
+00:01:04,485 --> 00:01:05,765
+go against the paper,
+
+48
+00:01:05,765 --> 00:01:07,285
+which looks at starting.
+
+49
+00:01:07,285 --> 00:01:08,325
+The authors name
+
+50
+00:01:08,325 --> 00:01:09,605
+a change in attitudes
+
+51
+00:01:09,605 --> 00:01:11,045
+as the main reason.
+
+52
+00:01:11,045 --> 00:01:12,885
+And this was one city region,
+
+53
+00:01:12,885 --> 00:01:14,536
+with jobs of one month.
+
+54
+00:01:15,056 --> 00:01:16,616
+The full write-up, the code,
+
+55
+00:01:16,616 --> 00:01:17,416
+and every limit
+
+56
+00:01:17,416 --> 00:01:18,606
+are on our website.

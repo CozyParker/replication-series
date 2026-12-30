@@ -1,0 +1,175 @@
+1
+00:00:00,500 --> 00:00:02,140
+A study finds an effect.
+
+2
+00:00:02,140 --> 00:00:03,020
+But is it still there
+
+3
+00:00:03,020 --> 00:00:03,893
+weeks later?
+
+4
+00:00:04,063 --> 00:00:04,743
+You can test that
+
+5
+00:00:04,743 --> 00:00:06,136
+in five short steps.
+
+6
+00:00:06,556 --> 00:00:07,316
+Step one.
+
+7
+00:00:07,316 --> 00:00:09,156
+Get the paper and the data.
+
+8
+00:00:09,156 --> 00:00:10,996
+In Germany, some teenagers
+
+9
+00:00:10,996 --> 00:00:12,036
+were shown a norm:
+
+10
+00:00:12,036 --> 00:00:13,316
+mothers of young children
+
+11
+00:00:13,316 --> 00:00:14,436
+should work less.
+
+12
+00:00:14,436 --> 00:00:16,276
+Then all of them said how many hours
+
+13
+00:00:16,276 --> 00:00:17,513
+they would like to work.
+
+14
+00:00:17,933 --> 00:00:19,733
+Step two. Match a number.
+
+15
+00:00:19,733 --> 00:00:21,013
+Girls who were shown nothing
+
+16
+00:00:21,013 --> 00:00:23,253
+want 23.8 hours a week.
+
+17
+00:00:23,253 --> 00:00:25,360
+The working paper and our code agree.
+
+18
+00:00:25,780 --> 00:00:28,060
+Step three. Keep the same people.
+
+19
+00:00:28,060 --> 00:00:29,980
+Only two in three came back.
+
+20
+00:00:29,980 --> 00:00:31,340
+So use the first answers
+
+21
+00:00:31,340 --> 00:00:32,540
+of these people only,
+
+22
+00:00:32,540 --> 00:00:33,820
+and check that the groups
+
+23
+00:00:33,820 --> 00:00:35,607
+came back about equally often.
+
+24
+00:00:36,027 --> 00:00:38,627
+Step four. Test the change itself.
+
+25
+00:00:38,627 --> 00:00:41,667
+At first the effect was −2.6 hours.
+
+26
+00:00:41,667 --> 00:00:44,307
+Weeks later it is −0.7,
+
+27
+00:00:44,307 --> 00:00:45,396
+and not clear.
+
+28
+00:00:45,566 --> 00:00:47,446
+But not clear does not mean gone.
+
+29
+00:00:47,446 --> 00:00:49,366
+So take each person's change.
+
+30
+00:00:49,366 --> 00:00:51,606
+The difference is 2.0 hours,
+
+31
+00:00:51,606 --> 00:00:52,646
+and that is clear.
+
+32
+00:00:52,646 --> 00:00:54,042
+The effect has shrunk.
+
+33
+00:00:54,462 --> 00:00:56,982
+Step five. Change the comparison.
+
+34
+00:00:56,982 --> 00:00:58,342
+The authors compare those
+
+35
+00:00:58,342 --> 00:00:59,222
+who were told a number
+
+36
+00:00:59,222 --> 00:01:00,502
+with everyone else.
+
+37
+00:01:00,502 --> 00:01:02,422
+Then the change is not clear.
+
+38
+00:01:02,422 --> 00:01:03,222
+Against the group
+
+39
+00:01:03,222 --> 00:01:04,985
+that was shown nothing, it is.
+
+40
+00:01:05,405 --> 00:01:06,485
+So the answer depends
+
+41
+00:01:06,485 --> 00:01:07,765
+on the comparison.
+
+42
+00:01:07,765 --> 00:01:09,604
+Always say which one you use.
+
+43
+00:01:10,124 --> 00:01:11,684
+The full guide, with all the code,
+
+44
+00:01:11,684 --> 00:01:12,939
+is on our website.

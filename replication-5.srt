@@ -1,0 +1,255 @@
+1
+00:00:00,500 --> 00:00:02,060
+Does keeping politicians away
+
+2
+00:00:02,060 --> 00:00:03,180
+from the central bank
+
+3
+00:00:03,180 --> 00:00:04,860
+keep prices calm?
+
+4
+00:00:04,860 --> 00:00:08,050
+A study from 2025 finds a link.
+
+5
+00:00:08,220 --> 00:00:09,140
+We rebuilt it.
+
+6
+00:00:09,140 --> 00:00:11,090
+Then one strange number turned up.
+
+7
+00:00:11,510 --> 00:00:12,590
+A government in charge
+
+8
+00:00:12,590 --> 00:00:14,670
+of the central bank can be tempted.
+
+9
+00:00:14,670 --> 00:00:16,190
+Keep interest rates low
+
+10
+00:00:16,190 --> 00:00:17,230
+before an election,
+
+11
+00:00:17,230 --> 00:00:19,026
+and prices rise later.
+
+12
+00:00:19,195 --> 00:00:20,755
+So many countries passed laws
+
+13
+00:00:20,755 --> 00:00:22,183
+that keep politicians out.
+
+14
+00:00:22,603 --> 00:00:24,643
+The study scores each country's law,
+
+15
+00:00:24,643 --> 00:00:26,163
+from zero to one.
+
+16
+00:00:26,163 --> 00:00:27,843
+Then it asks if a higher score
+
+17
+00:00:27,843 --> 00:00:29,283
+goes with lower inflation
+
+18
+00:00:29,283 --> 00:00:30,168
+the next year.
+
+19
+00:00:30,338 --> 00:00:31,818
+The author built the scores,
+
+20
+00:00:31,818 --> 00:00:32,618
+and does not claim
+
+21
+00:00:32,618 --> 00:00:33,794
+to prove a cause.
+
+22
+00:00:34,214 --> 00:00:35,854
+We ran it with our own code.
+
+23
+00:00:35,854 --> 00:00:38,894
+The study says minus 0.127.
+
+24
+00:00:38,894 --> 00:00:41,542
+We get minus 0.127.
+
+25
+00:00:41,712 --> 00:00:42,712
+More independence,
+
+26
+00:00:42,712 --> 00:00:43,935
+lower inflation.
+
+27
+00:00:44,355 --> 00:00:45,915
+Now the strange number.
+
+28
+00:00:45,915 --> 00:00:48,075
+Inflation can fall below zero,
+
+29
+00:00:48,075 --> 00:00:49,195
+and the method cannot
+
+30
+00:00:49,195 --> 00:00:50,955
+take the logarithm of that.
+
+31
+00:00:50,955 --> 00:00:53,755
+So the file first adds 25.3
+
+32
+00:00:53,755 --> 00:00:54,898
+to every value.
+
+33
+00:00:55,068 --> 00:00:57,668
+That turns Iraq, in 1981,
+
+34
+00:00:57,668 --> 00:00:59,428
+into an extreme point.
+
+35
+00:00:59,428 --> 00:01:01,028
+One value out of thousands
+
+36
+00:01:01,028 --> 00:01:03,174
+carries about a quarter of the result.
+
+37
+00:01:03,344 --> 00:01:03,944
+Take it out,
+
+38
+00:01:03,944 --> 00:01:04,984
+and the link shrinks.
+
+39
+00:01:04,984 --> 00:01:06,266
+But it is still there.
+
+40
+00:01:06,686 --> 00:01:07,846
+A harder test.
+
+41
+00:01:07,846 --> 00:01:10,246
+Since the 1980s, most countries
+
+42
+00:01:10,246 --> 00:01:11,526
+made their central banks
+
+43
+00:01:11,526 --> 00:01:12,726
+more independent.
+
+44
+00:01:12,726 --> 00:01:15,206
+In most, inflation also fell.
+
+45
+00:01:15,206 --> 00:01:17,066
+The two may only share a trend.
+
+46
+00:01:17,236 --> 00:01:19,036
+So we removed the world's trend.
+
+47
+00:01:19,036 --> 00:01:20,396
+Half of the link is left.
+
+48
+00:01:20,396 --> 00:01:21,694
+And it is still clear.
+
+49
+00:01:21,864 --> 00:01:22,944
+Compare each country
+
+50
+00:01:22,944 --> 00:01:24,304
+only with its own past,
+
+51
+00:01:24,304 --> 00:01:25,664
+and the link is larger,
+
+52
+00:01:25,664 --> 00:01:26,769
+but less certain.
+
+53
+00:01:27,189 --> 00:01:29,389
+Does that prove a cause? No.
+
+54
+00:01:29,389 --> 00:01:31,229
+Countries may free the central bank
+
+55
+00:01:31,229 --> 00:01:32,029
+just when they decide
+
+56
+00:01:32,029 --> 00:01:34,092
+to fight inflation in other ways.
+
+57
+00:01:34,262 --> 00:01:35,022
+But the link held
+
+58
+00:01:35,022 --> 00:01:36,382
+in every test we planned
+
+59
+00:01:36,382 --> 00:01:37,582
+on the full record.
+
+60
+00:01:37,582 --> 00:01:39,342
+With measured prices only,
+
+61
+00:01:39,342 --> 00:01:40,330
+just barely.
+
+62
+00:01:40,850 --> 00:01:42,410
+The full write-up, the code,
+
+63
+00:01:42,410 --> 00:01:43,210
+and every limit
+
+64
+00:01:43,210 --> 00:01:44,400
+are on our website.

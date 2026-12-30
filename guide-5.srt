@@ -1,0 +1,159 @@
+1
+00:00:00,500 --> 00:00:02,060
+One value, out of thousands,
+
+2
+00:00:02,060 --> 00:00:03,340
+can bend a result.
+
+3
+00:00:03,340 --> 00:00:04,744
+Here is how to find it.
+
+4
+00:00:04,914 --> 00:00:05,914
+Five short steps,
+
+5
+00:00:05,914 --> 00:00:07,302
+with one small file.
+
+6
+00:00:07,722 --> 00:00:08,482
+Step one.
+
+7
+00:00:08,482 --> 00:00:10,322
+Get the paper and the data.
+
+8
+00:00:10,322 --> 00:00:11,282
+The study links
+
+9
+00:00:11,282 --> 00:00:12,722
+independent central banks
+
+10
+00:00:12,722 --> 00:00:14,162
+to lower inflation.
+
+11
+00:00:14,162 --> 00:00:17,703
+The number to match is minus 0.127.
+
+12
+00:00:17,873 --> 00:00:19,273
+The author's file is free,
+
+13
+00:00:19,273 --> 00:00:20,802
+and needs no account.
+
+14
+00:00:21,222 --> 00:00:23,182
+Step two. Fit the line.
+
+15
+00:00:23,182 --> 00:00:24,622
+Relate this year's inflation
+
+16
+00:00:24,622 --> 00:00:25,742
+to last year's score,
+
+17
+00:00:25,742 --> 00:00:27,541
+and to last year's inflation.
+
+18
+00:00:27,961 --> 00:00:29,921
+Step three. Match the number.
+
+19
+00:00:29,921 --> 00:00:32,881
+The paper says minus 0.127.
+
+20
+00:00:32,881 --> 00:00:35,490
+We get minus 0.127.
+
+21
+00:00:35,910 --> 00:00:38,110
+Step four. Look for odd values.
+
+22
+00:00:38,110 --> 00:00:39,630
+Sort the inflation column,
+
+23
+00:00:39,630 --> 00:00:41,310
+and read the lowest rows.
+
+24
+00:00:41,310 --> 00:00:43,710
+Most values sit near 3.5.
+
+25
+00:00:43,710 --> 00:00:45,630
+Iraq, in 1981,
+
+26
+00:00:45,630 --> 00:00:47,413
+sits below minus 11.
+
+27
+00:00:47,583 --> 00:00:48,583
+Leave that value out,
+
+28
+00:00:48,583 --> 00:00:49,703
+and run it again.
+
+29
+00:00:49,703 --> 00:00:52,229
+Minus 0.097.
+
+30
+00:00:52,649 --> 00:00:55,089
+Step five. Remove the world's trend.
+
+31
+00:00:55,089 --> 00:00:56,769
+Take away each year's average,
+
+32
+00:00:56,769 --> 00:00:57,729
+and compare countries
+
+33
+00:00:57,729 --> 00:00:59,009
+within the same year.
+
+34
+00:00:59,009 --> 00:01:01,422
+Minus 0.063.
+
+35
+00:01:01,842 --> 00:01:03,882
+The link gets smaller in both tests,
+
+36
+00:01:03,882 --> 00:01:05,402
+but it does not go away.
+
+37
+00:01:05,402 --> 00:01:07,082
+A match is the start of a check,
+
+38
+00:01:07,082 --> 00:01:08,016
+not the end.
+
+39
+00:01:08,536 --> 00:01:10,096
+The full guide, with all the code,
+
+40
+00:01:10,096 --> 00:01:11,350
+is on our website.

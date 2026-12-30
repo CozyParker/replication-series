@@ -1,0 +1,191 @@
+1
+00:00:00,500 --> 00:00:02,380
+One line falls for 20 years.
+
+2
+00:00:02,380 --> 00:00:03,580
+Another one rises.
+
+3
+00:00:03,580 --> 00:00:04,596
+Are they linked?
+
+4
+00:00:04,766 --> 00:00:05,846
+Five short steps,
+
+5
+00:00:05,846 --> 00:00:07,402
+with the authors’ own file.
+
+6
+00:00:07,822 --> 00:00:08,582
+Step one.
+
+7
+00:00:08,582 --> 00:00:10,422
+Get the paper and the data.
+
+8
+00:00:10,422 --> 00:00:11,942
+Each month, how many people
+
+9
+00:00:11,942 --> 00:00:13,782
+cannot name the inflation rate?
+
+10
+00:00:13,782 --> 00:00:15,302
+The study finds fewer of them
+
+11
+00:00:15,302 --> 00:00:16,762
+when inflation is high.
+
+12
+00:00:17,182 --> 00:00:18,902
+Step two. Match the number.
+
+13
+00:00:18,902 --> 00:00:21,622
+The paper says −0.96.
+
+14
+00:00:21,622 --> 00:00:22,747
+We get the same.
+
+15
+00:00:23,167 --> 00:00:23,927
+Step three.
+
+16
+00:00:23,927 --> 00:00:25,287
+Look at both lines.
+
+17
+00:00:25,287 --> 00:00:27,607
+From the 1980s to the 2000s,
+
+18
+00:00:27,607 --> 00:00:28,727
+inflation fell,
+
+19
+00:00:28,727 --> 00:00:30,087
+and the share rose.
+
+20
+00:00:30,087 --> 00:00:31,687
+One slow change like this
+
+21
+00:00:31,687 --> 00:00:33,038
+can make the whole link.
+
+22
+00:00:33,458 --> 00:00:34,138
+Step four.
+
+23
+00:00:34,138 --> 00:00:35,578
+Take out the slow change.
+
+24
+00:00:35,578 --> 00:00:36,698
+With a straight trend,
+
+25
+00:00:36,698 --> 00:00:38,058
+the link is half as large,
+
+26
+00:00:38,058 --> 00:00:39,191
+and not clear.
+
+27
+00:00:39,361 --> 00:00:40,041
+With a curve,
+
+28
+00:00:40,041 --> 00:00:41,961
+or in changes over 12 months,
+
+29
+00:00:41,961 --> 00:00:43,184
+nothing is left.
+
+30
+00:00:43,604 --> 00:00:44,524
+Step five.
+
+31
+00:00:44,524 --> 00:00:46,124
+Move one line along the other,
+
+32
+00:00:46,124 --> 00:00:48,124
+so that the months no longer fit.
+
+33
+00:00:48,124 --> 00:00:49,724
+In 12% of these shifts,
+
+34
+00:00:49,724 --> 00:00:51,404
+the link looks as strong.
+
+35
+00:00:51,404 --> 00:00:52,524
+In a clear result,
+
+36
+00:00:52,524 --> 00:00:53,632
+this should be rare.
+
+37
+00:00:54,052 --> 00:00:54,892
+This does not show
+
+38
+00:00:54,892 --> 00:00:56,492
+that the paper is wrong.
+
+39
+00:00:56,492 --> 00:00:58,492
+Inflation fell slowly too,
+
+40
+00:00:58,492 --> 00:00:59,772
+so a trend can take away
+
+41
+00:00:59,772 --> 00:01:00,972
+a real effect.
+
+42
+00:01:00,972 --> 00:01:03,052
+The authors do not claim a cause.
+
+43
+00:01:03,052 --> 00:01:04,172
+And in the euro area,
+
+44
+00:01:04,172 --> 00:01:05,665
+the link holds better.
+
+45
+00:01:05,835 --> 00:01:07,555
+But when two lines move slowly,
+
+46
+00:01:07,555 --> 00:01:08,904
+test the link this way.
+
+47
+00:01:09,424 --> 00:01:10,984
+The full guide, with all the code,
+
+48
+00:01:10,984 --> 00:01:12,239
+is on our website.
