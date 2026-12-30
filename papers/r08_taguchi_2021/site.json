@@ -39,8 +39,10 @@
     "source": "Data: Fernández-Olmos et al. (2025), Zenodo 14786273, CC BY 4.0; International Monetary Fund, World Economic Outlook, April 2021."
   },
   "published_date": "2026-12-28",
-  "updated_date": "2026-12-28",
-  "corrections": [],
+  "updated_date": "2026-12-30",
+  "corrections": [
+    {"date": "2026-12-30", "text": "Added two planned checks that the write-up had left out. With projects below USD 1 million included, the estimate is 0.219 instead of 0.212 (p = 0.04). A second way to get the p-value for the log version by OLS (Ordinary Least Squares), a wild cluster bootstrap, gives 0.0001. Neither weakens the result."}
+  ],
   "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:share:7543281268558561281/",
   "summary": [
     "A 2021 study found that infrastructure projects backed by a development bank are larger. Its main estimate implies about 17%.",
