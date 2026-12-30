@@ -1,5 +1,5 @@
 {
-  "published": false,
+  "published": true,
   "kind": "Replication guide",
   "slug": "replicate-does-it-last",
   "title": "How to test if an effect lasts",

@@ -1,5 +1,5 @@
 {
-  "published": false,
+  "published": true,
   "kind": "Replication guide",
   "slug": "replicate-inflation-attention",
   "title": "How to test a link between two slow series: inflation and attention",
