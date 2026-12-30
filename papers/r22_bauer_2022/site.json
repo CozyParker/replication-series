@@ -1,0 +1,109 @@
+{
+  "published": false,
+  "slug": "do-fed-meetings-calm-markets",
+  "short_cite": "Bauer, Lakdawala and Mueller (2022)",
+  "paper_title": "Market-Based Monetary Policy Uncertainty",
+  "journal": "Economic Journal, 2022",
+  "paper_url": "https://doi.org/10.1093/ej/ueab086",
+  "theme": "Monetary policy",
+  "unit": "days",
+  "question": "Do meetings of the Federal Reserve calm the markets?",
+  "main_limit": "Uncertainty and prices are measured over the same day. They move together, but that does not prove which one moves the other. This caution is ours. The link is weaker, and not clear, without the years with rates near zero, and the authors say that it seems especially strong in those years.",
+  "guide": "replicate-one-day-that-counts",
+  "one": "When a Federal Reserve meeting makes the future of interest rates clearer, long-term rates fall a little. We get the paper's number. For shares, one day carries more than half of the result.",
+  "landing": {
+    "big": "0.68",
+    "text": "is how much the 10-year interest rate moves with one point more uncertainty on Federal Reserve meeting days. We get the paper's number. For shares, one day in August 2011 carries more than half of the result."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Does a meeting of the Federal Reserve calm the markets?",
+      "The Federal Reserve is the central bank of the United States. The study takes 197 of its meetings, 1994 to 2020. It reads from option prices (contracts that pay out if rates move) how uncertain investors are about future interest rates.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "0.68",
+      "points: how much the 10-year interest rate moves with one point more uncertainty, beyond the surprise in the rate decision.",
+      "The 95% interval runs from 0.21 to 1.16. Uncertainty fell at 160 of the 197 meetings, usually by a little: 0.016 points on average.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "0.68",
+      "Our own code gives the same number.",
+      "All 162 printed numbers that we compared match. Leave out any single meeting, and it stays clear (0.54 to 0.84). Without the years with rates near zero it is 0.35 and not clear.",
+      "gn"
+    ],
+    [
+      "Shares: one day",
+      "-3.8",
+      "percent for one point more uncertainty without 9 August 2011. With that day it is -8.7. Neither is clear.",
+      "On that day shares rose by 4.7%. But the day before they had fallen by 6.7%, so a part may be a rebound.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "Uncertainty and markets move together, on ordinary days too.",
+      "What is special about meetings is that uncertainty usually falls. Both move on the same day, so this does not prove a cause.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "The link with long-term interest rates",
+    "subtitle": "Change in the 10-year interest rate for one percentage point more uncertainty, in percentage points.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "10-year yield",
+    "se_column": "se",
+    "axis": [
+      -0.4,
+      2
+    ],
+    "ticks": [
+      0,
+      0.5,
+      1,
+      1.5
+    ],
+    "digits": 2,
+    "headline_check": "headline",
+    "headline_label": "All 197 meetings, our estimate",
+    "rows": [
+      {
+        "check": "without 9 August 2011",
+        "label": "Without 9 August 2011"
+      },
+      {
+        "check": "before July 2007",
+        "label": "Meetings before July 2007"
+      },
+      {
+        "check": "after June 2009",
+        "label": "Meetings after June 2009"
+      },
+      {
+        "check": "ordinary days",
+        "label": "Ordinary days, surprise not held equal"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. The surprise in the rate decision is held equal, but not on ordinary days, because the data have none for them. The difference between early and late meetings is not clear. Without the years with rates near zero it is 0.35 and not clear.",
+    "source": "Data: Bauer, Lakdawala and Mueller, Zenodo 5566246, CC BY 4.0 (Creative Commons Attribution)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "A central bank moves markets by what it does with the interest rate today. The paper says that it also moves them by making the future of rates more certain or less certain. The authors read uncertainty from option prices and follow it over 197 meeting days of the Federal Reserve. When uncertainty falls, long-term interest rates fall too: by 0.68 points for one point less uncertainty, beyond the surprise in the decision itself. A typical change is only 0.025 points, so a typical effect is about 0.02 points. We get the same number. All 162 printed numbers that we compared match.",
+    "For long-term rates the result passes most of our checks. It holds without any single meeting and with other ways to measure the surprise. It is weaker, and not clear, without the 15 meetings with the largest changes (0.47) and without the years with rates near zero (0.35). The authors say that it seems especially strong in those years, which fits.",
+    "For shares the paper prints -8.7 percent, which is not quite clear. One day carries more than half of it. On 9 August 2011 the Federal Reserve signalled a long time of low rates, and shares rose by 4.7%, after a fall of 6.7% the day before. Without that day it is -3.8 and not clear. The authors say that their results hold without influential days; we did not find those results in the part of the text that we could read. The link is not made by that day alone: it is there on ordinary days, and when crisis and unscheduled meetings are added.",
+    "Uncertainty and markets move together on ordinary days too. What is special about meetings is that uncertainty usually falls.",
+    "Last, we tested an idea of our own, written down before: fright moves shares more than relief. We found no support for it, at meetings or on ordinary days. At meetings the test is weak, because uncertainty rose at only 37 of them."
+  ],
+  "visuals": {
+    "art": "calm"
+  }
+}

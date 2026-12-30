@@ -1,0 +1,8 @@
+check,variable,coef,se,N
+headline,10-year yield,0.6849,0.2425,197
+without 9 August 2011,10-year yield,0.5379,0.2293,196
+before July 2007,10-year yield,0.4681,0.2466,108
+after June 2009,10-year yield,1.1395,0.3309,89
+ordinary days,10-year yield,0.7473,0.0615,6513
+shares,S&P 500,-8.6579,4.9504,197
+shares without 9 August 2011,S&P 500,-3.8368,3.0015,196

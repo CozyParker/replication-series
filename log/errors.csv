@@ -184,3 +184,13 @@ r21-09,r21,2026-12-30,before,Planned check not run,"We had planned to compare th
 r21-10,r21,2026-12-30,before,Rule missed,An output file showed a result for a trait held by fewer than five people.,audit,Removed.
 r21-11,r21,2026-12-30,before,Limit left out,"The main video showed the limits of one result for about a second, too short to read.",audit,Now spoken and shown for several seconds.
 r21-12,r21,2026-12-30,before,Limit left out,"The post, the video and the page gave the choices of the third round without saying that only a few chosen receivers were used.",audit,Added.
+r22-01,r22,2026-12-30,before,Wrong source,"The printed numbers were first taken from the working paper. For the dollar, 13 of 15 did not match. The accepted manuscript, read later, prints newer numbers, and ours match them.",self,The accepted manuscript is now the source for Tables 2 to 4.
+r22-02,r22,2026-12-30,before,Method error,"The locked plan compares meetings with ordinary days, with the policy surprise held equal. The data have no surprise for ordinary days.",self,"Run without the surprise, and again with the 2-year yield held equal. Both are reported."
+r22-03,r22,2026-12-30,before,Misleading wording,"The write-up said that the authors do not claim proof. They write of effects, and use 9 August 2011 as their own example for yields.",audit,Corrected. The caution on cause is now named as ours.
+r22-04,r22,2026-12-30,before,Left out,The weak result without the years near zero stood without the authors' own statement that it seems especially strong in those years.,audit,Added.
+r22-05,r22,2026-12-30,before,Left out,"Nine planned checks on shares, the rebuilt inputs and the sizes for five outcomes were missing from the write-up.",audit,All are in the write-up now.
+r22-06,r22,2026-12-30,before,Coding error,"Our count of ordinary days was one too high, because the authors' code leaves out the last day.",audit,Corrected. All 162 numbers match.
+r22-07,r22,2026-12-30,before,Wrong statement,"The corrected write-up said that no planned check makes the share number clear. Two do: all 229 announcements, and meetings without the surprise held.",audit,Corrected.
+r22-08,r22,2026-12-30,before,Limit left out,"The picture, a site card and the heading of a video scene said that the interest rate number holds, without its limit.",audit,Corrected. The weaker result without the years near zero is named.
+r22-09,r22,2026-12-30,before,Missing label,The dot chart in the video did not say that the surprise is taken out of the dots.,audit,Added.
+r22-10,r22,2026-12-30,before,Misleading wording,The log page said that the second check of the numbers passed. It passed with two wording corrections still to make.,audit,Corrected.

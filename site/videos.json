@@ -1,5 +1,29 @@
 [
   {
+    "slug": "fed-meetings-video",
+    "short": "Do meetings calm markets?",
+    "youtube": "",
+    "title": "Can a central bank calm the markets? A study, checked",
+    "published_date": "2026-12-30",
+    "seconds": 78,
+    "image": "video-fed-meetings-video.webp",
+    "text": "We rebuilt a study of 197 Federal Reserve meetings, then looked for single days that carry a result.",
+    "paper": "do-fed-meetings-calm-markets",
+    "transcript": "Can a central bank calm the markets? A study of the Federal Reserve says yes. We checked it. The Federal Reserve sets interest rates in the United States. After most of its meetings, the future of those rates looks clearer. Uncertainty falls. On those days, the study says, long-term interest rates fall too, and shares tend to rise. We rebuilt it. For long-term rates, we get the same number as the paper. And it passes most of our checks. But look at shares. One day stands out: 9 August 2011. The Federal Reserve signalled a long time of low rates, and shares rose by almost 5%. But the day before, they had fallen by almost 7%. So part of this may be a rebound. The link with shares was not quite clear to begin with. Without that one day, it is less than half as strong. And on ordinary days, without a meeting, markets and uncertainty move together too. What is special about meetings is that uncertainty usually falls. They move on the same day. That does not prove which one moves the other. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "one-day-that-counts",
+    "short": "Does one day make it?",
+    "youtube": "",
+    "title": "Does one day make the result? Check it in five steps",
+    "published_date": "2026-12-30",
+    "seconds": 72,
+    "image": "video-one-day-that-counts.webp",
+    "text": "Leave out one day at a time, then look at the day that counts.",
+    "guide": "replicate-one-day-that-counts",
+    "transcript": "A result can hang on a single day. Does yours? You can find out in five short steps. Step one. Get the data. One small file has 197 meetings of the Federal Reserve, and how shares and interest rates moved on each of those days. Step two. Match the paper's number. When uncertainty is one point higher, shares are 8.66% lower. We get the same. Step three. Leave out one day at a time, and run it again. That gives 197 results. Almost all are close to the first. One is far away. Step four. Look at that day. On 9 August 2011, shares rose by almost 5%. But the day before, they had fallen by almost 7%. Step five. Report both. With the day, it is minus 8.7. Without it, minus 3.8. Neither is clear. Do not just delete the day. It is real. Say what it does to the result. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "trust-in-women-india-video",
     "short": "A woman trusted less?",
     "youtube": "",

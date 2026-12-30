@@ -1,0 +1,15 @@
+look,what,coef,se,p,lo,hi,n
+A1,5-year yield: without 9 August 2011,0.47488,0.209,0.02418,0.06265,0.8871,196
+A1,10-year yield: without 9 August 2011,0.53795,0.22928,0.01998,0.08573,0.99016,196
+A1,"10-year yield, inflation-protected: without 9 August 2011",0.55155,0.24039,0.02313,0.07664,1.02647,156
+A1,S&P 500: without 9 August 2011,-3.83683,3.00145,0.20267,-9.75669,2.08303,196
+A1,VIX: without 9 August 2011,7.8228,3.37391,0.02146,1.16833,14.47727,196
+A1,dollar index: without 9 August 2011,2.26835,1.62834,0.16522,-0.94349,5.48019,194
+A1,"S&P 500, third column: without 9 August 2011",-5.72749,3.1867,0.07387,-12.01313,0.55816,196
+A1,"S&P 500, after June 2009: without 9 August 2011",-1.08604,7.35636,0.88298,-15.71246,13.54037,88
+A2,10-year yield: all 228 announcements but 9 August 2011,0.80727,0.24703,0.00125,0.32049,1.29405,228
+A2,S&P 500: all 228 announcements but 9 August 2011,-12.2462,4.51027,0.00714,-21.13397,-3.35842,228
+A2,VIX: all 228 announcements but 9 August 2011,21.76685,5.13444,3e-05,11.64911,31.88459,228
+A3,"10-year yield: ordinary days without July 2007 to June 2009, no surprise",0.90349,0.05648,0.0,0.79277,1.01421,6032
+A3,"S&P 500: ordinary days without July 2007 to June 2009, no surprise",-6.01434,0.89594,0.0,-7.77069,-4.25798,6024
+A3,"VIX: ordinary days without July 2007 to June 2009, no surprise",11.4589,1.28272,0.0,8.94431,13.97348,6020

@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-one-day-that-counts",
+  "title": "How to check if one day makes the result",
+  "short": "Does one day make the result?",
+  "facts": "Five steps, one small file, one short script",
+  "main_trap": "One extreme day can carry a result, and the table does not show it.",
+  "summary": "A study links uncertainty about interest rates to share prices on 197 days. Rebuild the number on your own computer, then leave out one day at a time and see what happens. You need one small file and about 30 lines of Python.",
+  "data_url": "https://zenodo.org/records/5566246",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}
