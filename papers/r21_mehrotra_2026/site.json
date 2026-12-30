@@ -1,0 +1,112 @@
+{
+  "published": false,
+  "slug": "trust-in-women-india",
+  "short_cite": "Mehrotra (2026)",
+  "paper_title": "Stereotypes or prejudice: Behavioral evidence of gender discrimination from rural India",
+  "journal": "Journal of Behavioral and Experimental Economics, 2026",
+  "paper_url": "https://doi.org/10.1016/j.socec.2026.102556",
+  "theme": "Gender studies",
+  "unit": "people",
+  "question": "Do villagers trust a woman with less money than a man?",
+  "main_limit": "The people who later drew a woman's name had already sent less before they knew any name. The draw was blind, so chance is the likely reason. With that held equal the effect is smaller and not clear, but a real effect is still possible. This is one lot with 472 people and 44 names.",
+  "guide": "replicate-look-before-the-draw",
+  "one": "In a game in Chhattisgarh, women got 1.90 rupees less than men, and we get the same number. But the people who drew a woman had already sent less before they knew any name.",
+  "landing": {
+    "big": "-1.90 rupees",
+    "text": "is how much less women got than men in a trust game in Chhattisgarh. We get the same number. But the people who drew a woman had already sent less before they knew any name, so the name may explain only a part."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "People can send money to a stranger. Do they send less to a woman?",
+      "Chhattisgarh, 2016. 472 people had 50 rupees each. The sum they sent was tripled, and the stranger decided what to send back. In round 1 there was no name. In round 2 they drew the name of a woman or a man.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "-1.90",
+      "rupees: how much less women got than men in round 2.",
+      "Men got 9.9 rupees on average. The 95% interval of the difference runs from -3.5 to -0.3.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "-1.90",
+      "Our own code gives the same number from the raw file.",
+      "391 of 418 printed numbers match at the printed digits. 23 more differ by one in the last digit, and four differ more; none of these is a main result.",
+      "gn"
+    ],
+    [
+      "The round before",
+      "-1.48",
+      "rupees: the people who later drew a woman had already sent less, before any name (interval -3.1 to +0.2).",
+      "With this held equal, the effect is -1.08 (interval -2.5 to +0.3), which is not clear. The draw was blind, so chance is the likely reason, and not a fault of the author.",
+      "dk"
+    ],
+    [
+      "What it means",
+      "",
+      "The name may explain only a part of the difference. A real effect is still possible.",
+      "People were also asked how much they expect back: 53% of the tripled money from a woman, 56% from a man, which is no clear difference. Only those who had sent money were asked.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "The gap was partly there before the name",
+    "subtitle": "Rupees sent by people who drew a woman, minus those who drew a man.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "rupees",
+    "se_column": "se",
+    "axis": [
+      -5.5,
+      3
+    ],
+    "ticks": [
+      -4,
+      -2,
+      0,
+      2
+    ],
+    "digits": 2,
+    "headline_check": "headline",
+    "headline_label": "Round 2, name known, our estimate",
+    "rows": [
+      {
+        "check": "round 1 later",
+        "label": "Round 1, before any name, same people"
+      },
+      {
+        "check": "held equal",
+        "label": "Round 2, round 1 held equal"
+      },
+      {
+        "check": "giving",
+        "label": "Round 2, giving game"
+      },
+      {
+        "check": "women senders",
+        "label": "Round 2, women as senders"
+      },
+      {
+        "check": "men senders",
+        "label": "Round 2, men as senders"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. Village and interviewer are held equal. In the giving game nothing can come back. With round 1 held equal, the effect is -0.78 for women as senders and -1.34 for men, both not clear (added later).",
+    "source": "Data: Mehrotra, Zenodo 17109143, CC BY 4.0 (Creative Commons Attribution)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "In a game with real money, 472 people in Chhattisgarh got 50 rupees each and could send a part to a stranger. The sum was tripled, and the stranger decided how much to send back. So sending money shows trust. In round 1 nobody said who the stranger was. In round 2 people drew a first name and heard if it was a woman or a man. Women got 1.90 rupees less than men. We rebuilt the study and get the same number. 391 of 418 printed numbers match at the printed digits. 23 more differ by one in the last digit, and four differ more; none of these is a main result.",
+    "Then we looked at round 1. The people who later drew a woman had already sent 1.48 rupees less, before they knew any name. The name cannot have caused that. The draw was blind, so chance is the likely reason. With round 1 held equal, 1.08 rupees are left, with an interval from 2.5 less to 0.3 more. So the paper's main number is not settled, but a real effect is still possible.",
+    "The author concludes that people act on a belief, that women send less back, and not on dislike. The data hold a question on this that the paper does not report. People did not clearly expect less from a woman (53% against 56%). But only those who had sent money were asked, after their choice, so this is a hint. In a third round, 83% kept a woman whom they had drawn and 71% a man. That speaks against dislike, as the author says, though only a few chosen receivers were used.",
+    "Last, we tested an idea of our own, written down before: a name moves the undecided most. We found no support for it, but that test could only find a large difference."
+  ],
+  "visuals": {
+    "art": "trust"
+  }
+}

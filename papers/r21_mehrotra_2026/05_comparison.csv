@@ -1,0 +1,420 @@
+spec,outcome,paper_coef,paper_se,paper_n,my_coef,my_se,my_n,sign_match,sig_match,ratio,grade,table_ref,note
+Headline,"rupees sent in the trust game, round 2, woman against man",-1.9,0.83,472,-1.9039,0.8297,472,True,True,1.002,Exact,"Table 3, panel B, column 1",article read through a web tool
+P1,"g1 all, column n1",472.0,,,472.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 all, column mean1",9.58,,,9.57627,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 all, column sd1",9.36,,,9.36013,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 all, column n2",472.0,,,472.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 all, column mean2",8.78,,,8.78178,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 all, column sd2",9.27,,,9.27001,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 all, column p",0.19,,,0.19043,,,True,,1.002,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 ff, column n1",121.0,,,121.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 ff, column mean1",9.17,,,9.17355,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 ff, column sd1",8.67,,,8.6686,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 ff, column n2",119.0,,,119.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 ff, column mean2",7.61,,,7.60504,,,True,,0.999,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 ff, column sd2",6.95,,,6.94557,,,True,,0.999,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 ff, column p",0.12,,,0.12296,,,True,,1.025,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mf, column n1",118.0,,,118.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mf, column mean1",10.21,,,10.21186,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mf, column sd1",8.85,,,8.85288,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mf, column n2",116.0,,,116.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mf, column mean2",7.8,,,7.80172,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mf, column sd2",7.73,,,7.72598,,,True,,0.999,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mf, column p",0.03,,,0.02741,,,True,,0.914,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-f, column n1",239.0,,,239.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-f, column mean1",9.69,,,9.68619,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-f, column sd1",8.76,,,8.7571,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-f, column n2",235.0,,,235.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-f, column mean2",7.7,,,7.70213,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-f, column sd2",7.32,,,7.32609,,,True,,1.001,Within one unit of the last digit,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-f, column p",0.0,,,0.00769,,,True,,,Within one unit of the last digit,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 fm, column n1",118.0,,,118.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 fm, column mean1",9.66,,,9.66102,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 fm, column sd1",9.38,,,9.37648,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 fm, column n2",120.0,,,120.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 fm, column mean2",10.0,,,10.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 fm, column sd2",10.89,,,10.88519,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 fm, column p",0.8,,,0.79699,,,True,,0.996,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mm, column n1",115.0,,,115.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mm, column mean1",9.26,,,9.26087,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mm, column sd1",10.56,,,10.55984,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mm, column n2",117.0,,,117.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mm, column mean2",9.7,,,9.70085,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mm, column sd2",10.69,,,10.69343,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 mm, column p",0.75,,,0.7528,,,True,,1.004,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-m, column n1",233.0,,,233.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-m, column mean1",9.46,,,9.46352,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-m, column sd1",9.96,,,9.95852,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-m, column n2",237.0,,,237.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-m, column mean2",9.85,,,9.85232,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-m, column sd2",10.77,,,10.76912,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g1 both-m, column p",0.68,,,0.68459,,,True,,1.007,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 all, column n1",472.0,,,472.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 all, column mean1",4.82,,,4.81992,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 all, column sd1",7.01,,,7.01223,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 all, column n2",472.0,,,472.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 all, column mean2",4.38,,,4.375,,,True,,0.999,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 all, column sd2",7.17,,,7.1666,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 all, column p",0.34,,,0.33527,,,True,,0.986,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 ff, column n1",121.0,,,121.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 ff, column mean1",4.38,,,4.38017,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 ff, column sd1",6.97,,,6.96929,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 ff, column n2",119.0,,,119.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 ff, column mean2",3.53,,,3.52941,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 ff, column sd2",5.5,,,5.49857,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 ff, column p",0.3,,,0.29446,,,True,,0.982,Within one unit of the last digit,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mf, column n1",118.0,,,118.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mf, column mean1",4.87,,,4.87288,,,True,,1.001,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mf, column sd1",5.93,,,5.93634,,,True,,1.001,Within one unit of the last digit,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mf, column n2",116.0,,,116.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mf, column mean2",4.48,,,4.48276,,,True,,1.001,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mf, column sd2",6.99,,,6.99003,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mf, column p",0.65,,,0.6461,,,True,,0.994,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-f, column n1",239.0,,,239.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-f, column mean1",4.62,,,4.62343,,,True,,1.001,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-f, column sd1",6.47,,,6.47104,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-f, column n2",235.0,,,235.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-f, column mean2",4.0,,,4.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-f, column sd2",3.19,,,6.28388,,,True,,1.97,Different,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-f, column p",0.29,,,0.28782,,,True,,0.992,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 fm, column n1",118.0,,,118.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 fm, column mean1",4.15,,,4.15254,,,True,,1.001,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 fm, column sd1",5.96,,,5.96661,,,True,,1.001,Within one unit of the last digit,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 fm, column n2",120.0,,,120.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 fm, column mean2",4.21,,,4.20833,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 fm, column sd2",7.48,,,7.47533,,,True,,0.999,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 fm, column p",0.95,,,0.94927,,,True,,0.999,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mm, column n1",115.0,,,115.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mm, column mean1",5.91,,,5.91304,,,True,,1.001,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mm, column sd1",8.8,,,8.80048,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mm, column n2",117.0,,,117.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mm, column mean2",5.3,,,5.29915,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mm, column sd2",8.39,,,8.38951,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 mm, column p",0.59,,,0.5872,,,True,,0.995,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-m, column n1",233.0,,,233.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-m, column mean1",5.02,,,5.02146,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-m, column sd1",7.53,,,7.5358,,,True,,1.001,Within one unit of the last digit,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-m, column n2",237.0,,,237.0,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-m, column mean2",4.75,,,4.74684,,,True,,0.999,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-m, column sd2",7.94,,,7.94174,,,True,,1.0,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"g2 both-m, column p",0.7,,,0.7007,,,True,,1.001,Exact,Table 1,judged at the printed digits; article read through a web tool
+P1,"f1, column 1",0.51,,,0.51018,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1 se, column 1",0.84,,,0.83717,,,True,,0.997,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"n, column 1",472.0,,,472.0,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"r2, column 1",0.07,,,0.07212,,,True,,1.03,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"mean, column 1",9.58,,,9.57627,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1, column 2",0.1,,,0.09482,,,True,,0.948,Within one unit of the last digit,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1 se, column 2",0.87,,,0.86447,,,True,,0.994,Within one unit of the last digit,Table 3A,judged at the printed digits; article read through a web tool
+P1,"n, column 2",471.0,,,471.0,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"r2, column 2",0.11,,,0.11329,,,True,,1.03,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"mean, column 2",9.54,,,9.54352,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1, column 3",-0.1,,,-0.10198,,,True,,1.02,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1 se, column 3",0.02,,,0.02439,,,True,,1.219,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"n, column 3",357.0,,,357.0,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"r2, column 3",0.09,,,0.08617,,,True,,0.957,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"mean, column 3",0.45,,,0.44765,,,True,,0.995,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1, column 4",-0.09,,,-0.09374,,,True,,1.042,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1 se, column 4",0.03,,,0.02472,,,True,,0.824,Within one unit of the last digit,Table 3A,judged at the printed digits; article read through a web tool
+P1,"n, column 4",356.0,,,356.0,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"r2, column 4",0.13,,,0.12755,,,True,,0.981,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"mean, column 4",0.45,,,0.44741,,,True,,0.994,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1, column 5",-0.34,,,-0.3401,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1 se, column 5",0.61,,,0.61276,,,True,,1.005,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"n, column 5",472.0,,,472.0,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"r2, column 5",0.11,,,0.10739,,,True,,0.976,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"mean, column 5",4.82,,,4.81992,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1, column 6",-0.44,,,-0.44148,,,True,,1.003,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f1 se, column 6",0.65,,,0.64606,,,True,,0.994,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"n, column 6",471.0,,,471.0,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"r2, column 6",0.14,,,0.14296,,,True,,1.021,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"mean, column 6",4.79,,,4.78769,,,True,,1.0,Exact,Table 3A,judged at the printed digits; article read through a web tool
+P1,"f2, column 1",-1.9,,,-1.90391,,,True,,1.002,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2 se, column 1",0.83,,,0.82968,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"n, column 1",472.0,,,472.0,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"r2, column 1",0.09,,,0.08705,,,True,,0.967,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"mean, column 1",8.78,,,8.78178,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2, column 2",-1.91,,,-1.91403,,,True,,1.002,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2 se, column 2",0.87,,,0.867,,,True,,0.997,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"n, column 2",471.0,,,471.0,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"r2, column 2",0.11,,,0.11362,,,True,,1.033,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"mean, column 2",8.72,,,8.7155,,,True,,0.999,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2, column 3",-0.08,,,-0.07678,,,True,,0.96,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2 se, column 3",0.02,,,0.02446,,,True,,1.223,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"n, column 3",335.0,,,335.0,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"r2, column 3",0.07,,,0.07105,,,True,,1.015,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"mean, column 3",0.4,,,0.39716,,,True,,0.993,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2, column 4",-0.08,,,-0.08152,,,True,,1.019,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2 se, column 4",0.02,,,0.02438,,,True,,1.219,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"n, column 4",334.0,,,334.0,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"r2, column 4",0.11,,,0.11225,,,True,,1.02,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"mean, column 4",0.4,,,0.39685,,,True,,0.992,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2, column 5",-0.6,,,-0.59554,,,True,,0.993,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2 se, column 5",0.63,,,0.62702,,,True,,0.995,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"n, column 5",472.0,,,472.0,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"r2, column 5",0.09,,,0.09432,,,True,,1.048,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"mean, column 5",4.38,,,4.375,,,True,,0.999,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2, column 6",-0.6,,,-0.6022,,,True,,1.004,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"f2 se, column 6",0.64,,,0.64075,,,True,,1.001,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"n, column 6",471.0,,,471.0,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"r2, column 6",0.14,,,0.13882,,,True,,0.992,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"mean, column 6",4.34,,,4.34183,,,True,,1.0,Exact,Table 3B,judged at the printed digits; article read through a web tool
+P1,"w, column 1",3.06,,,3.05598,,,True,,0.999,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w se, column 1",1.87,,,1.87294,,,True,,1.002,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r, column 1",0.46,,,0.46413,,,True,,1.009,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r se, column 1",0.93,,,0.92555,,,True,,0.995,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr, column 1",-2.52,,,-2.51882,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr se, column 1",1.18,,,1.18071,,,True,,1.001,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"n, column 1",944.0,,,944.0,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r2, column 1",0.07,,,0.07416,,,True,,1.059,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"mean, column 1",9.18,,,9.17903,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w, column 2",2.47,,,2.46997,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w se, column 2",1.87,,,1.87147,,,True,,1.001,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r, column 2",0.29,,,0.28453,,,True,,0.981,Within one unit of the last digit,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r se, column 2",0.92,,,0.9162,,,True,,0.996,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr, column 2",-2.23,,,-2.22674,,,True,,0.999,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr se, column 2",1.18,,,1.17841,,,True,,0.999,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"n, column 2",942.0,,,942.0,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r2, column 2",0.11,,,0.10135,,,True,,0.921,Within one unit of the last digit,Table 3C,judged at the printed digits; article read through a web tool
+P1,"mean, column 2",9.13,,,9.12951,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w, column 3",-0.13,,,-0.13297,,,True,,1.023,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w se, column 3",0.05,,,0.05351,,,True,,1.07,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r, column 3",-0.07,,,-0.0689,,,True,,0.984,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r se, column 3",0.03,,,0.02517,,,True,,0.839,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr, column 3",0.03,,,0.03067,,,True,,1.022,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr se, column 3",0.03,,,0.03384,,,True,,1.128,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"n, column 3",692.0,,,692.0,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r2, column 3",0.08,,,0.07575,,,True,,0.947,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"mean, column 3",0.42,,,0.42321,,,True,,1.008,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w, column 4",-0.13,,,-0.13053,,,True,,1.004,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w se, column 4",0.05,,,0.05388,,,True,,1.078,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r, column 4",-0.07,,,-0.06719,,,True,,0.96,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r se, column 4",0.03,,,0.02522,,,True,,0.841,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr, column 4",0.03,,,0.02895,,,True,,0.965,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr se, column 4",0.03,,,0.03398,,,True,,1.133,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"n, column 4",690.0,,,690.0,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r2, column 4",0.1,,,0.09719,,,True,,0.972,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"mean, column 4",0.42,,,0.42294,,,True,,1.007,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w, column 5",-0.02,,,0.0204,,,False,,-1.02,Different,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w se, column 5",1.39,,,1.38781,,,True,,0.998,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r, column 5",-0.29,,,-0.2929,,,True,,1.01,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r se, column 5",0.68,,,0.68411,,,True,,1.006,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr, column 5",-0.31,,,-0.31026,,,True,,1.001,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr se, column 5",0.89,,,0.88527,,,True,,0.995,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"n, column 5",944.0,,,944.0,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r2, column 5",0.09,,,0.09436,,,True,,1.048,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"mean, column 5",4.6,,,4.59746,,,True,,0.999,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w, column 6",-0.13,,,-0.13322,,,True,,1.025,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"w se, column 6",1.39,,,1.38815,,,True,,0.999,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r, column 6",-0.33,,,-0.32988,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r se, column 6",0.7,,,0.6698,,,True,,0.957,Different,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr, column 6",0.24,,,-0.23717,,,False,,-0.988,Different,Table 3C,judged at the printed digits; article read through a web tool
+P1,"wr se, column 6",0.88,,,0.87915,,,True,,0.999,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"n, column 6",942.0,,,942.0,,,True,,1.0,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"r2, column 6",0.13,,,0.13257,,,True,,1.02,Exact,Table 3C,judged at the printed digits; article read through a web tool
+P1,"mean, column 6",4.57,,,4.56476,,,True,,0.999,Within one unit of the last digit,Table 3C,judged at the printed digits; article read through a web tool
+P1,"f, column 1",0.14,,,0.13831,,,True,,0.988,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"f se, column 1",0.05,,,0.05428,,,True,,1.086,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h, column 1",0.1,,,0.10318,,,True,,1.032,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h se, column 1",0.06,,,0.05675,,,True,,0.946,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"n, column 1",235.0,,,235.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"r2, column 1",0.13,,,0.13239,,,True,,1.018,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"mean, column 1",0.77,,,0.77447,,,True,,1.006,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"joint p, column 1",0.01,,,0.0128,,,True,,1.28,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"high = female p, column 1",0.63,,,0.63605,,,True,,1.01,Within one unit of the last digit,Table 4,judged at the printed digits; article read through a web tool
+P1,"f, column 2",0.12,,,0.11869,,,True,,0.989,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"f se, column 2",0.06,,,0.05608,,,True,,0.935,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h, column 2",0.11,,,0.11095,,,True,,1.009,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h se, column 2",0.06,,,0.0579,,,True,,0.965,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"n, column 2",234.0,,,234.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"r2, column 2",0.2,,,0.20267,,,True,,1.013,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"mean, column 2",0.77,,,0.7735,,,True,,1.005,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"joint p, column 2",0.03,,,0.03031,,,True,,1.01,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"high = female p, column 2",0.91,,,0.91733,,,True,,1.008,Within one unit of the last digit,Table 4,judged at the printed digits; article read through a web tool
+P1,"f, column 3",0.02,,,0.01547,,,True,,0.773,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"f se, column 3",0.08,,,0.07658,,,True,,0.957,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h, column 3",-0.02,,,-0.02259,,,True,,1.129,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h se, column 3",0.08,,,0.08114,,,True,,1.014,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"f_fs, column 3",0.24,,,0.24798,,,True,,1.033,Within one unit of the last digit,Table 4,judged at the printed digits; article read through a web tool
+P1,"f_fs se, column 3",0.11,,,0.10782,,,True,,0.98,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h_fs, column 3",0.26,,,0.25871,,,True,,0.995,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h_fs se, column 3",0.11,,,0.10886,,,True,,0.99,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"fs, column 3",-0.19,,,-0.18617,,,True,,0.98,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"fs se, column 3",0.11,,,0.10734,,,True,,0.976,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"n, column 3",235.0,,,235.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"r2, column 3",0.18,,,0.17634,,,True,,0.98,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"mean, column 3",0.77,,,0.77447,,,True,,1.006,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"joint p, column 3",0.0,,,0.00071,,,True,,,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"f, column 4",0.03,,,0.02294,,,True,,0.765,Within one unit of the last digit,Table 4,judged at the printed digits; article read through a web tool
+P1,"f se, column 4",0.08,,,0.07944,,,True,,0.993,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h, column 4",-0.01,,,-0.00858,,,True,,0.858,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h se, column 4",0.08,,,0.07992,,,True,,0.999,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"f_fs, column 4",0.19,,,0.19635,,,True,,1.033,Within one unit of the last digit,Table 4,judged at the printed digits; article read through a web tool
+P1,"f_fs se, column 4",0.12,,,0.11652,,,True,,0.971,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h_fs, column 4",0.25,,,0.24881,,,True,,0.995,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h_fs se, column 4",0.11,,,0.11189,,,True,,1.017,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"fs, column 4",-0.15,,,-0.14848,,,True,,0.99,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"fs se, column 4",0.12,,,0.12241,,,True,,1.02,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"n, column 4",234.0,,,234.0,,,True,,1.0,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"r2, column 4",0.23,,,0.23084,,,True,,1.004,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"mean, column 4",0.77,,,0.7735,,,True,,1.005,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"joint p, column 4",0.01,,,0.00854,,,True,,0.854,Exact,Table 4,judged at the printed digits; article read through a web tool
+P1,"h, column 1",0.29,,,0.28865,,,True,,0.995,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h se, column 1",0.07,,,0.06457,,,True,,0.922,Within one unit of the last digit,Table 5A,judged at the printed digits; article read through a web tool
+P1,"n, column 1",237.0,,,237.0,,,True,,1.0,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"r2, column 1",0.12,,,0.11973,,,True,,0.998,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h, column 1",0.17,,,0.17162,,,True,,1.01,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h se, column 1",0.1,,,0.09567,,,True,,0.957,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs, column 1",0.12,,,0.12038,,,True,,1.003,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs se, column 1",0.1,,,0.09702,,,True,,0.97,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs, column 1",0.21,,,0.21406,,,True,,1.019,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs se, column 1",0.13,,,0.1279,,,True,,0.984,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"n, column 1",237.0,,,237.0,,,True,,1.0,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"r2, column 1",0.18,,,0.18163,,,True,,1.009,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"mean, column 1",0.56,,,0.56118,,,True,,1.002,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h, column 2",0.29,,,0.28999,,,True,,1.0,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h se, column 2",0.07,,,0.06489,,,True,,0.927,Within one unit of the last digit,Table 5A,judged at the printed digits; article read through a web tool
+P1,"n, column 2",237.0,,,237.0,,,True,,1.0,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"r2, column 2",0.23,,,0.22515,,,True,,0.979,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h, column 2",0.18,,,0.17666,,,True,,0.981,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h se, column 2",0.1,,,0.09902,,,True,,0.99,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs, column 2",0.13,,,0.12928,,,True,,0.994,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs se, column 2",0.1,,,0.10362,,,True,,1.036,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs, column 2",0.21,,,0.20992,,,True,,1.0,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs se, column 2",0.13,,,0.13187,,,True,,1.014,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"n, column 2",237.0,,,237.0,,,True,,1.0,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"r2, column 2",0.24,,,0.23501,,,True,,0.979,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"mean, column 2",0.56,,,0.56118,,,True,,1.002,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h, column 3",-0.26,,,-0.25688,,,True,,0.988,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h se, column 3",0.06,,,0.0588,,,True,,0.98,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"n, column 3",237.0,,,237.0,,,True,,1.0,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"r2, column 3",0.13,,,0.12945,,,True,,0.996,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h, column 3",-0.2,,,-0.19827,,,True,,0.991,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h se, column 3",0.09,,,0.09497,,,True,,1.055,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs, column 3",-0.15,,,-0.15206,,,True,,1.014,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs se, column 3",0.1,,,0.0951,,,True,,0.951,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs, column 3",-0.1,,,-0.10462,,,True,,1.046,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs se, column 3",0.11,,,0.12,,,True,,1.091,Within one unit of the last digit,Table 5B,judged at the printed digits; article read through a web tool
+P1,"n, column 3",237.0,,,237.0,,,True,,1.0,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"r2, column 3",0.18,,,0.17891,,,True,,0.994,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"mean, column 3",0.31,,,0.30802,,,True,,0.994,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h, column 4",-0.26,,,-0.25567,,,True,,0.983,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h se, column 4",0.06,,,0.06057,,,True,,1.01,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"n, column 4",237.0,,,237.0,,,True,,1.0,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"r2, column 4",0.22,,,0.21497,,,True,,0.977,Within one unit of the last digit,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h, column 4",-0.19,,,-0.19373,,,True,,1.02,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h se, column 4",0.1,,,0.09975,,,True,,0.998,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs, column 4",-0.16,,,-0.16012,,,True,,1.001,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs se, column 4",0.1,,,0.10242,,,True,,1.024,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs, column 4",-0.11,,,-0.11473,,,True,,1.043,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs se, column 4",0.13,,,0.1262,,,True,,0.971,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"n, column 4",237.0,,,237.0,,,True,,1.0,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"r2, column 4",0.22,,,0.21837,,,True,,0.993,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"mean, column 4",0.31,,,0.30802,,,True,,0.994,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h, column 5",-0.03,,,-0.03176,,,True,,1.059,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h se, column 5",0.05,,,0.04646,,,True,,0.929,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"n, column 5",237.0,,,237.0,,,True,,1.0,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"r2, column 5",0.09,,,0.0878,,,True,,0.976,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h, column 5",0.03,,,0.02665,,,True,,0.888,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h se, column 5",0.07,,,0.06917,,,True,,0.988,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs, column 5",0.03,,,0.03168,,,True,,1.056,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs se, column 5",0.06,,,0.06414,,,True,,1.069,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs, column 5",-0.11,,,-0.10944,,,True,,0.995,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs se, column 5",0.09,,,0.09074,,,True,,1.008,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"n, column 5",237.0,,,237.0,,,True,,1.0,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"r2, column 5",0.1,,,0.09543,,,True,,0.954,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"mean, column 5",0.13,,,0.1308,,,True,,1.006,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h, column 6",-0.03,,,-0.03433,,,True,,1.144,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h se, column 6",0.05,,,0.04688,,,True,,0.938,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"n, column 6",237.0,,,237.0,,,True,,1.0,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"r2, column 6",0.15,,,0.14774,,,True,,0.985,Exact,Table 5A,judged at the printed digits; article read through a web tool
+P1,"h, column 6",0.02,,,0.01707,,,True,,0.853,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h se, column 6",0.07,,,0.0694,,,True,,0.991,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs, column 6",0.03,,,0.03084,,,True,,1.028,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"fs se, column 6",0.07,,,0.07302,,,True,,1.043,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs, column 6",-0.1,,,-0.09519,,,True,,0.952,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"h_fs se, column 6",0.09,,,0.09107,,,True,,1.012,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"n, column 6",237.0,,,237.0,,,True,,1.0,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"r2, column 6",0.15,,,0.15213,,,True,,1.014,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"mean, column 6",0.13,,,0.1308,,,True,,1.006,Exact,Table 5B,judged at the printed digits; article read through a web tool
+P1,"f1, column 1",0.73,,,0.73029,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"f1 se, column 1",0.75,,,0.74951,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r1_g2_sent, column 1",0.65,,,0.64721,,,True,,0.996,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r1_g2_sent se, column 1",0.06,,,0.05503,,,True,,0.917,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"n, column 1",472.0,,,472.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2, column 1",0.28,,,0.28197,,,True,,1.007,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"mean, column 1",9.58,,,9.57627,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"f1, column 2",0.38,,,0.37089,,,True,,0.976,Within one unit of the last digit,Table 6,judged at the printed digits; article read through a web tool
+P1,"f1 se, column 2",0.77,,,0.77303,,,True,,1.004,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r1_g2_sent, column 2",0.63,,,0.62534,,,True,,0.993,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r1_g2_sent se, column 2",0.06,,,0.05997,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"n, column 2",471.0,,,471.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2, column 2",0.3,,,0.3006,,,True,,1.002,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"mean, column 2",9.54,,,9.54352,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"f2, column 3",-1.49,,,-1.48614,,,True,,0.997,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"f2 se, column 3",0.71,,,0.71253,,,True,,1.004,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2_g2_sent, column 3",0.7,,,0.7015,,,True,,1.002,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2_g2_sent se, column 3",0.06,,,0.05595,,,True,,0.932,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"n, column 3",472.0,,,472.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2, column 3",0.35,,,0.35343,,,True,,1.01,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"mean, column 3",8.78,,,8.78178,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"f2, column 4",-1.5,,,-1.49849,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"f2 se, column 4",0.75,,,0.74888,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2_g2_sent, column 4",0.69,,,0.69003,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2_g2_sent se, column 4",0.05,,,0.05458,,,True,,1.092,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"n, column 4",471.0,,,471.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2, column 4",0.36,,,0.36222,,,True,,1.006,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"mean, column 4",8.72,,,8.7155,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"w, column 5",3.04,,,3.04232,,,True,,1.001,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"w se, column 5",1.65,,,1.6486,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"g2_sent, column 5",0.67,,,0.66961,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"g2_sent se, column 5",0.04,,,0.03936,,,True,,0.984,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r, column 5",0.66,,,0.66026,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r se, column 5",0.82,,,0.81571,,,True,,0.995,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"wr, column 5",-2.31,,,-2.31106,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"wr se, column 5",1.03,,,1.02564,,,True,,0.996,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"n, column 5",944.0,,,944.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2, column 5",0.31,,,0.30919,,,True,,0.997,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"mean, column 5",9.18,,,9.17903,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"w, column 6",2.56,,,2.55683,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"w se, column 6",1.66,,,1.65598,,,True,,0.998,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"g2_sent, column 6",0.65,,,0.65199,,,True,,1.003,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"g2_sent se, column 6",0.04,,,0.04063,,,True,,1.016,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r, column 6",0.5,,,0.49961,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r se, column 6",0.82,,,0.81945,,,True,,0.999,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"wr, column 6",-2.07,,,-2.0721,,,True,,1.001,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"wr se, column 6",1.03,,,1.03085,,,True,,1.001,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"n, column 6",942.0,,,942.0,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"r2, column 6",0.32,,,0.31577,,,True,,0.987,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"mean, column 6",9.13,,,9.12951,,,True,,1.0,Exact,Table 6,judged at the printed digits; article read through a web tool
+P1,"b, column 1",0.5,,,0.50194,,,True,,1.004,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"se, column 1",0.82,,,0.82389,,,True,,1.005,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"n, column 1",472.0,,,472.0,,,True,,1.0,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"pseudo r2, column 1",0.01,,,0.01021,,,True,,1.021,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"b, column 2",0.08,,,0.08306,,,True,,1.038,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"se, column 2",0.84,,,0.83636,,,True,,0.996,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"n, column 2",471.0,,,471.0,,,True,,1.0,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"pseudo r2, column 2",0.02,,,0.01643,,,True,,0.822,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"b, column 3",-0.34,,,-0.34327,,,True,,1.01,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"se, column 3",0.6,,,0.6025,,,True,,1.004,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"n, column 3",472.0,,,472.0,,,True,,1.0,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"pseudo r2, column 3",0.02,,,0.01683,,,True,,0.842,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"b, column 4",-0.45,,,-0.44518,,,True,,0.989,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"se, column 4",0.62,,,0.62326,,,True,,1.005,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"n, column 4",471.0,,,471.0,,,True,,1.0,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"pseudo r2, column 4",0.02,,,0.02296,,,True,,1.148,Exact,Table 7A,judged at the printed digits; article read through a web tool
+P1,"b, column 1",-1.91,,,-1.91029,,,True,,1.0,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"se, column 1",0.82,,,0.8158,,,True,,0.995,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"n, column 1",472.0,,,472.0,,,True,,1.0,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"pseudo r2, column 1",0.01,,,0.01251,,,True,,1.251,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"b, column 2",-1.92,,,-1.92276,,,True,,1.001,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"se, column 2",0.84,,,0.83675,,,True,,0.996,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"n, column 2",471.0,,,471.0,,,True,,1.0,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"pseudo r2, column 2",0.02,,,0.01671,,,True,,0.835,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"b, column 3",-0.6,,,-0.59554,,,True,,0.993,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"se, column 3",0.62,,,0.6156,,,True,,0.993,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"n, column 3",472.0,,,472.0,,,True,,1.0,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"pseudo r2, column 3",0.02,,,0.01462,,,True,,0.731,Within one unit of the last digit,Table 7B,judged at the printed digits; article read through a web tool
+P1,"b, column 4",-0.6,,,-0.6022,,,True,,1.004,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"se, column 4",0.62,,,0.61714,,,True,,0.995,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"n, column 4",471.0,,,471.0,,,True,,1.0,Exact,Table 7B,judged at the printed digits; article read through a web tool
+P1,"pseudo r2, column 4",0.02,,,0.02209,,,True,,1.104,Exact,Table 7B,judged at the printed digits; article read through a web tool

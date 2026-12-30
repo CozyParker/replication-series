@@ -1,5 +1,29 @@
 [
   {
+    "slug": "trust-in-women-india-video",
+    "short": "A woman trusted less?",
+    "youtube": "",
+    "title": "Is a woman trusted with less money? A study in India, checked",
+    "published_date": "2026-12-30",
+    "seconds": 72,
+    "image": "video-trust-in-women-india-video.webp",
+    "text": "We rebuilt a trust game from Chhattisgarh, then looked at the round before the name.",
+    "paper": "trust-in-women-india",
+    "transcript": "Do people trust a woman with less money than a man? A study in India tested it with a game. You get 50 rupees, and you may send some to a stranger. The sum is tripled, and the stranger decides what to send back. So sending money shows trust. In round one, nobody tells you who it is. In round two, you hear the first name, and if it is a woman or a man. In round two, women got almost 2 rupees less than men. We rebuilt it from the raw file, and get the same number. But look at round one. The people who later drew a woman had already sent less, before they knew any name. The name cannot have caused that. With round one held equal, about 1 rupee is left. And that is not clear. Did people expect a woman to send less back? They were asked. Their answers show no clear difference. But only those who had sent money were asked, and only after their choice. So this is a hint, and not proof. So this study does not settle it. There may still be a real effect. We cannot rule it out. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "real-effect-or-bad-luck",
+    "short": "Effect or bad luck?",
+    "youtube": "",
+    "title": "Real effect, or bad luck? Check a lottery in five steps",
+    "published_date": "2026-12-30",
+    "seconds": 68,
+    "image": "video-real-effect-or-bad-luck.webp",
+    "text": "Draw the lot again, then look at what people did before.",
+    "guide": "replicate-look-before-the-draw",
+    "transcript": "A lot put people into two groups. Now the groups differ. Is that the effect, or bad luck? You can check it in five short steps. Step one. Get the data. In India, 472 people sent money to a stranger, twice. First without a name. Then with the name of a woman or a man. Step two. Compare the groups after the name. Women got 1.90 rupees less, the same number as in the paper. Step three. Draw the lot again, 9,999 times, on the computer. Only about 2.5% of the new draws give a gap as large. That looks solid. Step four. Look before. In the first round nobody knew a name. But the people who later drew a woman had already sent 1.48 rupees less. Step five. Hold the first round equal. Now the gap is 1.08 rupees, and that is not clear. So a fair lot can still be an unlucky one. Always look at the time before. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "school-scores-paper-or-tablet-video",
     "short": "Paper or tablet?",
     "youtube": "",

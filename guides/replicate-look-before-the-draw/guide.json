@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-look-before-the-draw",
+  "title": "How to check a lottery: look at the time before",
+  "short": "Real effect, or bad luck?",
+  "facts": "Five steps, one small file, one short script",
+  "main_trap": "A fair lot can still give two groups that were not alike before.",
+  "summary": "In India, people sent less money to a stranger when they drew a woman's name. Rebuild the number on your own computer, and check if the two groups were alike before. You need one file of 0.6 MB (megabytes) and about 35 lines of Python.",
+  "data_url": "https://zenodo.org/records/17109143",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

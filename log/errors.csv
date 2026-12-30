@@ -172,3 +172,15 @@ r20-13,r20,2026-12-30,before,Misleading wording,The video said that our own test
 r20-14,r20,2026-12-30,before,Left out,The bars of the paper schools did not say that the grey ones include a few schools that are too low.,audit,Added in the picture and the video.
 r20-15,r20,2026-12-30,before,Left out,Three texts named the tablets without the person from outside who brought them.,audit,Added.
 r20-16,r20,2026-12-30,before,Missing label,The guide video did not say that the look at single schools is ours and was added later.,audit,Added on screen.
+r21-01,r21,2026-12-30,before,Wrong statement,"Our locked plan said that a receiver's name may tell the caste. The article says that only first names were told, to keep caste hidden.",self,Corrected in the write-up; the locked plan stays as it was.
+r21-02,r21,2026-12-30,before,Coding error,"Two printed p-values of Table 4 were first set against the wrong columns, because the web tool gave them without a column.",self,Read again and corrected.
+r21-03,r21,2026-12-30,before,Method error,"The planned joint test of balance is not reliable with very small groups. It gave p below 0.001, and new lots give 0.56.",self,Both are reported.
+r21-04,r21,2026-12-30,before,Rule missed,The first version of the output file held averages of single receivers. Each is one villager.,self,Removed.
+r21-05,r21,2026-12-30,before,Coding error,"The standard error for each sender against himself or herself was too large (1.51, not 1.06). It made the case against the paper look stronger.",audit,"Corrected: p = 0.12, not 0.27. It stays not clear."
+r21-06,r21,2026-12-30,before,Wrong statement,We wrote that the article does not discuss the fixed order of the rounds. It does.,audit,Corrected.
+r21-07,r21,2026-12-30,before,Left out,"We did not say that there is a third round, and that it is the author's second argument against dislike of women.",audit,Added.
+r21-08,r21,2026-12-30,before,Left out,"Several looks added later were not named or not labelled, some for and some against the paper.",audit,All are named and labelled.
+r21-09,r21,2026-12-30,before,Planned check not run,"We had planned to compare the author's p-values from random draws with our own, and did not do it or say so.",audit,Run. They agree.
+r21-10,r21,2026-12-30,before,Rule missed,An output file showed a result for a trait held by fewer than five people.,audit,Removed.
+r21-11,r21,2026-12-30,before,Limit left out,"The main video showed the limits of one result for about a second, too short to read.",audit,Now spoken and shown for several seconds.
+r21-12,r21,2026-12-30,before,Limit left out,"The post, the video and the page gave the choices of the third round without saying that only a few chosen receivers were used.",audit,Added.

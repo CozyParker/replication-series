@@ -1,0 +1,31 @@
+test,what,coef,p,se,lo,hi,n
+A1,"r1_g1_sent, new lots over names",-1.47594,0.0918,,,,
+A1,"r1_g2_sent, new lots over names",-1.224,0.0632,,,,
+A2,"joint balance of 19 traits, new lots over names",0.03845,0.5577,,,,
+A2,"joint balance, new lots over senders",,0.5654,,,,
+A3,"headline, held equal: r1_g1_sent",-1.07898,0.12531,0.7026,-2.45974,0.30177,472.0
+A3,"headline, held equal: r1_g1_sent and r1_g2_sent",-0.87515,0.2002,0.68219,-2.21581,0.46552,472.0
+A3,"same, errors by receiver",-1.07898,0.13171,0.70217,-2.49505,0.33708,472.0
+A4,sender against himself: w,1.07844,0.16857,0.78208,-0.45835,2.61524,944.0
+A4,sender against himself: wr0,-1.65384,0.12048,1.06317,-3.74298,0.4353,944.0
+A5,sex drawn in round 1 on sex drawn in round 2,0.03943,0.40359,0.04716,-0.05326,0.13212,472.0
+A5,headline with sex of round 1 held equal,-1.88547,0.02362,0.83028,-3.51715,-0.25378,472.0
+A6,"r1_g1_returnshare, errors by receiver",-0.10198,0.08579,0.058,-0.21894,0.01498,357.0
+A6,"r2_g1_returnshare, errors by receiver",-0.07678,0.20669,0.05989,-0.19755,0.044,335.0
+A7,Table 6 col 3 plus round 1 amount,-1.01937,0.11103,0.63842,-2.27402,0.23528,472.0
+A8,trust minus giving,-1.30837,0.07501,0.73319,-2.74923,0.1325,472.0
+A9,"real minus expected share, errors by sender",-0.05843,0.11931,0.03741,-0.13202,0.01517,335.0
+A9,"real minus expected share, errors by receiver",-0.05843,0.42133,0.07196,-0.20355,0.0867,335.0
+A9,"averages, women as receivers: expected / real",0.53426,,0.36171,,,168.0
+A9,"averages, men as receivers: expected / real",0.559,,0.43283,,,167.0
+A10,"amount among those who sent, round 1 amount held equal",-1.92947,0.0201,0.82583,-3.55429,-0.30465,335.0
+A10,"women as senders, round 1 amount held equal",-0.77908,0.37954,0.8848,-2.52286,0.9647,239.0
+A10,"men as senders, round 1 amount held equal",-1.3385,0.23138,1.11522,-3.53671,0.85972,233.0
+A11,effect of a woman: sent 5 to 25 in round 1,-0.81121,0.37007,0.9037,-2.58933,0.96692,330.0
+A11,"effect of a woman: sent 0, 30 or more",-3.93426,0.04838,1.97339,-7.84015,-0.02838,142.0
+A12,headline without rows where sent + kept is not 50,-2.03172,0.01557,0.83673,-3.6761,-0.38733,467.0
+A12,headline with 50 minus kept in those rows,-1.83086,0.02914,0.83658,-3.47491,-0.18681,472.0
+A13,"round 3, one name: share who kept a woman",0.83065,,,,,124.0
+A13,"round 3, one name: share who kept a man",0.71171,,,,,111.0
+A13,"round 3, two names: share who took the woman, she had sent back more",0.696,,,,,125.0
+A13,"round 3, two names: share who took the woman, she had sent back less",0.41071,,,,,112.0
