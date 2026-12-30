@@ -1,0 +1,76 @@
+look,what,coef,se,p,lo,hi,n,note
+A1,tested within 7 days: appointment,-0.01063,0.02203,0.62961,-0.05385,0.0326,1232,"rates: no offer 0.0930, appointment 0.0760, stake 0.1593, both 0.0521"
+A1,tested within 7 days: stake,0.07377,0.02582,0.00436,0.0231,0.12443,1232,
+A1,tested within 14 days: appointment,0.00568,0.02375,0.81116,-0.04092,0.05228,1232,"rates: no offer 0.0997, appointment 0.0973, stake 0.1797, both 0.0945"
+A1,tested within 14 days: stake,0.09008,0.02719,0.00095,0.03674,0.14342,1232,
+A1,tested within 21 days: appointment,0.0582,0.0259,0.02482,0.00738,0.10902,1232,"rates: no offer 0.0997, appointment 0.1429, stake 0.1864, both 0.1270"
+A1,tested within 21 days: stake,0.09908,0.0274,0.00031,0.04531,0.15284,1232,
+A1,tested within 30 days: appointment,0.1006,0.02812,0.00036,0.04543,0.15578,1232,"rates: no offer 0.1096, appointment 0.2006, stake 0.1932, both 0.2020"
+A1,tested within 30 days: stake,0.08781,0.02839,0.00203,0.0321,0.14351,1232,
+A1,tested within 45 days: appointment,0.12612,0.02916,2e-05,0.06892,0.18333,1232,"rates: no offer 0.1130, appointment 0.2310, stake 0.1932, both 0.2280"
+A1,tested within 45 days: stake,0.08282,0.02881,0.00412,0.0263,0.13933,1232,
+A1,tested within 60 days: appointment,0.13739,0.02948,0.0,0.07955,0.19524,1232,"rates: no offer 0.1130, appointment 0.2432, stake 0.1932, both 0.2443"
+A1,tested within 60 days: stake,0.08169,0.02889,0.00476,0.02502,0.13836,1232,
+A1,tested within 90 days: appointment,0.15871,0.02995,0.0,0.09995,0.21748,1232,"rates: no offer 0.1130, appointment 0.2644, stake 0.1932, both 0.2638"
+A1,tested within 90 days: stake,0.08157,0.02904,0.00506,0.02459,0.13854,1232,
+A2,"past tests (Z) and testing, no offer, controls without past tests",0.04934,0.02372,0.03859,0.00261,0.09606,301,
+A2,"past tests (Z) and signing up, controls without past tests",0.02088,0.01988,0.29407,-0.01817,0.05992,636,
+A3,"ratio of testing rates, appointment to no offer: 0 to 3 past tests",3.2017,,,,,321,
+A3,"ratio of testing rates, appointment to no offer: 4 or more past tests",1.87291,,,,,309,
+A4,"of those who tested in the appointment group, on the very day (new date if moved)",0.52778,,,,,72,
+A5,"met after the first 10 of 29 days, less before",0.11397,0.06497,0.07968,-0.01351,0.24144,1232,"before 0.086, after 0.200"
+A5,"met after the first 11 of 29 days, less before",0.11501,0.06262,0.06651,-0.00784,0.23786,1232,"before 0.089, after 0.204"
+A5,"met after the first 12 of 29 days, less before",0.06494,0.06213,0.29609,-0.05695,0.18684,1232,"before 0.122, after 0.187"
+A5,"met after the first 13 of 29 days, less before",0.07802,0.06119,0.20253,-0.04203,0.19806,1232,"before 0.118, after 0.196"
+A5,"met after the first 14 of 29 days, less before",0.1057,0.06034,0.08008,-0.01269,0.22409,1232,"before 0.110, after 0.216"
+A5,"met after the first 15 of 29 days, less before",0.05913,0.06038,0.32765,-0.05934,0.17759,1232,"before 0.134, after 0.193"
+A5,"met after the first 16 of 29 days, less before",0.03213,0.0607,0.59672,-0.08697,0.15123,1232,"before 0.147, after 0.179"
+A5,"met after the first 17 of 29 days, less before",0.00024,0.06131,0.99694,-0.12005,0.12052,1232,"before 0.159, after 0.160"
+A5,"met after the first 18 of 29 days, less before",0.00323,0.06176,0.95829,-0.11794,0.12441,1232,"before 0.159, after 0.162"
+A5,"met after the first 19 of 29 days, less before",-0.01008,0.06299,0.87292,-0.13367,0.11352,1232,"before 0.163, after 0.153"
+A5,"straight trend over the days, for one standard deviation",0.02037,0.02985,0.49502,-0.03819,0.07894,1232,
+A6,"appointment: 9,999 reorderings by interviewer and day (252 cells)",0.15871,,0.0001,,,1232,
+A6,"stake: 9,999 reorderings by interviewer and day (252 cells)",0.08157,,0.0073,,,1232,
+A6,"both: 9,999 reorderings by interviewer and day (252 cells)",0.17533,,0.0001,,,1232,
+A7,"taken the test within 0 weeks, percent: no offer",0.0,,,,,301,
+A7,"taken the test within 0 weeks, percent: appointment",0.0,,,,,329,
+A7,"taken the test within 0 weeks, percent: stake",0.0,,,,,295,
+A7,"taken the test within 1 weeks, percent: no offer",9.0,,,,,301,
+A7,"taken the test within 1 weeks, percent: appointment",8.0,,,,,329,
+A7,"taken the test within 1 weeks, percent: stake",16.0,,,,,295,
+A7,"taken the test within 2 weeks, percent: no offer",10.0,,,,,301,
+A7,"taken the test within 2 weeks, percent: appointment",10.0,,,,,329,
+A7,"taken the test within 2 weeks, percent: stake",18.0,,,,,295,
+A7,"taken the test within 3 weeks, percent: no offer",10.0,,,,,301,
+A7,"taken the test within 3 weeks, percent: appointment",14.0,,,,,329,
+A7,"taken the test within 3 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 4 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 4 weeks, percent: appointment",19.0,,,,,329,
+A7,"taken the test within 4 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 5 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 5 weeks, percent: appointment",21.0,,,,,329,
+A7,"taken the test within 5 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 6 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 6 weeks, percent: appointment",23.0,,,,,329,
+A7,"taken the test within 6 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 7 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 7 weeks, percent: appointment",24.0,,,,,329,
+A7,"taken the test within 7 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 8 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 8 weeks, percent: appointment",24.0,,,,,329,
+A7,"taken the test within 8 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 9 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 9 weeks, percent: appointment",25.0,,,,,329,
+A7,"taken the test within 9 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 10 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 10 weeks, percent: appointment",26.0,,,,,329,
+A7,"taken the test within 10 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 11 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 11 weeks, percent: appointment",26.0,,,,,329,
+A7,"taken the test within 11 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 12 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 12 weeks, percent: appointment",26.0,,,,,329,
+A7,"taken the test within 12 weeks, percent: stake",19.0,,,,,295,
+A7,"taken the test within 13 weeks, percent: no offer",11.0,,,,,301,
+A7,"taken the test within 13 weeks, percent: appointment",26.0,,,,,329,
+A7,"taken the test within 13 weeks, percent: stake",19.0,,,,,295,

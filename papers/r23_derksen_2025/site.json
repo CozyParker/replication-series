@@ -1,0 +1,118 @@
+{
+  "published": false,
+  "slug": "does-an-appointment-get-men-tested",
+  "short_cite": "Derksen, Kerwin, Ordaz Reynoso and Sterck (2025)",
+  "paper_title": "Healthcare Appointments as Commitment Devices",
+  "journal": "Economic Journal, 2025",
+  "paper_url": "https://doi.org/10.1093/ej/ueae077",
+  "theme": "Development economics",
+  "unit": "men",
+  "question": "Does an appointment get men to take a health test?",
+  "main_limit": "The offer is a bundle: a date, a waiting member of staff and a phone call. The study cannot say which of them works. It covers men met in bars in one city, and sees only tests at 11 clinics in and around it, until late September 2019, that the team could link to a man. If 48 of the 301 men without an offer had tested unseen, and no man with an appointment, there would be no effect. The authors discuss this risk and find it uncommon in their records. They argue that such tests should be more common among men with an appointment, which would make the effect look too small.",
+  "guide": "replicate-when-an-effect-starts",
+  "one": "In Malawi, 11 of 100 men took a free test for HIV (human immunodeficiency virus) without an offer, and 26 of 100 with an appointment. We get the paper's number. In the first two weeks there is no clear difference.",
+  "landing": {
+    "big": "+16",
+    "text": "more men in 100 take a free test for HIV (human immunodeficiency virus) if they are offered an appointment. We get the paper's number. In the first two weeks there is no clear difference."
+  },
+  "cards": [
+    [
+      "The question",
+      "",
+      "Does an appointment get men to take a health test?",
+      "The team met 1,232 men in bars in Zomba, a city in Malawi. All got a voucher for a visit to a clinic, where the test for HIV (human immunodeficiency virus) is free. A lot decided who was also offered an appointment.",
+      ""
+    ],
+    [
+      "What the paper found",
+      "+16",
+      "more men in 100 take the test if they are offered an appointment.",
+      "The 95% interval runs from 10 to 22. Without an offer 11 in 100 take it. Half as much, 8 in 100, comes from letting men put their own money at stake.",
+      "dk"
+    ],
+    [
+      "What we got",
+      "+16",
+      "Our own code gives the same number.",
+      "All 347 numbers of our main comparison match. It stays clear without any single clinic, interviewer or day. The largest risk is tests that the team did not see.",
+      "gn"
+    ],
+    [
+      "It takes time",
+      "0",
+      "clear difference in the first two weeks.",
+      "The estimate is below 1 in 100, and the 95% interval runs from -4 to +5. After that, almost nobody without an offer comes. Men with an appointment keep coming: after 30 days the gap is 10 in 100, at the end 16.",
+      "dk"
+    ],
+    [
+      "Our own idea",
+      "",
+      "An appointment helps men who test often about as much as men who test seldom.",
+      "We had expected that it helps most those who have seldom tested. We found no support for that. A small difference could still be missed.",
+      ""
+    ]
+  ],
+  "chart": {
+    "title": "How many more men take the test",
+    "subtitle": "Difference to men without an offer, as a share of all men: 0.10 means 10 more in 100.",
+    "source_file": "04_outputs/site_estimates.csv",
+    "variable": "tested",
+    "se_column": "se",
+    "axis": [
+      -0.1,
+      0.3
+    ],
+    "ticks": [
+      -0.1,
+      0,
+      0.1,
+      0.2
+    ],
+    "digits": 2,
+    "headline_check": "headline",
+    "headline_label": "Appointment, our estimate",
+    "rows": [
+      {
+        "check": "stake",
+        "label": "Own money at stake"
+      },
+      {
+        "check": "both",
+        "label": "Both offers"
+      },
+      {
+        "check": "within 14 days",
+        "label": "Appointment, first 14 days"
+      },
+      {
+        "check": "within 30 days",
+        "label": "Appointment, first 30 days"
+      },
+      {
+        "check": "0 to 3 tests",
+        "label": "Appointment, men with 0 to 3 past tests"
+      },
+      {
+        "check": "4 or more tests",
+        "label": "Appointment, men with 4 or more"
+      }
+    ],
+    "note": "Dots are estimates; lines are approximate 95% confidence intervals. A line that crosses zero means not significant at the 5% level. All men who got an offer count, also those who said no.",
+    "source": "Data: Derksen, Kerwin, Ordaz Reynoso and Sterck, Zenodo 13145316, CC BY 4.0 (Creative Commons Attribution)."
+  },
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "corrections": [],
+  "linkedin_url": "",
+  "summary": [
+    "Many people mean to do something for their health and put it off. The authors met 1,232 men in bars in Zomba, Malawi. All got a voucher for a visit to a clinic, where a test for HIV (human immunodeficiency virus) is free. A lot decided who could also book an appointment, who could put his own money at stake, who got both offers, and who got none. A man who put money at stake got it back only if he came.",
+    "Without an offer 11.3% of the men took the test. The offer of an appointment adds 16 points, the stake 8. We get the same numbers. All 347 numbers of our main comparison match. In one more column, where a method picks the controls by itself, we could only come close: 8 of 15 match, and the others differ by 0.004 at most. The authors also print a shorter form that joins the groups. There an appointment adds 13 points.",
+    "The effect needs time. In the first two weeks as many men come without an offer as with an appointment. Then the men without an offer stop coming, and those with an appointment go on. The stake works at once, but ends lower. We had planned to look at 14, 30 and 60 days; the look at the stake over time was added later.",
+    "Not everyone who books comes: 63% of the men who signed up for an appointment were not seen to take the test. They lose nothing. Of the men who put money at stake, in the two groups with this offer, 59% did not come and lost it (a count added later).",
+    "The authors say that appointments work best for men who wanted to put money at stake. In points that is so, 20 against 9, and it is just clear (p = 0.049). They had planned this split before they saw the results, and it stays below 5% after their correction for many tests. In their shorter form of the table it is not clear. As a ratio the two groups do not differ clearly.",
+    "Last, we tested an idea of our own, written down before: a habit needs no date, so an appointment helps most those who have seldom tested. We found no support. The effect is 16 points for men with 0 to 3 past tests and 15 points for men with 4 or more."
+  ],
+  "visuals": {
+    "art": "appointment"
+  }
+}

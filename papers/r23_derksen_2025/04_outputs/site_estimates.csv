@@ -1,0 +1,9 @@
+check,variable,coef,se,N
+headline,tested,0.1587,0.03,1232
+stake,tested,0.0816,0.029,1232
+both,tested,0.1753,0.0308,1232
+0 to 3 tests,tested,0.1588,0.0394,629
+4 or more tests,tested,0.1529,0.0451,603
+within 14 days,tested,0.0057,0.0238,1232
+within 30 days,tested,0.1006,0.0281,1232
+no controls,tested,0.1515,0.0304,1232

@@ -1,0 +1,43 @@
+check,what,coef,se,p,lo,hi,n,note
+head,headline: appointment only,0.15871,0.02995,0.0,0.09995,0.21748,1232.0,
+head,stake,0.08157,0.02904,0.00506,0.02459,0.13854,1232.0,
+head,both,0.17533,0.03084,0.0,0.11482,0.23585,1232.0,
+P3,HC3,0.15871,0.03076,0.0,0.09836,0.21907,1232.0,
+P3,by day of the survey (29),0.15871,0.03187,3e-05,0.09343,0.224,1232.0,
+P3,by interviewer (10),0.15871,0.0288,0.00037,0.09356,0.22386,1232.0,
+P4,"appointment: 9,999 reorderings among all men",0.15871,,0.0001,,,,
+P4,"appointment: 9,999 reorderings inside each day",0.15871,,0.0001,,,,
+P4,"stake: 9,999 reorderings among all men",0.08157,,0.0121,,,,
+P4,"stake: 9,999 reorderings inside each day",0.08157,,0.0108,,,,
+P4,"both: 9,999 reorderings among all men",0.17533,,0.0001,,,,
+P4,"both: 9,999 reorderings inside each day",0.17533,,0.0001,,,,
+P4,"appointment less stake: 9,999 reorderings among all men",0.07715,,0.0174,,,,
+P5,no controls,0.15148,0.03045,0.0,0.09174,0.21122,1232.0,
+P5,all further answers added,0.17314,0.03039,0.0,0.11351,0.23277,1232.0,
+P5,appointment and no offer only,0.16235,0.03052,0.0,0.10241,0.22229,630.0,
+P6,men with wrong answers counted as tested,0.15708,0.03003,0.0,0.09815,0.21601,1232.0,
+P6,any use of the voucher,0.1678,0.0325,0.0,0.10403,0.23157,1232.0,
+P7,leave out each interviewer: smallest,0.14411,,1e-05,,,,p is the largest
+P7,leave out each interviewer: largest,0.17348,,,,,,
+P7,leave out each preferred clinic: smallest,0.13539,,2e-05,,,,p is the largest
+P7,leave out each preferred clinic: largest,0.18267,,,,,,
+P7,leave out each day of the survey: smallest,0.14369,,0.0,,,,p is the largest
+P7,leave out each day of the survey: largest,0.16941,,,,,,
+P8,tested within 14 days,0.00568,0.02375,0.81116,-0.04092,0.05228,1232.0,no offer 0.100
+P8,tested within 30 days,0.1006,0.02812,0.00036,0.04543,0.15578,1232.0,no offer 0.110
+P8,tested within 60 days,0.13739,0.02948,0.0,0.07955,0.19524,1232.0,no offer 0.113
+P8,met in the first half,0.11036,0.04201,0.00873,0.02794,0.19278,1232.0,
+P8,met in the second half,0.21606,0.04287,0.0,0.13196,0.30016,,
+P8,difference,0.1057,0.06034,0.08008,-0.01269,0.22409,1232.0,
+P9,unseen tests needed: no longer significant,28.0,,,,,,0.093 of men without an offer; seen: 34
+P9,unseen tests needed: zero,48.0,,,,,,0.159 of men without an offer; seen: 34
+P10,"wanted the stake, less did not (Table 4, column 2)",0.10386,0.05269,0.04894,0.00048,0.20724,,
+P10,"the same, no controls, 9,999 reorderings",0.11307,,0.0474,,,,
+P10,"ratio of ratios (Poisson, no controls), in logarithms",0.25151,0.31036,0.41772,-0.3568,0.85981,,"ratio wanted 2.39, did not 1.86"
+P11,Holm: A_HC,0.17533,,0.0,,,,
+P11,Holm: Aonly,0.15871,,0.0,,,,
+P11,Holm: HConly,0.08157,,0.00506,,,,
+P12,extra tests for 100 offers,15.87119,2.99512,,9.99478,21.74759,,
+P12,signed up (appointment only),0.66565,,,,,,
+P12,signed up and not seen to test,0.6347,,,,,,
+P12,put money at stake and did not come (both stake groups),0.58703,,,,,,

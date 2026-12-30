@@ -194,3 +194,15 @@ r22-07,r22,2026-12-30,before,Wrong statement,"The corrected write-up said that n
 r22-08,r22,2026-12-30,before,Limit left out,"The picture, a site card and the heading of a video scene said that the interest rate number holds, without its limit.",audit,Corrected. The weaker result without the years near zero is named.
 r22-09,r22,2026-12-30,before,Missing label,The dot chart in the video did not say that the surprise is taken out of the dots.,audit,Added.
 r22-10,r22,2026-12-30,before,Misleading wording,The log page said that the second check of the numbers passed. It passed with two wording corrections still to make.,audit,Corrected.
+r23-01,r23,2026-12-30,before,Coding error,The first run of Table 3 used another column for who signed up. Three numbers of the first step did not match.,self,"Corrected. They match now, but for one statistic (solved later, see r23-04)."
+r23-02,r23,2026-12-30,before,Coding error,"The first count of unseen tests that would make the result unclear was 267. The search had jumped over the right answer, 28.",self,Corrected.
+r23-03,r23,2026-12-30,before,Method error,Two planned looks at habit held past tests equal while they measured past tests.,self,"Both are reported, with runs that leave this out."
+r23-04,r23,2026-12-30,before,Coding error,"One number of Table 3 did not match (667.5 and not 680.5), and we wrote that we did not know why. We had taken it from the wrong regression.",audit,Corrected. All 347 numbers match.
+r23-05,r23,2026-12-30,before,Wrong statement,The largest result without one interviewer was given as 0.174. It is 0.173.,audit,Corrected.
+r23-06,r23,2026-12-30,before,Missing label,Three numbers that were not in the plan stood in the write-up without the words added later.,audit,Labelled.
+r23-07,r23,2026-12-30,before,Planned check not run,"The comparison with the authors' table of reorderings was planned, but the write-up did not show it, and one row was not run.",audit,Both are done.
+r23-08,r23,2026-12-30,before,Left out,"The write-up doubted two results without the authors' own answers: on tests that were not seen, and on the men for whom an appointment works best.",audit,Added.
+r23-09,r23,2026-12-30,before,Misleading wording,"A gap between men met early and late was given with p = 0.08. Cut one day later, the p is 0.33.",audit,Both are given.
+r23-10,r23,2026-12-30,before,Wrong statement,"The drafts said that all numbers we compared match. We had also compared 15 numbers of one more column, and 7 of them differ, by 0.004 at most.",audit,"Corrected in the post, the picture, the video and the page."
+r23-11,r23,2026-12-30,before,Misleading wording,"The cover of the video answered a general question with It does, from one study in one city.",audit,"Changed to: In this study, yes."
+r23-12,r23,2026-12-30,before,Left out,"The guide warned against a comparison and did not say that the authors make it too, for another question.",audit,Added.

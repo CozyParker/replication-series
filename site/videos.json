@@ -1,5 +1,29 @@
 [
   {
+    "slug": "appointment-video",
+    "short": "Does an appointment help?",
+    "youtube": "",
+    "title": "Can an appointment get people to take a health test? A study, checked",
+    "published_date": "2026-12-30",
+    "seconds": 76,
+    "image": "video-appointment-video.webp",
+    "text": "We rebuilt a study of 1,232 men in Malawi, then looked at when the effect starts.",
+    "paper": "does-an-appointment-get-men-tested",
+    "transcript": "Can a simple appointment get people to take a health test? A study in Malawi says yes. We checked it. The authors met over 1,200 men in bars. A test for HIV was free for all of them. A lot decided who was offered a fixed appointment. Other men could put their own money at stake. Come to the clinic, or lose it. Without an offer, 11 of 100 men took the test. With an appointment, 26. We rebuilt it, and get the same main number as the paper. But it takes time. In the first two weeks, there is no clear difference. Then the men without an offer stop coming. Those with an appointment keep coming. Money at stake works faster, but ends lower. And most men who risked their money did not come, and lost it. We also tested our own idea, that a date helps most those who seldom take the test. We found no support. Both groups gained about the same. This is one city. And only tests that the team could see are counted. The full write-up, the code, and every limit are on our website."
+  },
+  {
+    "slug": "when-an-effect-starts",
+    "short": "When does it start?",
+    "youtube": "",
+    "title": "When does an effect start? Check it in five steps",
+    "published_date": "2026-12-30",
+    "seconds": 67,
+    "image": "video-when-an-effect-starts.webp",
+    "text": "Run the same comparison for each point in time, and keep everyone in.",
+    "guide": "replicate-when-an-effect-starts",
+    "transcript": "An effect can be zero after two weeks, and large after two months. Would you see it? You can check in five short steps. Step one. Get the data. One small file, with over 1,200 men in Malawi. Some were offered an appointment for a free health test. Step two. Match the paper's number. With an appointment, 26% took the test. Without an offer, 11%. That is 15 points more. Step three. Count the days, from the survey to the test. Step four. Run the same comparison again for each point in time. After two weeks, there is nothing. After a month, 9 points. At the end, 15. Step five. Keep everyone in. Do not compare only those who came. An appointment brings in different men. And say when you looked. A study that stops early can miss the effect. The full guide, with all the code, is on our website."
+  },
+  {
     "slug": "fed-meetings-video",
     "short": "Do meetings calm markets?",
     "youtube": "",

@@ -1,0 +1,15 @@
+{
+  "published": false,
+  "kind": "Replication guide",
+  "slug": "replicate-when-an-effect-starts",
+  "title": "How to see when an effect starts",
+  "short": "When does an effect start?",
+  "facts": "Five steps, one small file, one short script",
+  "main_trap": "Comparing how long people took, only among those who did it, compares different people.",
+  "summary": "A study in Malawi offers men an appointment for a health test. Rebuild the number on your own computer, then look at it day by day. In the first two weeks there is no effect. You need one small file and about 25 lines of Python.",
+  "data_url": "https://zenodo.org/records/13145316",
+  "published_date": "2026-12-30",
+  "updated_date": "2026-12-30",
+  "linkedin_url": "",
+  "corrections": []
+}

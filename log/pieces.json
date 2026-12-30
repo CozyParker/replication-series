@@ -812,5 +812,58 @@
    "How the uncertainty series is built from option prices, which are not in the package.",
    "Which version of the AI model carried out the audit."
   ]
+ },
+ {
+  "id": "r23",
+  "slug": "does-an-appointment-get-men-tested",
+  "ai": [
+   "Found 10 papers and chose this one. Most of the others were not opened. The theory was settled after reading a working paper version and before opening the data.",
+   "Wrote and locked the identification file and the test plan before any regression.",
+   "Wrote all the code and ran every estimate.",
+   "Drafted the write-up, guide, posts and pictures.",
+   "Audited its own work in a separate session. The first check found every estimate right but failed on five points of reporting. All were fixed, and the second check passed, with three small wording corrections, which were made."
+  ],
+  "human": [
+   "Varun set the steps and rules for this and later papers, and asked for them to run without approval up to publication.",
+   "No person chose the theory, the paper or the method.",
+   "No record shows a person changing a number."
+  ],
+  "checks": [
+   [
+    "Same AI, separate audit",
+    "Separate code for the main result and most checks, written after seeing ours; a rerun of all scripts; and every number in the write-up",
+    "Failed at first: every estimate was right, but five points of reporting had to be fixed: a number taken from the wrong regression, one wrong digit, looks without the words added later, a comparison not shown, and two answers of the authors left out. We fixed them, and the second check passed, with three small wording corrections to make. All were made."
+   ],
+   [
+    "Same AI, separate audit",
+    "Every number and claim in the post, the videos, the guide and the page",
+    "Passed on the second check. The first check found every estimate right but failed on three points: a match stated too broadly, a cover that answered a general question from one study, and a warning in the guide that did not say why the authors make the same comparison. All were fixed."
+   ],
+   [
+    "Varun",
+    "No check of the method or the numbers recorded",
+    "None"
+   ],
+   [
+    "Any other person",
+    "No check recorded",
+    "None"
+   ],
+   [
+    "Different AI",
+    "Not done",
+    "None"
+   ],
+   [
+    "Original author",
+    "Not contacted",
+    "None"
+   ]
+  ],
+  "gaps": [
+   "The journal's own page. We read the manuscript of June 2024 in the authors' package.",
+   "How the survey answers were turned into the file, because the filled-in forms are not in the package.",
+   "Which version of the AI model carried out the audit."
+  ]
  }
 ]
