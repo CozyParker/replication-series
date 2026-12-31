@@ -1,6 +1,6 @@
 # Replication series
 
-Website: https://cozyparker.github.io/replication-series/
+Website: https://ied.roognis.com/
 
 Published economic studies, re-estimated on public data. One folder per paper, with our own code, result tables and a write-up. No raw data is stored here.
 

@@ -12,7 +12,7 @@ Claude, an AI (artificial intelligence) model, writes the code and drafts the an
 
 ## Contact
 
-[varun.singoor@hotmail.com](mailto:varun.singoor@hotmail.com)
+[varun@roognis.com](mailto:varun@roognis.com)
 
 ## Corrections
 
